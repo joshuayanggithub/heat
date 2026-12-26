@@ -1,0 +1,60 @@
+{"athlete": "Novak Djokovic (part 2: gym strength, bands, core, medicine ball, balance, agility)",
+ "summary": "Published sources describe Djokovic's fitness work only in general terms: daily practice of several hours, a different body area each day, and much cross-training (cycling, swimming, running, football, basketball). His fitness coaches were Gebhard Gritsch (2009-2017, 2018-2019 and again from 2024) and Marco Panichi (2017-2024); neither coach has published a full gym program with sets and reps. What is visible comes from his own Instagram clips as reporters describe them: elastic-band footwork, balance on a half ball (BOSU type), band circuits, lateral footwork drills, and a Panichi instability drill with a water container.",
+ "sessions": [
+  {"name": "Pre-match warm-up (Australian Open final 2012)", "context": "before a match", "source": "https://www.tennisnet.com/en/news/gebhard-gritsch-australian-open-final-2012-the-master-s-examination", "strength": "reported",
+   "exercises": [
+    {"name": "Jump rope, intense", "heat": null, "near": "skips", "sets": null, "reps": null, "seconds": null, "note": "Gritsch names it first in the order; no duration given", "how": "Stand tall with a rope handle in each hand, rope behind the heels. Turn the rope with the wrists and hop over it on the balls of both feet, with small fast jumps and soft knees.", "equipment": "jump rope"},
+    {"name": "Dynamic light stretching", "heat": null, "near": "leg-swing-front", "sets": null, "reps": null, "seconds": null, "note": "second item; no list of stretches (see the stretching file)", "how": "Light movement through the range of each joint without holding: leg swings, arm circles and walking lunges, done in a flow.", "equipment": "none"}
+   ]},
+  {"name": "Elastic-band footwork warm-up", "context": "before a match (Australian Open 2024, before the Lehecka match)", "source": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/", "strength": "reported",
+   "exercises": [
+    {"name": "Lateral steps back and forth over elastic bands", "heat": null, "near": "crossover-steps", "sets": null, "reps": null, "seconds": null, "note": "Instagram clip to music; the article says it trains legs, core and balance; no counts", "how": "Long elastic bands lie or are stretched low near the floor. Stand beside them in an athletic stance and step or hop quickly sideways over the bands and back again, staying on the balls of the feet with the knees bent.", "equipment": "long elastic bands"}
+   ]},
+  {"name": "Gym return after meniscus surgery (June 2024)", "context": "rehab, one week after right-knee surgery", "source": "https://www.tennis.com/news/articles/just-a-week-after-knee-surgery-novak-djokovic-is-back-in-the-gym", "strength": "reported",
+   "exercises": [
+    {"name": "Stationary bike", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "no time or load given", "how": "Sit on an exercise bike with the hands on the bars and pedal at an even cadence.", "equipment": "stationary bike"},
+    {"name": "Footwork drills", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "drills not described", "how": "Quick small steps in an athletic stance: forward, back and sideways in a short pattern, staying low.", "equipment": "none"},
+    {"name": "Balance on a half-round ball (BOSU type)", "heat": null, "near": "one-leg-stand", "sets": null, "reps": null, "seconds": null, "note": "stance not described", "how": "Stand on the dome of a half ball with the feet hip-width apart and the knees soft. Keep the trunk still and hold the balance; harder: shift to one leg or do slow small squats.", "equipment": "half balance ball (BOSU)"},
+    {"name": "Resistance-band circuits", "heat": null, "near": "banded-lateral-walk", "sets": null, "reps": null, "seconds": null, "note": "individual band exercises not named", "how": null, "equipment": "resistance bands"}
+   ]},
+  {"name": "Panichi instability drill", "context": "training (date not given)", "source": "https://coachtube.com/tennis/articles/how-to-build-your-kinetic-chain-like-djokovic", "strength": "reported",
+   "exercises": [
+    {"name": "Movement with a part-filled water container on the back", "heat": null, "near": "farmers-carry", "sets": null, "reps": null, "seconds": null, "note": "Panichi course video; the water moves with each step, so balance must adjust all the time; the exact movement done is not stated", "how": "Strap or hold a container that is about half full of water across the upper back. Walk, lunge or step sideways slowly while the water sloshes, and keep the trunk upright and still.", "equipment": "water bag or part-filled container"}
+   ]},
+  {"name": "Lateral agility footwork (Belgrade river and beach clips, 2017)", "context": "off-season / return from elbow injury", "source": "https://tennisnow.com/djokovic-jumps-into-training/", "strength": "reported",
+   "exercises": [
+    {"name": "Lateral agility footwork drill", "heat": "side-shuffle", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Instagram, 23 Sep 2017, 'Morning workouts by the river'; no counts", "how": null, "equipment": "none"},
+    {"name": "Side-to-side footwork in sand", "heat": "side-shuffle", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Facebook video 29 Nov 2017; no racket, sand gives resistance; source https://tennis.com/baseline/articles/watch-djokovic-hits-the-beach-for-a-workout", "how": null, "equipment": "sand"}
+   ]}
+ ],
+ "week": "No source gives the number of gym sessions. Panichi (2020, lockdown): about 3 to 4 hours of training each day, circuits at home. Djokovic (2014): 4 to 5 hours of practice each day, a different body part each day.",
+ "facts": [
+  {"text": "Djokovic said he practises 4 to 5 hours a day, that each day the focus is a different part of the body, and that he also cycles, swims, runs and plays football and basketball; much time goes to stretching.", "source": "https://journal.aspetar.com/en/journals/volume-3-issue-1/novak-djokovic"},
+  {"text": "During the 2020 lockdown Panichi said the home work was aerobic plus muscle strengthening with special attention to hips, shoulders and knees, done as circuits.", "source": "https://www.sportsenators.it/27/03/2020/atleti-al-tempo-del-coronavirus-come-si-allena-da-casa-il-n-1-del-tennis-djokovic"},
+  {"text": "Gritsch said Djokovic's 2009 problem was movement and stroke efficiency, and that he travelled with him about 40 weeks a year.", "source": "https://www.tennisnet.com/en/news/gebhard-gritsch-a-globetrotter-who-taught-the-djoker-efficiency"},
+  {"text": "Gritsch's pre-match order before the 2012 Australian Open final: intense rope jumping, light dynamic stretching, work on the ligaments, then loose taping.", "source": "https://www.tennisnet.com/en/news/gebhard-gritsch-australian-open-final-2012-the-master-s-examination"},
+  {"text": "Panichi's course shows a water-container instability drill used with Djokovic for dynamic balance.", "source": "https://coachtube.com/tennis/articles/how-to-build-your-kinetic-chain-like-djokovic"},
+  {"text": "A 2018 tennis.com piece shows Djokovic on obstacle courses for balance and flexibility (no detail).", "source": "https://www.tennis.com/baseline/articles/watch-djokovic-works-on-his-balance-and-flexibility"}
+ ],
+ "not_confirmed": [
+  "The widely copied 'Djokovic workout' (foam roll 30 s each area, glute bridges 10 x 5 s hold, overhead reverse lunges 6/leg, hand walks 6, 3 min rope, 100 kettlebell swings with 70 lb, 100 band pull-aparts) on fitnessandpower.com cites no source.",
+  "Medicine-ball throws for rotational power and 'arm bands for rotational training': only in generic summary pages and a YouTube-summary site, no trainer or clip named.",
+  "'One-hour weights or resistance-band workout after lunch' (EssentiallySports, from Serve to Win): the page is gone (HTTP 410) and the book text was not checked.",
+  "Panichi Bosu lunge and Swiss-ball-with-weights drills: in his course, but the article says they are for other players, not Djokovic.",
+  "No source found that ties Gritsch to a specific band, core or medicine-ball program."
+ ],
+ "sources": [
+  {"url": "https://www.tennisnet.com/en/news/gebhard-gritsch-australian-open-final-2012-the-master-s-examination", "who": "tennisnet, Gritsch interview (via Sport Tirol)", "opened": true},
+  {"url": "https://www.tennisnet.com/en/news/gebhard-gritsch-a-globetrotter-who-taught-the-djoker-efficiency", "who": "tennisnet, excerpt of book Die Starmacher about Gritsch", "opened": true},
+  {"url": "https://journal.aspetar.com/en/journals/volume-3-issue-1/novak-djokovic", "who": "Aspetar journal interview with Djokovic, 2014", "opened": true},
+  {"url": "https://www.sportsenators.it/27/03/2020/atleti-al-tempo-del-coronavirus-come-si-allena-da-casa-il-n-1-del-tennis-djokovic", "who": "Marco Panichi interview, 2020", "opened": true},
+  {"url": "https://www.tennismajors.com/atp/it-was-an-unbelievable-experience-interview-with-marco-panichi-former-fitness-coach-of-novak-djokovic-781661.html", "who": "Tennis Majors, Panichi interview (no exercises)", "opened": true},
+  {"url": "https://coachtube.com/tennis/articles/how-to-build-your-kinetic-chain-like-djokovic", "who": "Panichi course page", "opened": true},
+  {"url": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/", "who": "LBC, describes Djokovic Instagram clip", "opened": true},
+  {"url": "https://www.tennis.com/news/articles/just-a-week-after-knee-surgery-novak-djokovic-is-back-in-the-gym", "who": "tennis.com, describes Djokovic video June 2024", "opened": true},
+  {"url": "https://www.tennis.com/baseline/articles/watch-djokovic-works-on-his-balance-and-flexibility", "who": "tennis.com 2018", "opened": true},
+  {"url": "https://tennisnow.com/djokovic-jumps-into-training/", "who": "Tennis Now, Instagram clip 2017", "opened": true},
+  {"url": "https://tennis.com/baseline/articles/watch-djokovic-hits-the-beach-for-a-workout", "who": "tennis.com, Facebook clip 2017", "opened": true},
+  {"url": "https://tennisinstruction.com/novak-djokovic-training", "who": "blog, weak, no detail", "opened": true},
+  {"url": "https://www.fitnessandpower.com/training/workout-routines/training-secrets-and-regimen-of-novak-djokovic/2", "who": "fitness blog, weak, no source", "opened": true}
+ ]}

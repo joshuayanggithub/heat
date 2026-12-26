@@ -1,0 +1,9 @@
+.build/
+*.xcodeproj/xcuserdata/
+build/
+build-sim/
+*.log
+.DS_Store
+tools/figure-shot/.build*/
+Config/Local.xcconfig
+Heat.xcodeproj/

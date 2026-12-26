@@ -1,0 +1,58 @@
+{"athlete": "Rafael Nadal",
+ "summary": "Nadal trained from childhood with uncle and coach Toni Nadal and with fitness coach Joan Forcades, and physiotherapist Rafael Maymo travelled with him for more than 18 years; most of his fitness came from long, intense court sessions. Before matches, peers report a long gym warm-up of about 30 minutes, then sprints, jumps and shadow swings in the corridor, and Nadal himself describes a table session in which Maymo stretches his knees and massages legs, shoulder and feet. No trainer has published his gym program with sets or repetitions; the detailed web 'Nadal workouts' (bands, Power Plate, Bosu, rotator cuff) come from 2010-2013 articles with no traceable origin.",
+ "sessions": [
+  {"name": "Pre-match warm-up (gym, corridor, locker room)", "context": "before each match", "source": "https://thesportsrush.com/tennis-news-hes-doing-sprints-next-to-you-novak-djokovic-admits-being-intimidated-by-rafael-nadals-pre-match-routine-during-early-days/", "strength": "reported",
+   "exercises": [
+    {"name": "Table mobility and massage by physio (knees bent and stretched; legs, shoulder, feet)", "heat": null, "near": "heel-slide", "sets": null, "reps": null, "seconds": null, "note": "Done by Maymo before hitting, per Nadal's autobiography (extract seen only in search summary). Passive, not a self exercise.", "how": "Athlete lies on his back on a bench; a partner bends the knee toward the chest and straightens it several times, then works down the leg to the foot.", "equipment": "treatment table"},
+    {"name": "Short corridor sprints", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "Up and down the corridor or locker room just before walk-on (Djokovic, 60 Minutes 2023; Berrettini).", "how": "Stand in an athletic stance, then sprint hard for about 5 to 10 m, stop sharply, turn and sprint back.", "equipment": "none"},
+    {"name": "Explosive jumps in place", "heat": null, "near": "box-jump", "sets": null, "reps": null, "seconds": null, "note": "Repeated vertical jumps and stomps in the locker room and at the net before the coin toss.", "how": "Stand with feet hip-width apart, dip quickly and jump straight up, land softly on the balls of the feet and rebound into the next jump.", "equipment": "none"},
+    {"name": "Shadow swings with racket", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "Forehand and backhand swings without a ball while pacing (Berrettini). For Heat: a rotation drill for racket sports.", "how": "Hold a racket in a ready stance, step out with the outside foot, rotate hips then shoulders and swing through to a high finish; recover to ready stance and repeat on the backhand side.", "equipment": "racket"},
+    {"name": "Gym warm-up, about 30 minutes", "heat": null, "near": null, "sets": null, "reps": null, "seconds": 1800, "note": "Casper Ruud said both of them did about 30 minutes in the gym before the Break Point corridor scene; contents not described.", "how": null, "equipment": "gym"}
+   ]},
+  {"name": "Shoulder and knee prehab, balance (web 'Nadal routine')", "context": "unknown period, reported about 2010-2013", "source": "https://fitness4london.com/fitness-regimes-of-the-top-tennis-players/", "strength": "weak",
+   "exercises": [
+    {"name": "Band shoulder external rotation", "heat": "banded-shoulder-external-rotation", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Rotator cuff work with bands or cable crossover; no sets given.", "how": null, "equipment": "resistance band or cable"},
+    {"name": "Band shoulder internal rotation", "heat": "banded-shoulder-internal-rotation", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Pair with external rotation.", "how": null, "equipment": "resistance band or cable"},
+    {"name": "Scapular protraction/retraction in push-up position", "heat": "push-up-plus", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Shoulder blade control.", "how": null, "equipment": "none"},
+    {"name": "Scapular retraction in hang (pull-up position)", "heat": "scapular-pull-up", "near": null, "sets": null, "reps": null, "seconds": null, "note": "", "how": null, "equipment": "pull-up bar"},
+    {"name": "Single-leg balance on vibration plate", "heat": null, "near": "one-leg-stand", "sets": null, "reps": null, "seconds": null, "note": "Power Plate; Nadal called Power Plate part of his regular workouts (maker's press release 2010, which lists no exercises).", "how": null, "equipment": "vibration platform"},
+    {"name": "Isometric squat hold on vibration plate", "heat": null, "near": "wall-sit", "sets": null, "reps": null, "seconds": null, "note": "Hold a half-squat position.", "how": "Stand on the platform, feet shoulder-width, sit back to a half squat with knees over toes and hold still, arms forward.", "equipment": "vibration platform"},
+    {"name": "Single-leg balance on Bosu", "heat": null, "near": "banded-one-leg-balance", "sets": null, "reps": null, "seconds": null, "note": "Balance and coordination, credited to Forcades by the article.", "how": "Stand on one foot on the dome of a Bosu ball with the knee slightly bent; keep hips level and hold balance, arms free.", "equipment": "Bosu ball"},
+    {"name": "Deep-water running", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "Low-impact conditioning for knee tendinitis.", "how": "In waist- to chest-high water, run in place or forward with a high knee drive and full arm swing, keeping the trunk upright.", "equipment": "pool"}
+   ]},
+  {"name": "Home gym clips with Forcades (DVD 'Learn to Play Tennis with Toni & Rafa Nadal', 2009)", "context": "training base, Manacor", "source": "https://www.tennis-x.com/xblog/?p=5876", "strength": "weak",
+   "exercises": [
+    {"name": "Jump rope", "heat": null, "near": "skips", "sets": null, "reps": null, "seconds": null, "note": "Listed by blog author from video clips; DVD origin is a reader comment.", "how": "Hold rope handles at hip height, turn the rope with the wrists and hop on the balls of both feet just high enough to clear it.", "equipment": "jump rope"},
+    {"name": "Core work on stability ball", "heat": null, "near": "dead-bug", "sets": null, "reps": null, "seconds": null, "note": "Exact exercises not described.", "how": null, "equipment": "stability ball"},
+    {"name": "Standing band crunch ('standing sit-up')", "heat": null, "near": "cable-crunch", "sets": null, "reps": null, "seconds": null, "note": "Named by Man of Many with no source.", "how": "Stand facing away from a high band anchor, hold the band ends at the shoulders, and crunch the ribs toward the hips against the band, then return upright.", "equipment": "resistance band"}
+   ]}
+ ],
+ "week": "No source gives a weekly gym count. Reports say heavy strength work in the pre-season and light gym work during the season; court practice up to about 4 hours a day.",
+ "facts": [
+  {"text": "Djokovic told 60 Minutes (2023) that Nadal sprinted and jumped in the locker room next to him before French Open matches, with headphones on.", "source": "https://thesportsrush.com/tennis-news-hes-doing-sprints-next-to-you-novak-djokovic-admits-being-intimidated-by-rafael-nadals-pre-match-routine-during-early-days/"},
+  {"text": "Nadal said the pre-match routine was preparation, not intimidation: he exercises to be ready.", "source": "https://thesportsrush.com/tennis-news-hes-doing-sprints-next-to-you-novak-djokovic-admits-being-intimidated-by-rafael-nadals-pre-match-routine-during-early-days/"},
+  {"text": "Power Plate press release (June 2010) quotes Nadal saying vibration training is part of how he works out regularly; it lists no exercises.", "source": "https://www.prnewswire.com/news-releases/power-plater-exercise-helps-rafael-nadal-serve-up-victory-at-the-french-open-rise-again-to-number-one-in-the-world-95759869.html"},
+  {"text": "Maymo was with Nadal at all tournaments and practices for about 13 years by 2019 and works at the treatment table and in the pool with him.", "source": "https://www.puntodebreak.com/2019/02/04/hombre-cuida-nadal"},
+  {"text": "The 2010 blog post lists stretching/yoga, jump rope, resistance bands, balance ball and core work from clips that a reader says show Forcades in a small gym in Manacor.", "source": "https://www.tennis-x.com/xblog/?p=5876"}
+ ],
+ "not_confirmed": [
+  "Autobiography quote that flywheel (cord on a metal flywheel) training with Forcades built his forehand acceleration: seen only as a search snippet of an Exxentric Facebook post; page not opened.",
+  "Long warm-up 'in three phases' and stretching at the end of each session: EssentiallySports article, page gone (HTTP 410).",
+  "Carlos Moya 'he warms up for 4 hours' headline: page gone (HTTP 410), content not checked.",
+  "Rotator cuff bands, scapular work, Bosu, Power Plate squats, water running: one 2013 fitness blog with no cited source.",
+  "Standing band sit-ups, push-ups, pull-ups, medicine ball, exercise-ball abs: Man of Many with no source; the article itself says the details are 'under wraps'.",
+  "Cold shower before every match (autobiography): seen only in a search summary."
+ ],
+ "sources": [
+  {"url": "https://thesportsrush.com/tennis-news-hes-doing-sprints-next-to-you-novak-djokovic-admits-being-intimidated-by-rafael-nadals-pre-match-routine-during-early-days/", "who": "Novak Djokovic (60 Minutes) via TheSportsRush", "opened": true},
+  {"url": "https://www.prnewswire.com/news-releases/power-plater-exercise-helps-rafael-nadal-serve-up-victory-at-the-french-open-rise-again-to-number-one-in-the-world-95759869.html", "who": "Power Plate press release quoting Nadal", "opened": true},
+  {"url": "https://fitness4london.com/fitness-regimes-of-the-top-tennis-players/", "who": "Fitness blog, 2013, no sources", "opened": true},
+  {"url": "https://www.tennis-x.com/xblog/?p=5876", "who": "Tennis-X blog (Tom Gainey) and a reader comment", "opened": true},
+  {"url": "https://manofmany.com/lifestyle/fitness/rafael-nadal-tennis-diet-workout-plan", "who": "Man of Many, no sources", "opened": true},
+  {"url": "https://www.puntodebreak.com/2019/02/04/hombre-cuida-nadal", "who": "Punto de Break, team quotes on Maymo", "opened": true},
+  {"url": "https://www.puntodebreak.com/2021/04/05/viaje-intimidad-del-equipo-rafa-nadal", "who": "Punto de Break on Nadal's team", "opened": true},
+  {"url": "https://www.espn.com/tennis/usopen11/story/_/id/6896793/us-open-twenty-things-learn-rafael-nadal-autobiography", "who": "ESPN on the autobiography (only Toni's coaching, no training facts)", "opened": true},
+  {"url": "https://www.eurosport.com/tennis/french-open/2018/casper-ruud-felix-auger-aliassime-weigh-in-on-if-rafael-nadal-s-pre-match-routine-is-intimidating-ah_sto9609565/story.shtml", "who": "Casper Ruud (30-minute gym warm-up) - geoblocked; fact from search summary only", "opened": false},
+  {"url": "https://tennishead.net/?p=20492", "who": "Autobiography extract (Maymo table work) - HTTP 403; fact from search summary only", "opened": false}
+ ]
+}

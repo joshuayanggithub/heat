@@ -1,0 +1,61 @@
+{"athlete": "Novak Djokovic (part 1: mobility, stretching, yoga, warm-up)",
+ "summary": "Djokovic stretches every day, at tournaments and on holiday; in the morning he drinks water, then does about 20 minutes of stretching that he sometimes mixes with yoga or tai chi, followed by meditation and breathing work (physiotherapist Milan Amanovic, 2015; Serve to Win period 2013). Before a match he warms up with light jogging or a bike, dynamic movement and band footwork drills; his physios were Amanovic, then Ulises Badio (about 2017-2022), then osteopath Claudio Zimaglia (from December 2022). No source that we could open gives a NAMED stretch sequence with times; the only clearly described named move is his own 2023 'Novak Flexibility Challenge'.",
+ "sessions": [
+  {"name": "Morning wake-up routine", "context": "daily, before breakfast", "source": "https://www.puntodebreak.com/2015/12/30/asi-dia-dia-djokovic-segun-fisioterapeuta", "strength": "reported",
+   "exercises": [
+    {"name": "Full-body stretching or 'rhythmic gymnastics'", "heat": null, "near": "worlds-greatest-stretch", "sets": null, "reps": null, "seconds": 1200, "note": "about 20 min total incl. yoga/tai chi per Serve to Win reviews and fan quote; Amanovic gives no minutes and names no stretches", "how": "General loosening routine after waking: slow full-body stretches from neck to ankles. No named moves are published; use a short general mobility flow.", "equipment": "mat"},
+    {"name": "Meditation (welcome thoughts, do not silence them)", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": 900, "note": "15 min daily per Amanovic", "how": "Sit upright and still with eyes closed; breathe normally and let thoughts come and go. Animation: seated figure, slow chest rise.", "equipment": "none"},
+    {"name": "Yoga to loosen the muscles", "heat": null, "near": "cat-cow", "sets": null, "reps": null, "seconds": null, "note": "after meditation per Amanovic; no poses named in this source", "how": "Gentle yoga flow; poses not given by a primary source.", "equipment": "mat"},
+    {"name": "Breathing exercises", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "after yoga per Amanovic; type not given", "how": "Seated or standing slow, deep belly breathing. Animation: torso expands and relaxes.", "equipment": "none"}
+   ]},
+  {"name": "Novak Flexibility Challenge (his own drill)", "context": "posted by Djokovic on X, 15 Dec 2023, after a 60 Minutes gym stretching scene", "source": "https://www.tennis.com/news/articles/coco-gauff-responds-to-novak-djokovic-s-flexibility-challenge-in-preseason-training", "strength": "direct",
+   "exercises": [
+    {"name": "Figure-4 stand, floor touch, leg extend overhead", "heat": null, "near": "figure-4-stretch", "sets": null, "reps": "1 each side", "seconds": 5, "note": "hold the final pose about 5 s (secondary reports); standing leg stays straight", "how": "Stand on one leg and cross the other ankle over the standing knee in a '4'. Hinge down and touch the floor with both hands keeping the standing leg straight. Rise, take the free foot in the same-side hand and straighten that leg out to the side and up, opposite arm reaching out; hold.", "equipment": "none"}
+   ]},
+  {"name": "Pre-practice / pre-match warm-up", "context": "before each workout or match", "source": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/", "strength": "reported",
+   "exercises": [
+    {"name": "Light jog or exercise bike", "heat": null, "near": "high-knees", "sets": 1, "reps": null, "seconds": 300, "note": "5 min; LBC 2026 description, no trainer quoted", "how": "Easy jog in place or easy pedalling on a stationary bike to raise heart rate.", "equipment": "bike or none"},
+    {"name": "Dynamic stretching", "heat": null, "near": "leg-swing-front", "sets": null, "reps": null, "seconds": null, "note": "type of moves not named in any opened source", "how": null, "equipment": "none"},
+    {"name": "Elastic-band footwork to music (back and forth over bands)", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "his Instagram, before AO 2025 match vs Lehecka; bands laid on floor or held, quick feet", "how": "Stand beside elastic bands stretched near the floor; step or hop quickly back and forth over them in rhythm, staying on the balls of the feet.", "equipment": "elastic bands"}
+   ]},
+  {"name": "Flexibility extras (social media / reports)", "context": "off-court, various years", "source": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/", "strength": "weak",
+   "exercises": [
+    {"name": "Front splits practice", "heat": null, "near": "half-kneeling-hip-flexor", "sets": null, "reps": null, "seconds": null, "note": "photo 'Working on my splits' with gymnasts, Tokyo 2021; no method given", "how": "From a long kneeling lunge, slide the front heel forward and the back knee back, hands on the floor for support, lowering the hips toward the floor.", "equipment": "mat"},
+    {"name": "Straddle split hold (seated, on court)", "heat": null, "near": "standing-adductor-stretch", "sets": null, "reps": null, "seconds": null, "note": "practice clip Nov 2024 reported as straddle-split meditation", "how": "Sit with legs spread wide and straight, toes up; lean the chest forward from the hips with a long back.", "equipment": "mat"},
+    {"name": "Aerial (anti-gravity) yoga", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "his own post: good for hips and low back (via Amanovic article); needs a hammock - not practical for Heat", "how": "Hang in a yoga hammock to let hips and spine decompress.", "equipment": "aerial hammock"},
+    {"name": "IT band stretch", "heat": null, "near": "figure-4-stretch", "sets": null, "reps": null, "seconds": null, "note": "listed by LBC from a YouTube channel; no detail", "how": "Standing, cross one leg behind the other and lean the hips sideways away from the back leg, arm overhead.", "equipment": "none"},
+    {"name": "Foam rolling", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "recovery, LBC citing a sports brand", "how": "Lie with a foam roller under the thigh or calf and roll slowly along the muscle.", "equipment": "foam roller"}
+   ]}
+ ],
+ "week": "Stretching every day, no exception (Amanovic). Serve to Win reviews: off-competition day = 20 min yoga/tai chi, breakfast, 90 min hitting, stretching + massage, second 90 min hitting, stretching (+ massage).",
+ "facts": [
+  {"text": "Amanovic: on waking he drinks a large glass of room-temperature water and two spoons of honey, then does some stretching or rhythmic gymnastics before breakfast.", "source": "https://www.puntodebreak.com/2015/12/30/asi-dia-dia-djokovic-segun-fisioterapeuta"},
+  {"text": "Amanovic: meditation 15 min every day, then yoga to loosen muscles, then breathing exercises; he stretches every single day, also on holiday.", "source": "https://www.puntodebreak.com/2015/12/30/asi-dia-dia-djokovic-segun-fisioterapeuta"},
+  {"text": "Fan page quote (no citation): 'I drink a glass of water and do my stretching, maybe mixed with some yoga or tai chi, for 20 minutes.' Matches Serve to Win reviews.", "source": "https://fliist.com/en/profile/novak-djokovic/categories/practice"},
+  {"text": "Flexibility Challenge posted on X on 15 Dec 2023 after the 60 Minutes gym stretching scene; steps: one leg, touch ground, extend the bent leg straight up.", "source": "https://www.tennis.com/news/articles/coco-gauff-responds-to-novak-djokovic-s-flexibility-challenge-in-preseason-training"},
+  {"text": "Zimaglia (Djokovic physio/osteopath from Dec 2022, after Badio) says he uses Pilates in athletes' warm-ups to activate the whole body; not stated as Djokovic-specific.", "source": "https://ubitennis.com/blog/2024/01/25/losteopata-zimaglia-dal-team-sinner-al-team-djokovic-io-studio-il-corpo-loro-due-studiano-la-mente-esclusiva"},
+  {"text": "Tennis Australia physio Alan Obst (general, not Djokovic): top players get at least 30 min physio (joint range spine-hips-ankles), then at least 30 min S&C active warm-up/mobility/activation before the pre-match hit.", "source": "https://ausopen.com/node/261639"},
+  {"text": "ATP: Djokovic can lift his leg onto a team member's shoulder with ease; flexibility linked to his hard-court sliding.", "source": "https://www.atptour.com/en/news/djokovic-nitto-atp-finals-2023-movement-feature"}
+ ],
+ "not_confirmed": [
+  "Named yoga poses 'cobra' and 'downward dog' in his morning 20 min (Man's World India and fitness blogs; no primary origin found).",
+  "Capoeira for suppleness (LBC citing a YouTube channel only).",
+  "'45 minutes of dynamic mobility before matches' (weak blog, cites general AIS guidance).",
+  "Serve to Win exact wording on the 20-minute yoga/tai chi block: book text could not be opened; only secondary reviews and a fan page.",
+  "The 5-min jog/bike before dynamic stretching as Djokovic's own instruction (search summary said it came from his X video; the page could not be opened, LBC states it without a quote)."
+ ],
+ "sources": [
+  {"url": "https://www.puntodebreak.com/2015/12/30/asi-dia-dia-djokovic-segun-fisioterapeuta", "who": "Physio Milan Amanovic via Tenniscircus (2015)", "opened": true},
+  {"url": "https://www.tennis.com/news/articles/coco-gauff-responds-to-novak-djokovic-s-flexibility-challenge-in-preseason-training", "who": "Tennis.com, Dec 2023", "opened": true},
+  {"url": "https://prod.tennis.com/news/articles/novak-djokovic-launches-challenge-for-the-brave-flexibility-stretch-60-minutes", "who": "Tennis.com, Djokovic X post", "opened": true},
+  {"url": "https://www.atptour.com/es/news/djokovic-december-2023-flexibility-challenge", "who": "ATP Tour", "opened": true},
+  {"url": "https://www.atptour.com/en/news/djokovic-nitto-atp-finals-2023-movement-feature", "who": "ATP Tour, Nov 2023", "opened": true},
+  {"url": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/", "who": "LBC, Jan 2026 (secondary)", "opened": true},
+  {"url": "https://ubitennis.com/blog/2024/01/25/losteopata-zimaglia-dal-team-sinner-al-team-djokovic-io-studio-il-corpo-loro-due-studiano-la-mente-esclusiva", "who": "Osteopath Claudio Zimaglia interview", "opened": true},
+  {"url": "https://ausopen.com/node/261639", "who": "Australian Open, physio Alan Obst (general)", "opened": true},
+  {"url": "https://fliist.com/en/profile/novak-djokovic/categories/practice", "who": "fan page quote, no citation", "opened": true},
+  {"url": "https://www.fitandwell.com/news/novak-djokovic-has-learned-to-do-the-splits-at-34-could-you", "who": "Fit&Well 2021, splits photo", "opened": true},
+  {"url": "https://www.nbcnewyork.com/news/sports/tennis/novak-djokovic-2024-us-open-prematch-ritual-demure-mindful/5747949", "who": "NBC 2024, no named moves", "opened": true},
+  {"url": "https://www.tennis.com/baseline/articles/djokovic-shares-clip-of-morning-routine", "who": "Tennis.com 2016, morning jog only", "opened": true},
+  {"url": "https://www.iol.co.za/lifestyle/the-diet-that-saved-novak-djokovic-1565348", "who": "Serve to Win review (from search snippet; page 403)", "opened": false}
+ ]}

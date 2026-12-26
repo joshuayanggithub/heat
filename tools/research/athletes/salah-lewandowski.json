@@ -1,0 +1,49 @@
+{"athlete": "Mohamed Salah and Robert Lewandowski",
+ "summary": "Neither player, nor their club staff, has published a full gym plan. The sources only show what each player does: Salah does yoga (a tree-pose balance), Pilates on a reformer machine and peg-board climbs, plus stretching and recovery after training at Liverpool (2018-2023). Lewandowski does a hanging core circuit on a high bar (Bayern period, 2021), and he trains in a home gym on days off with his wife Anna; Anna's public statements are about diet and sleep, not exercises.",
+ "sessions": [
+  {"name": "Salah - yoga balance (tree pose)", "context": "home, almost daily (writer's claim); Salah: 'I am a yoga man'", "source": "https://www.goal.com/en/news/flexibility-injury-prevention-yoga-salah-haaland-top/blt9987b0143ad38421", "strength": "reported",
+   "exercises": [
+    {"name": "Tree pose", "heat": null, "near": "one-leg-stand", "sets": null, "reps": null, "seconds": null, "note": "both sides; hands together in front of the chest, eyes closed (his goal celebration, April 2019)", "how": "Stand on one leg. Put the sole of the other foot against the inner thigh or calf of the standing leg, with that knee turned out to the side. Put the palms together in front of the chest and hold the balance, then change legs.", "equipment": "none"}
+   ]},
+  {"name": "Salah - peg board climb", "context": "club gym (AXA Training Centre), clip from social media, 2021", "source": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes", "strength": "reported",
+   "exercises": [
+    {"name": "Peg board climb (arms only)", "heat": null, "near": "pull-up", "sets": null, "reps": null, "seconds": null, "note": "body hangs from the arms; the legs do not help. Grip, lats and core. ESPN expert: low risk, good transfer to football", "how": "Hang from two pegs in a vertical board on the wall, with the arms straight. Pull up on one arm, take one peg out and put it into a higher hole, then do the same with the other hand. Continue up the board with the arms only, and then climb down the same way.", "equipment": "peg board with two pegs"}
+   ]},
+  {"name": "Lewandowski - hanging core circuit", "context": "Bayern period, clip from social media, 2021", "source": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes", "strength": "reported",
+   "exercises": [
+    {"name": "Hanging leg raise", "heat": "hanging-leg-raise", "near": null, "sets": null, "reps": null, "seconds": null, "note": "part of a circuit; he goes through the 4 moves without coming off the bar", "how": null, "equipment": "high bar"},
+    {"name": "Hanging pelvic tilt", "heat": null, "near": "hanging-leg-raise", "sets": null, "reps": null, "seconds": null, "note": "small movement; abs pull the hips up", "how": "Hang from a high bar with the arms straight and the legs straight down. Use the abs to curl the pelvis forward and up so that the legs move a little toward the front, then lower slowly. Do not swing.", "equipment": "high bar"},
+    {"name": "Hanging scissors", "heat": null, "near": "hanging-leg-raise", "sets": null, "reps": null, "seconds": null, "note": "legs stay straight", "how": "Hang from a high bar and raise both straight legs to about hip height. Cross one leg over the other, then open them and cross them the other way, again and again, while you keep the legs up.", "equipment": "high bar"},
+    {"name": "Hanging bicycle (cycling)", "heat": null, "near": "hanging-leg-raise", "sets": null, "reps": null, "seconds": null, "note": "alternate legs, as if you ride a bicycle", "how": "Hang from a high bar with the arms straight. Bring one knee up toward the chest while the other leg goes straight down, then change legs in a smooth cycling movement. Keep the body still and do not swing.", "equipment": "high bar"}
+   ]}
+ ],
+ "week": "No good source gives the number of sessions a week. A video summary (page now closed) said Lewandowski goes to the gym about 3 times a week and avoids heavy lifting near matches: not confirmed.",
+ "facts": [
+  {"text": "Salah (ON Ent interview, 2018): he gets up early to train; the club gym is optional; after training he stretches and does recovery, and spends almost 2 hours on recovery (therapy, massage); he also uses a pool; his day ends at about 7-8 pm. Klopp decides about the shooting work; the player chooses gym or therapy.", "source": "https://amp.sport360.com/article/football/liverpool/281669/liverpools-mohamed-salah-reveals-training-regime-which-has-powered-his-rise"},
+  {"text": "Salah (Liverpool FC interview): 'I do a lot of yoga and also meditation'. Some mornings he does visualisation, sitting upright with his eyes closed.", "source": "https://www.liverpoolfc.com/news/interview-mohamed-salah-shares-secrets-behind-his-elite-mindset"},
+  {"text": "Salah posted a video of a Pilates exercise on a machine (a reformer) in his pre-season (June 2023). The article does not name the exercise.", "source": "https://www.sportbible.com/football/liverpool-news-mo-salah-workout-pre-season-947978-20230625"},
+  {"text": "A yoga teacher quoted by GOAL says that tree postures, balance work and one-leg squats are used with footballers, and that a sun-salutation warm-up of less than 10 minutes is a good start.", "source": "https://www.goal.com/en/news/flexibility-injury-prevention-yoga-salah-haaland-top/blt9987b0143ad38421"},
+  {"text": "Lewandowski (Welt am Sonntag, reported 2019): 'We've got a gym at home and I use it on my days off, usually with my wife Anna'; 'I need strength in order to compete against powerful defenders'. He also does concentration exercises.", "source": "https://www.bundesliga.com/en/bundesliga/news/why-is-robert-lewandowski-never-injured-bayern-munich-poland-4200"},
+  {"text": "Anna Lewandowska (Bayern/Bundesliga 2020): the changes she made were to sleep (mattress, no blue light) and diet (no lactose, wheat flour, white sugar or fried food; dessert first), with regular blood tests. She does not describe exercises.", "source": "https://bundesliga.com/en/bundesliga/news/how-robert-lewandowski-family-anna-built-his-record-breaking-foundations-13474"},
+  {"text": "Lewandowski's pre-match routine article (GQ Germany, 2021) gives no warm-up or stretching. It covers only sleep (his own pillow), coffee, fruit and music.", "source": "https://bundesliga.com/en/bundesliga/news/inside-robert-lewandowski-s-pre-match-routine-for-bayern-munich-15587"}
+ ],
+ "not_confirmed": [
+  "Lewandowski 'morning cardio + core, evening strength' with crunches, Russian twists, plank twisters, side plank to crunch (40 s) and hanging leg raises (Sportskeeda): no source is given; the page could not be opened (rate limit). Weak.",
+  "Lewandowski recommends 3-4 sets of 30-second planks and uses resistance-band core work (a video with TheGrefg): known only from an AI summary seen in search results; the summary page has closed, so this could not be checked.",
+  "Salah's 'two home rooms with machines, bands, mats and a Pilates reformer' and 'afternoon sessions with a personal trainer' (Koptalk): no named source.",
+  "Anna Lewandowska 'manages Robert's workouts' (Mansworld India): no source; her own interviews cover diet and sleep only.",
+  "No trainer or physiotherapist of either player was found who describes exercises, sets or repetitions."
+ ],
+ "sources": [
+  {"url": "https://amp.sport360.com/article/football/liverpool/281669/liverpools-mohamed-salah-reveals-training-regime-which-has-powered-his-rise", "who": "Sport360 reports Salah's interview with ON Ent (May 2018)", "opened": true},
+  {"url": "https://www.liverpoolfc.com/news/interview-mohamed-salah-shares-secrets-behind-his-elite-mindset", "who": "Liverpool FC, interview with Salah", "opened": true},
+  {"url": "https://www.goal.com/en/news/flexibility-injury-prevention-yoga-salah-haaland-top/blt9987b0143ad38421", "who": "GOAL, Neil Jones, January 2022; Salah quote + yoga teacher", "opened": true},
+  {"url": "https://www.sportbible.com/football/liverpool-news-mo-salah-workout-pre-season-947978-20230625", "who": "SPORTbible, June 2023, about Salah's own video", "opened": true},
+  {"url": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes", "who": "ESPN, Chris Wright, April 2021; describes the players' own clips, rated by Simon Brundish", "opened": true},
+  {"url": "https://www.bundesliga.com/en/bundesliga/news/why-is-robert-lewandowski-never-injured-bayern-munich-poland-4200", "who": "Bundesliga.com 2019, quotes Lewandowski to Welt am Sonntag", "opened": true},
+  {"url": "https://bundesliga.com/en/bundesliga/news/how-robert-lewandowski-family-anna-built-his-record-breaking-foundations-13474", "who": "Bundesliga.com 2020, Anna Lewandowska", "opened": true},
+  {"url": "https://bundesliga.com/en/bundesliga/news/robert-lewandowski-the-bayern-munich-strikers-5-secrets-to-success-17975", "who": "Bundesliga.com 2021 (home gym, no exercises)", "opened": true},
+  {"url": "https://bundesliga.com/en/bundesliga/news/inside-robert-lewandowski-s-pre-match-routine-for-bayern-munich-15587", "who": "Bundesliga.com 2021 from GQ Germany (no exercises)", "opened": true},
+  {"url": "https://recapio.com/digest/robert-lewandowski-me-entrena-thegrefg-by-thegrefg", "who": "AI summary of a TheGrefg video; the page is now closed", "opened": true},
+  {"url": "https://sportskeeda.com/health-and-fitness/robert-lewandowski-s-diet-plan-workout-routine", "who": "Sportskeeda fitness blog (weak)", "opened": false}
+ ]}

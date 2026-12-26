@@ -1,0 +1,72 @@
+{
+ "athlete": "Carlos Alcaraz and Jannik Sinner",
+ "summary": "Alcaraz trains with fitness coach Alberto Lledo and physiotherapist Juanjo Moreno in Murcia; Lledo's aim is a 'hybrid' body that is strong, fast and has endurance, and the only named gym exercises come from Alcaraz's own Instagram clips (2023-2025) as described by Vitonica. Sinner trains with fitness coach Umberto Ferrara (2022-2024, again from July 2025; Marco Panichi in between) and physiotherapist Giacomo Naldi; the ATP says each day starts with mobility, ankle prehab, then strength and speed work. Neither team has published sets, repetitions or full programmes, so most items have null volume.",
+ "sessions": [
+  {"name": "Alcaraz - Gym strength and power (Instagram clip)", "context": "off-season / training block", "source": "https://www.vitonica.com/entrenamiento/calentamiento-carlos-alcaraz-que-se-aleja-mucho-comun-sus-ejercicios-fuerza-para-prevenir-lesiones", "strength": "reported",
+   "exercises": [
+    {"name": "Dumbbell lateral lunge", "heat": null, "near": "cossack-squat", "sets": null, "reps": null, "seconds": null, "note": "dumbbell in each hand; alternate sides", "how": "Stand tall with a dumbbell in each hand at the sides. Take a big step to one side, bend that knee and push the hips back while the other leg stays straight, then push back to the start and repeat to the other side.", "equipment": "dumbbells"},
+    {"name": "Deadlift", "heat": "deadlift", "near": null, "sets": null, "reps": null, "seconds": null, "note": "load not shown in the description", "how": null, "equipment": "barbell"},
+    {"name": "Weighted skier jumps", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "lateral power for court movement", "how": "Hold a light weight at the chest and stand on one leg. Jump sideways to land softly on the other leg, like a speed skater, then jump back. Keep the landing knee over the toes.", "equipment": "light weight (dumbbell or plate)"},
+    {"name": "Explosive squat (jump squat)", "heat": null, "near": "box-jump", "sets": null, "reps": null, "seconds": null, "note": "done last in the clip", "how": "Stand with feet shoulder-width apart. Squat down quickly to about thigh-parallel, then jump straight up as high as possible and land softly back into the next squat.", "equipment": "bodyweight or light load"},
+    {"name": "Flywheel (yo-yo / conical pulley) pull", "heat": null, "near": "one-arm-high-cable-row", "sets": null, "reps": null, "seconds": null, "note": "pull fast, then brake the cable as the flywheel rewinds (eccentric overload); exact movement not described", "how": "Stand facing a flywheel machine holding its strap or handle. Pull the strap out fast and hard, then resist and slow it down with the muscles as the wheel pulls it back in.", "equipment": "flywheel machine"}
+   ]},
+  {"name": "Alcaraz - Pre-match warm-up and activation", "context": "before each match / practice", "source": "https://www.insidehook.com/fitness/carlos-alcaraz-warm-routine", "strength": "weak",
+   "exercises": [
+    {"name": "Copenhagen plank variations", "heat": "copenhagen-plank", "near": null, "sets": null, "reps": null, "seconds": null, "note": "seen before a match vs Sinner; also reported by other outlets", "how": null, "equipment": "bench or partner"},
+    {"name": "Scorpion", "heat": null, "near": "open-book", "sets": null, "reps": null, "seconds": null, "note": "dynamic, alternate legs (Vitonica, from a TikTok reaction video)", "how": "Lie face down with arms out to the sides. Bend one knee and swing that foot up and across the back towards the opposite hand, letting the hips rotate, then return and repeat on the other side.", "equipment": "none"},
+    {"name": "Cat-cow", "heat": "cat-cow", "near": null, "sets": null, "reps": null, "seconds": null, "note": "from a 2024 ATP warm-up video, as described", "how": null, "equipment": "none"},
+    {"name": "Thoracic openers", "heat": null, "near": "open-book", "sets": null, "reps": null, "seconds": null, "note": "exact form not described", "how": "On hands and knees or side-lying, rotate the upper back to open the chest and reach one arm towards the ceiling, then return.", "equipment": "none"},
+    {"name": "Dynamic child's pose", "heat": "childs-pose", "near": null, "sets": null, "reps": null, "seconds": null, "note": "rock in and out instead of holding", "how": null, "equipment": "none"},
+    {"name": "Step-throughs", "heat": null, "near": "worlds-greatest-stretch", "sets": null, "reps": null, "seconds": null, "note": "exact form not described", "how": "From a high plank or bear position, step one leg through under the body to the opposite side while turning the hips and lifting the free hand, then return and switch sides.", "equipment": "none"},
+    {"name": "Wall sit", "heat": "wall-sit", "near": null, "sets": null, "reps": null, "seconds": null, "note": "with air pulses and single-leg pulses", "how": null, "equipment": "wall"},
+    {"name": "Racket ball juggling and ball reaction drills", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "routine came from physio Juanjo Moreno (Alcaraz says)", "how": "Stand relaxed and bounce or keep a tennis ball in the air with a racket (or a stick), or catch balls the physio drops or throws from different sides to wake up hand-eye reaction.", "equipment": "racket, tennis balls"},
+    {"name": "Shadow tennis reaction", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "trainer points a direction, player reacts", "how": "Start in a ready stance. The trainer points left, right, forward or back; move fast in that direction with a shadow forehand or backhand swing, recover to the centre and repeat.", "equipment": "none"}
+   ]},
+  {"name": "Sinner - Daily morning prep (mobility, ankle prehab, strength and speed)", "context": "daily, before court practice", "source": "https://www.atptour.com/en/news/jannik-sinner-entourage-2023", "strength": "direct",
+   "exercises": [
+    {"name": "Morning mobility drills", "heat": null, "near": "worlds-greatest-stretch", "sets": null, "reps": null, "seconds": null, "note": "exercises not named by Ferrara or Naldi", "how": "General mobility flow for hips, ankles, spine and shoulders done before practice; individual drills not named.", "equipment": "none"},
+    {"name": "Ankle prehab", "heat": null, "near": "banded-ankle-eversion", "sets": null, "reps": null, "seconds": null, "note": "because of earlier ankle injuries; feet are taped after; exact drills not named", "how": "Band and balance work for the ankle: push the foot out and in against a band and stand on one leg.", "equipment": "band"},
+    {"name": "Strength and speed work 'to move better'", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Ferrara: plan changes a little each day by how the body responds", "how": "Short strength and acceleration drills after prehab; specific exercises not named.", "equipment": "varies"}
+   ]},
+  {"name": "Sinner - Gym strength (Ferrara method)", "context": "off-season block (December) and maintenance", "source": "https://www.liberoquotidiano.it/news/sport/38944539/jannik-sinner-umberto-ferrara-torturatore-senza-racchetta-violenza/", "strength": "reported",
+   "exercises": [
+    {"name": "Kettlebell strength work", "heat": null, "near": "kettlebell-swing", "sets": null, "reps": null, "seconds": null, "note": "Ferrara names kettlebells, free weights and machines; no exercises named", "how": "Kettlebell lifts such as swings and squats with hips hinging back and driving forward; exact exercises not given.", "equipment": "kettlebell"},
+    {"name": "Band shoulder exercises", "heat": null, "near": "banded-shoulder-external-rotation", "sets": null, "reps": null, "seconds": null, "note": "Ferrara: elastic bands for the shoulders; exact exercises not named", "how": "Hold a band with the elbow at the side bent 90 degrees and rotate the forearm outward and back slowly.", "equipment": "resistance band"},
+    {"name": "Medicine ball work", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "Il Sole 24 Ore lists it in his method; no form given", "how": "Throw a medicine ball hard against a wall with a rotation like a forehand or backhand, catch and repeat.", "equipment": "medicine ball"},
+    {"name": "Mixed racket-and-ball physical drills", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Sinner prefers these to pure gym work; designed by Ferrara", "how": "Movement and conditioning drills done on court with a racket and balls instead of in the gym; not described in detail.", "equipment": "racket, balls"},
+    {"name": "Foam rolling", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "recovery", "how": "Lie on a foam roller under a muscle (thigh, calf, back) and roll slowly back and forth with body weight.", "equipment": "foam roller"}
+   ]}
+ ],
+ "week": "No source gives a weekly count. Sinner: daily prep before practice; heavy gym in the December off-season, lighter load during tournaments; after a loss he trains morning and afternoon (2021).",
+ "facts": [
+  {"text": "Lledo: speed is a form of strength; Alcaraz must be strong and fast but also have metabolic endurance for 4-5 hour best-of-five matches. He gained about 4 kg in one year (about 2 kg muscle).", "source": "https://www.puntodebreak.com/2022/03/13/alcaraz-llegado-cuerpo-ideal"},
+  {"text": "Alcaraz's named gym clip: dumbbell lateral lunges, deadlift, weighted skier jumps, explosive squats last; other clips show a flywheel (conical pulley / yo-yo) machine.", "source": "https://www.vitonica.com/entrenamiento/calentamiento-carlos-alcaraz-que-se-aleja-mucho-comun-sus-ejercicios-fuerza-para-prevenir-lesiones"},
+  {"text": "At Queen's 2025 Alcaraz did blood flow restriction training with bands around the thighs before a light warm-up.", "source": "https://www.atptour.com/en/news/alcaraz-practise-london-2025-thursday"},
+  {"text": "Moreno: pre-season covers recovery, then strength, mobility, endurance and injury prevention, then technique and load planning.", "source": "https://www.tennis365.com/tennis-news/inside-carlos-alcarazs-pre-season-2027-physio-full-training-plan"},
+  {"text": "Sinner's day: Naldi runs mobility and preventive work and tapes the feet; Ferrara does morning mobility, ankle prehab, then strength and speed; then 1.5 h on court and 1 h technique in the afternoon.", "source": "https://www.atptour.com/en/news/jannik-sinner-entourage-2023"},
+  {"text": "Ferrara (Repubblica, via Libero 2024): kettlebells, weights, machines, bands for shoulders, foam roller, much road running plus bike and treadmill; about 3 kg muscle added.", "source": "https://www.liberoquotidiano.it/news/sport/38944539/jannik-sinner-umberto-ferrara-torturatore-senza-racchetta-violenza/"},
+  {"text": "Sinner (2021): gym is strength, mobility and stability; strength is his favourite; he does not like endurance work but needs it.", "source": "https://www.oasport.it/2021/06/tennis-jannik-sinner-devo-mettere-su-muscoli-non-ne-ho-molti-lavoro-su-mobilita-e-forza/"},
+  {"text": "Sinner's method also lists medicine ball, treadmill/bike, and focus drills watching a small ball; heavy gym in December, lighter in tournaments.", "source": "https://en.ilsole24ore.com/art/jannik-sinner-gets-back-into-shape-whilst-sailing-the-high-seas-AJaLrwW"}
+ ],
+ "not_confirmed": [
+  "Men's Health Australia 'Alcaraz complete workout' (dumbbell press, pull-ups, push-ups, rotational ball throws) has no trainer source.",
+  "InsideHook's longer warm-up list mixes Alcaraz clips with other athletes' videos (banded walks, knee drives, single-leg bridges come from Emma Coburn; lunges and marches are the author's ideas).",
+  "No published sets or repetitions exist for either player from Lledo, Moreno, Ferrara, Panichi or Naldi.",
+  "Panichi (Sinner, Sep 2024-Jun 2025) talked only about method (daily variety, sports outside the gym), not exercises."
+ ],
+ "sources": [
+  {"url": "https://www.puntodebreak.com/2022/03/13/alcaraz-llegado-cuerpo-ideal", "who": "Alberto Lledo interview", "opened": true},
+  {"url": "https://www.tennis365.com/atp-tour/carlos-alcaraz-news-trainer-intense-fitness-program", "who": "Tennis365 summary of Lledo interview", "opened": true},
+  {"url": "https://www.vitonica.com/entrenamiento/calentamiento-carlos-alcaraz-que-se-aleja-mucho-comun-sus-ejercicios-fuerza-para-prevenir-lesiones", "who": "Vitonica describing Alcaraz and Moreno social clips", "opened": true},
+  {"url": "https://www.insidehook.com/fitness/carlos-alcaraz-warm-routine", "who": "InsideHook writer (mixed sources)", "opened": true},
+  {"url": "https://www.atptour.com/en/news/alcaraz-practise-london-2025-thursday", "who": "ATP reporter at practice", "opened": true},
+  {"url": "https://www.tennis365.com/tennis-news/inside-carlos-alcarazs-pre-season-2027-physio-full-training-plan", "who": "Juanjo Moreno Instagram via Tennis365", "opened": true},
+  {"url": "https://www.puntodebreak.com/en/2026/08/04/this-is-how-alcarazs-preparation-is-going-latest-videos-before-traveling-to-the-united", "who": "Punto de Break (on-court only)", "opened": true},
+  {"url": "https://www.atptour.com/en/news/jannik-sinner-entourage-2023", "who": "ATP with Ferrara, Naldi, Vagnozzi quotes", "opened": true},
+  {"url": "https://www.liberoquotidiano.it/news/sport/38944539/jannik-sinner-umberto-ferrara-torturatore-senza-racchetta-violenza/", "who": "Ferrara interview to Repubblica, via Libero", "opened": true},
+  {"url": "https://www.oasport.it/2021/06/tennis-jannik-sinner-devo-mettere-su-muscoli-non-ne-ho-molti-lavoro-su-mobilita-e-forza/", "who": "Sinner at Technogym Village", "opened": true},
+  {"url": "https://en.ilsole24ore.com/art/jannik-sinner-gets-back-into-shape-whilst-sailing-the-high-seas-AJaLrwW", "who": "Il Sole 24 Ore", "opened": true},
+  {"url": "https://www.tennis365.com/tennis-news/martian-jannik-sinners-teammate-world-no-2s-relentless-pre-season-training", "who": "Darderi via Tennis365 (no exercises)", "opened": true},
+  {"url": "https://www.essentiallysports.com/tennis-news-jannik-sinner-s-bizarre-pre-match-ritual-brings-back-memories-of-rafael-nadal-s-long-list", "who": "EssentiallySports (rituals, no exercises)", "opened": true}
+ ]
+}

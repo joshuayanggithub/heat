@@ -1,0 +1,80 @@
+{"athlete": "Cristiano Ronaldo (part 2: warm-up, mobility, activation, ankle weights, pool, recovery)",
+ "summary": "Published facts on Ronaldo's non-gym work are thin: sources give the type of work (core, activation, fast feet with ankle weights, swimming, hot/cold, ice bath and sauna) but almost never sets, repetitions or named stretches. The best witnesses are Manchester United staff and team-mates from 2003-2009 (power coach Mick Clegg, Tony Strudwick, Darren Fletcher, Carlos Tevez) and Portugal team-mate Jose Fonte; Ronaldo's own words only describe the warm-up (laps, stretching, cardio, sprint drills). No published Pilates routine, mobility routine or named stretch from Ronaldo, a club physiotherapist or a trainer was found.",
+ "sessions": [
+  {"name": "Team training warm-up (his own description)", "context": "before each training session", "source": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi", "strength": "reported",
+   "exercises": [
+    {"name": "Easy laps of the pitch", "heat": null, "near": "high-knees", "sets": null, "reps": "a few laps", "seconds": null, "note": "easy jog to raise body heat", "how": "Easy relaxed jog around the edge of the pitch, upright posture, arms swing loosely at the sides, short quiet steps.", "equipment": "none"},
+    {"name": "Stretching (type not stated)", "heat": null, "near": "leg-swing-front", "sets": null, "reps": null, "seconds": null, "note": "Ronaldo names 'stretching' only; no specific stretch is published. Use a standard dynamic leg series.", "how": "Standing tall with one hand on a support, swing one straight leg forward and back through a comfortable range, then change sides.", "equipment": "none"},
+    {"name": "Cardio warm-up exercises", "heat": "skips", "near": "heel-kicks", "sets": null, "reps": null, "seconds": null, "note": "not named; skips, heel kicks, high knees are a fair reading", "how": null, "equipment": "none"},
+    {"name": "Sprint drills", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "'a lot of sprinting drills in training'; he says add sprints to every workout", "how": "From a split stance, drive forward hard for 10-20 m with strong arm action and a forward lean, then walk back to recover.", "equipment": "none"}
+   ]},
+  {"name": "Early-morning core and activation with Mick Clegg (Manchester United)", "context": "in season, before team training, 2003-2009", "source": "https://www.sportsjoe.ie/football/cristiano-ronaldo-man-united-solskjaer-174293", "strength": "reported",
+   "exercises": [
+    {"name": "Core work (exercises not named)", "heat": null, "near": "plank", "sets": null, "reps": null, "seconds": null, "note": "Clegg: gym early each morning doing core work first. Clegg's core method is based on boxing (joe.co.uk), but no exercise list is given.", "how": "Not described in sources; plank, dead bug, side plank are generic stand-ins.", "equipment": "gym"},
+    {"name": "Activation (exercises not named)", "heat": null, "near": "banded-lateral-walk", "sets": null, "reps": null, "seconds": null, "note": "Clegg: core work, then activation, then football training. Content not described.", "how": "Not described in sources; mini-band lateral walks and glute bridges are generic stand-ins.", "equipment": "unknown"},
+    {"name": "Light-reaction drill (D2-type board)", "heat": null, "near": null, "sets": null, "reps": null, "seconds": 60, "note": "Clegg says Ronaldo used a similar reaction machine after training; the 60 s test (turn off as many lights as you can) is the academy version in the same article. Ronaldo's own score not given.", "how": "Stand in an athletic stance facing a board or set of lights; as each light comes on, hit it with the hand (or swipe a floor light with the foot) as fast as possible, then return to the start stance.", "equipment": "reaction lights (phone app or cones as substitute)"}
+   ]},
+  {"name": "Fast feet with ankle weights", "context": "extra work around team training, Manchester United", "source": "https://www.goal.com/en-us/news/fletcher-reveals-man-utd-stars-used-to-laugh-at-ronaldo-for-bizarre-training-routine/lafvuklm3qqv1e27k8i1zw8o6", "strength": "reported",
+   "exercises": [
+    {"name": "Fast-feet footwork wearing ankle weights", "heat": null, "near": "crossover-steps", "sets": null, "reps": null, "seconds": null, "note": "Fletcher (Sky Sports, 2018): ankle weights on for training and doing fast feet. Load not given.", "how": "With light weights strapped above each ankle, stand on the balls of the feet with knees soft and do very quick small steps (in place, in and out of a ladder, or around a ball), staying low and light.", "equipment": "ankle weights, optional agility ladder"},
+    {"name": "Ball skills and passing wearing ankle weights", "heat": null, "near": null, "sets": null, "reps": null, "seconds": 1200, "note": "Strudwick (FourFourTwo): about 20 minutes alone in the enclosed astro 'cage', passing and skills, then ankle weights found on the turf; 'about quick feet'.", "how": "With ankle weights on, pass a ball against a wall and do quick touches, step-overs and close dribbling in a small space for a set time.", "equipment": "ankle weights, ball, wall"}
+   ]},
+  {"name": "After-training recovery and pool", "context": "after team training, Manchester United 2007-2009", "source": "https://worldsoccertalk.com/news/cristiano-ronaldos-daily-habits-revealed-as-carlos-tevez-singles-out-what-cr7-did-after-training-that-left-manchester-united-teammates-stunned/", "strength": "reported",
+   "exercises": [
+    {"name": "Hot and cold (contrast) treatment", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Tevez: after extra pitch work (free kicks, shooting, 1v1) he did hot and cold treatments. Times not given.", "how": "Alternate a hot pool, sauna or shower with a cold plunge or cold shower; this is a recovery block, not a movement to animate.", "equipment": "hot pool / sauna, cold pool"},
+    {"name": "Swimming", "heat": null, "near": null, "sets": null, "reps": null, "seconds": 2100, "note": "Tevez: 30-40 minutes in an Olympic-size pool after hot/cold. Stroke and pace not given; 2100 s = midpoint.", "how": "Steady easy swimming of lengths in a pool for a set time; front crawl at a relaxed, continuous pace.", "equipment": "pool"}
+   ]},
+  {"name": "Post-training extras with Portugal / Sporting (Fonte)", "context": "after training", "source": "https://www.fourfourtwo.com/news/push-ups-in-the-shower-and-2am-saunas-former-teammate-reveals-secrets-behind-cristiano-ronaldos-success", "strength": "reported",
+   "exercises": [
+    {"name": "Push-ups after training", "heat": "push-up", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Fonte (BBC column, 2024): did more push-ups than anyone in the shower area after training. Count not given.", "how": null, "equipment": "none"},
+    {"name": "Ice bath and sauna", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Fonte: whole squad did ice baths and saunas at 2 am (after matches) because of him. Times not given.", "how": "Recovery block, not a movement: sit in cold water, then in a sauna.", "equipment": "ice bath, sauna"}
+   ]},
+  {"name": "Home band work and short sprints (Georgina Rodriguez video)", "context": "off-season / pre-season, Riyadh, July 2024", "source": "https://www.goal.com/en-my/lists/cristiano-ronaldo-back-grind-georgina-rodriguez-films-al-nassr-superstar-training-sprints-kids-poolside-kickaround/blt89aff59cd0b1314b", "strength": "reported",
+   "exercises": [
+    {"name": "Resistance band exercises (not specified)", "heat": null, "near": "banded-lateral-walk", "sets": null, "reps": null, "seconds": null, "note": "article only says 'resistance exercises using bands' before sprints", "how": "Not described in source.", "equipment": "resistance bands"},
+    {"name": "Short sprints", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "'a series of short sprints' after the band work; distance not given", "how": "Sprint hard over a short distance (about 10-20 m) from a standing start, walk back, repeat.", "equipment": "none"}
+   ]},
+  {"name": "Bedroom abs (his tip)", "context": "daily, at home, morning or before bed", "source": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi", "strength": "reported",
+   "exercises": [
+    {"name": "Abs workout on waking or before bed (exercises not named)", "heat": null, "near": "dead-bug", "sets": null, "reps": null, "seconds": null, "note": "Ronaldo quote: you can do abs in your bedroom when you wake up or before bed. No exercise list.", "how": "Not described; floor core work such as dead bug, plank, side plank as stand-ins.", "equipment": "none"}
+   ]},
+  {"name": "Lockdown and rehab conditioning (sports-scientist analysis)", "context": "2020 lockdown at home; recovery days", "source": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes", "strength": "reported",
+   "exercises": [
+    {"name": "Hill (driveway) sprints", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "short explosive runs up a steep driveway; Simon Brundish rates 7/10", "how": "Sprint hard up a steep slope for a short distance with a strong forward lean and high knee drive, then walk down to recover.", "equipment": "hill"},
+    {"name": "Underwater treadmill running", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "water resistance with low joint load; Brundish: good for rehab on recovery days", "how": "Walk or run on a treadmill in waist- to chest-deep water.", "equipment": "underwater treadmill (or deep-water running in a pool)"}
+   ]}
+ ],
+ "week": "No good source for a mobility/Pilates count. Strength-gym frequency (about five sessions a week) comes only from secondary write-ups and is the other agent's topic.",
+ "facts": [
+  {"text": "Ronaldo describes the training warm-up as a few laps of the pitch, stretching and cardio warm-up exercises, and says the team does a lot of sprint drills.", "source": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi"},
+  {"text": "Mick Clegg: at United, Ronaldo came to the gym early each morning for core work, then activation, then football training; after extra pitch work he went back to the gym for leg power work.", "source": "https://www.sportsjoe.ie/football/cristiano-ronaldo-man-united-solskjaer-174293"},
+  {"text": "Clegg: Ronaldo used a light-reaction machine after training; Ronaldo and Scholes were very good at reaction work. Before United he built strength with weights, swimming and stadium-stair runs.", "source": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory"},
+  {"text": "Darren Fletcher: Ronaldo wore ankle weights in training and did fast-feet work; team-mates laughed but respected it.", "source": "https://www.goal.com/en-us/news/fletcher-reveals-man-utd-stars-used-to-laugh-at-ronaldo-for-bizarre-training-routine/lafvuklm3qqv1e27k8i1zw8o6"},
+  {"text": "Tony Strudwick: Ronaldo did about 20 minutes of solo passing and skills in the astro cage, wearing ankle weights, for quick feet.", "source": "https://www.fourfourtwo.com/performance/training/ronaldos-training-ground-secrets"},
+  {"text": "Carlos Tevez: order after training was extra free kicks/shooting/1v1, then hot and cold treatment, then 30-40 min swimming in an Olympic-size pool; he also did gym before training.", "source": "https://worldsoccertalk.com/news/cristiano-ronaldos-daily-habits-revealed-as-carlos-tevez-singles-out-what-cr7-did-after-training-that-left-manchester-united-teammates-stunned/"},
+  {"text": "Jose Fonte: push-ups after training, extra gym work, and squad ice baths and saunas at 2 am because of Ronaldo.", "source": "https://www.fourfourtwo.com/news/push-ups-in-the-shower-and-2am-saunas-former-teammate-reveals-secrets-behind-cristiano-ronaldos-success"},
+  {"text": "A widely shared Ronaldo quote calls one home leg routine 'an important stretching technique', but the article does not describe the movement.", "source": "https://sportsjoe.ie/football/cristiano-ronaldo-leg-exercises-training-regime-111560"}
+ ],
+ "not_confirmed": [
+  "Pilates / reformer Pilates as part of his routine: repeated by many sites (Studio Pilates, gym blogs, Mail on Sunday 2021 per search snippet) but no quote from Ronaldo, a trainer or a physio was found, and no exercise list exists.",
+  "Any named Ronaldo stretching or mobility routine on fitness blogs (for example 'CR7 flexibility training' pages): no traceable origin.",
+  "WHOOP podcast 2025 claims (about 7 h sleep, 'train 2 h, rest 2 h'): seen only in secondary write-ups via search; the WHOOP page and transcript could not be opened.",
+  "Five 90-minute naps a day: comes from sleep coach Nick Littlehales's general method via the Daily Mail, repeated by Goal; not a confirmed Ronaldo schedule.",
+  "Home cryotherapy chamber cost, temperature (-110 to -160 C) and frequency (twice a week): figures conflict between outlets.",
+  "Underwater treadmill and hill sprints: from an ESPN sports-scientist rating of social-media clips, not from Ronaldo's staff."
+ ],
+ "sources": [
+  {"url": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi", "who": "Goal.com compiling Ronaldo quotes (warm-up, sprints, abs)", "opened": true},
+  {"url": "https://www.sportsjoe.ie/football/cristiano-ronaldo-man-united-solskjaer-174293", "who": "SportsJOE quoting Mick Clegg and Solskjaer", "opened": true},
+  {"url": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory", "who": "FourFourTwo visit to Mick Clegg's gym", "opened": true},
+  {"url": "https://www.goal.com/en-us/news/fletcher-reveals-man-utd-stars-used-to-laugh-at-ronaldo-for-bizarre-training-routine/lafvuklm3qqv1e27k8i1zw8o6", "who": "Darren Fletcher via Sky Sports, reported by Goal (2018)", "opened": true},
+  {"url": "https://www.fourfourtwo.com/performance/training/ronaldos-training-ground-secrets", "who": "Tony Strudwick, Man Utd head of performance, FourFourTwo", "opened": true},
+  {"url": "https://worldsoccertalk.com/news/cristiano-ronaldos-daily-habits-revealed-as-carlos-tevez-singles-out-what-cr7-did-after-training-that-left-manchester-united-teammates-stunned/", "who": "Carlos Tevez on a livestream, reported by World Soccer Talk", "opened": true},
+  {"url": "https://www.fourfourtwo.com/news/push-ups-in-the-shower-and-2am-saunas-former-teammate-reveals-secrets-behind-cristiano-ronaldos-success", "who": "Jose Fonte BBC column, FourFourTwo (2024)", "opened": true},
+  {"url": "https://www.goal.com/en-my/lists/cristiano-ronaldo-back-grind-georgina-rodriguez-films-al-nassr-superstar-training-sprints-kids-poolside-kickaround/blt89aff59cd0b1314b", "who": "Goal describing Georgina Rodriguez's Instagram video (2024)", "opened": true},
+  {"url": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes", "who": "ESPN with sports scientist Simon Brundish", "opened": true},
+  {"url": "https://sportsjoe.ie/football/cristiano-ronaldo-leg-exercises-training-regime-111560", "who": "SportsJOE 2017 interview with Ronaldo (PokerStars campaign)", "opened": true},
+  {"url": "https://foxsports.com/stories/soccer/cristiano-ronaldo-posts-video-of-bizarre-leg-workout-on-instagram", "who": "Fox Sports on a 2016 Instagram leg video (no exercise detail)", "opened": true},
+  {"url": "https://www.studiopilates.com/?p=4445", "who": "Studio Pilates promotional article on Ronaldo Pilates", "opened": false},
+  {"url": "https://www.whoop.com/us/en/thelocker/podcast-272-cristiano-ronaldo-the-worlds-best-footballer-like-youve-never/", "who": "WHOOP podcast page (403 Forbidden)", "opened": false}
+ ]}

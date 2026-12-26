@@ -1,0 +1,142 @@
+# XcodeGen spec. Regenerate the project with:  xcodegen generate
+# Heat: record pickleball, basketball and soccer on the Apple Watch with full GPS; see the heatmap on the iPhone.
+name: Heat
+options:
+  bundleIdPrefix: com.joshuayanggithub
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  xcodeVersion: "27.0"
+  createIntermediateGroups: true
+
+configFiles:                                  # your team ID: copy Config/Local.xcconfig.example to Config/Local.xcconfig
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: 19
+  configs:
+    Debug:
+      SWIFT_OPTIMIZATION_LEVEL: "-O"      # the 3D body and figure are far too slow without it; DEBUG code stays in
+
+packages:
+  HeatCore:
+    path: Packages/HeatCore
+
+targets:
+  Heat:
+    type: application
+    platform: iOS
+    sources: [iOS/Heat]
+    dependencies:
+      - package: HeatCore
+      - target: HeatWatch
+      - sdk: HealthKit.framework
+    info:
+      path: iOS/Heat/Info.plist
+      properties:
+        CFBundleDisplayName: Heat
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSHealthShareUsageDescription: Heat reads your workouts, their GPS routes and heart rate to draw heatmaps and to show your training. If you connect your own computer, Heat sends it your workouts, but no routes and no heart rate.
+        NSHealthUpdateUsageDescription: Heat saves each strength session that you log on the iPhone as a workout. The watch app saves your games.
+        ITSAppUsesNonExemptEncryption: false
+    entitlements:
+      path: iOS/Heat/Heat.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.joshuayanggithub.heat
+        TARGETED_DEVICE_FAMILY: "1"
+
+  HeatWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - watchOS/HeatWatch
+      - path: iOS/Heat/Figure                 # only the small pictures of the exercises (0.7 MB)
+        name: Pictures
+        includes: ["*.jpg"]
+        buildPhase: resources
+    dependencies:
+      - package: HeatCore
+      - sdk: HealthKit.framework
+    info:
+      path: watchOS/HeatWatch/Info.plist
+      properties:
+        CFBundleDisplayName: Heat
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: com.joshuayanggithub.heat
+        WKRunsIndependentlyOfCompanionApp: false
+        WKBackgroundModes: [workout-processing]
+        # GPS keeps running with the screen off (allowsBackgroundLocationUpdates needs this mode)
+        UIBackgroundModes: [location]
+        NSHealthShareUsageDescription: Heat reads heart rate during your game.
+        NSHealthUpdateUsageDescription: Heat saves each game as a workout with its GPS route.
+        NSLocationWhenInUseUsageDescription: Heat records your position during a game to draw where you played.
+        ITSAppUsesNonExemptEncryption: false
+    entitlements:
+      path: watchOS/HeatWatch/HeatWatch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.joshuayanggithub.heat.watchkitapp
+        TARGETED_DEVICE_FAMILY: "4"
+        SKIP_INSTALL: YES
+
+  HeatUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [iOS/HeatUITests]
+    dependencies:
+      - target: Heat
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.joshuayanggithub.heat.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+
+  HeatWatchUITests:
+    type: bundle.ui-testing
+    platform: watchOS
+    sources: [watchOS/HeatWatchUITests]
+    dependencies:
+      - target: HeatWatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.joshuayanggithub.heat.watchkitapp.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "4"
+
+schemes:
+  Heat:
+    build:
+      targets:
+        Heat: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [HeatUITests]
+  HeatWatch:
+    build:
+      targets:
+        HeatWatch: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [HeatWatchUITests]

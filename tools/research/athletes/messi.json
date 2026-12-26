@@ -1,0 +1,383 @@
+{
+ "athlete": "Lionel Messi",
+ "summary": "No trainer or club has ever published Messi's own gym, strength or core program; the published facts are about who looks after him and when, not about exercises. At Barcelona (from 2008) physio Juanjo Brau worked one to one with him for about 45 minutes before and 30 minutes after each session, mostly stretching and muscle relaxation; at Inter Miami (2023 onward) strength coach Ben Young says he does his own activation and strength sessions. The well-known 'Messi speed workout' (pillar skips, hurdle hops, split squat jumps) is a 'train like Messi' plan by Craig Friedman of Athletes' Performance (now EXOS), published by ESPN Insider around 2009, not a routine Messi was shown to do.",
+ "sessions": [
+  {
+   "name": "Linear speed workout ('Messi speed workout', Friedman design)",
+   "context": "Alternate with the multidirectional workout on different days (Friedman's advice as relayed). Designed to train the qualities Messi shows, NOT Messi's own routine.",
+   "source": "https://manofmany.com/culture/fitness/lionel-messis-football-diet-workout-plan",
+   "strength": "weak",
+   "exercises": [
+    {
+     "name": "Pillar bridge (front)",
+     "heat": "plank",
+     "near": null,
+     "sets": 2,
+     "reps": null,
+     "seconds": 30,
+     "note": "movement preparation",
+     "how": null,
+     "equipment": "none"
+    },
+    {
+     "name": "Knee hug lunge",
+     "heat": null,
+     "near": "walking-lunge",
+     "sets": 1,
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "movement preparation",
+     "how": "Stand tall, pull one knee to the chest with both hands and rise on the toes of the standing foot. Release and step forward into a long lunge, back knee near the floor, then stand and repeat on the other side.",
+     "equipment": "none"
+    },
+    {
+     "name": "Inverted hamstring stretch",
+     "heat": null,
+     "near": "one-leg-hinge-reach",
+     "sets": 1,
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "movement preparation",
+     "how": "Stand on one leg, arms out to the sides. Hinge at the hip so the torso and the free leg form one straight line parallel to the floor, hold briefly, return to standing and step forward to switch legs.",
+     "equipment": "none"
+    },
+    {
+     "name": "Pillar skip (linear)",
+     "heat": null,
+     "near": "skips",
+     "sets": 1,
+     "reps": null,
+     "seconds": null,
+     "note": "15 yards",
+     "how": "An A-skip with a stiff, tall trunk: drive one knee up to hip height with the toes pulled up while the opposite arm swings forward, land on the ball of the foot under the hip, and alternate with a rhythmic skip.",
+     "equipment": "none"
+    },
+    {
+     "name": "Two-foot rapid response (linear)",
+     "heat": null,
+     "near": "skips",
+     "sets": 2,
+     "reps": null,
+     "seconds": 5,
+     "note": "fast, short ground contacts",
+     "how": "Stand tall with feet hip-width and knees soft. Bounce on the balls of both feet as fast as possible with very small hops forward and back, ankles stiff, heels never touching the ground.",
+     "equipment": "none"
+    },
+    {
+     "name": "Hurdle hop",
+     "heat": null,
+     "near": "box-jump",
+     "sets": "2-3",
+     "reps": "5 hurdles",
+     "seconds": null,
+     "note": "plyometrics",
+     "how": "Stand behind a row of low hurdles. Jump off both feet over the first hurdle, land softly on both feet and rebound straight away over the next, keeping ground time short.",
+     "equipment": "mini hurdles"
+    },
+    {
+     "name": "Split squat jump",
+     "heat": null,
+     "near": "bulgarian-split-squat",
+     "sets": "2-3",
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "plyometrics",
+     "how": "Start in a split stance, front and back knees bent near 90 degrees. Jump straight up explosively and land in the same split stance, absorbing the landing into the next rep.",
+     "equipment": "none"
+    },
+    {
+     "name": "Acceleration wall drill (march, single exchange, triple exchange)",
+     "heat": null,
+     "near": "high-knees",
+     "sets": 2,
+     "reps": "5 each side (each version)",
+     "seconds": null,
+     "note": "movement skills, three versions",
+     "how": "Lean into a wall with straight arms so the body is a straight line at about 45 degrees, on the balls of the feet. Drive one knee up and hold, then switch legs once (single) or three times fast (triple), keeping the body line.",
+     "equipment": "wall"
+    },
+    {
+     "name": "Acceleration (split stance)",
+     "heat": null,
+     "near": null,
+     "sets": "3-5",
+     "reps": "1 x 10 yards",
+     "seconds": null,
+     "note": "movement skills",
+     "how": "Start standing in a split stance, front foot forward and weight on it. Lean forward and sprint 10 yards with powerful arm drive and low, pushing first steps.",
+     "equipment": "cones"
+    },
+    {
+     "name": "Acceleration to base",
+     "heat": null,
+     "near": null,
+     "sets": "3-5",
+     "reps": "1 x 10 yards",
+     "seconds": null,
+     "note": "movement skills; sprint then stop",
+     "how": "Sprint 10 yards and then stop under control in an athletic base: feet wider than the hips, hips low, chest over the knees.",
+     "equipment": "cones"
+    }
+   ]
+  },
+  {
+   "name": "Multidirectional speed workout ('Messi speed workout', Friedman design)",
+   "context": "Same warm-up as the linear day but lateral. Designed to train like Messi, not his own routine.",
+   "source": "https://manofmany.com/culture/fitness/lionel-messis-football-diet-workout-plan",
+   "strength": "weak",
+   "exercises": [
+    {
+     "name": "Pillar bridge (front)",
+     "heat": "plank",
+     "near": null,
+     "sets": 2,
+     "reps": null,
+     "seconds": 30,
+     "note": "movement preparation",
+     "how": null,
+     "equipment": "none"
+    },
+    {
+     "name": "Knee hug lunge",
+     "heat": null,
+     "near": "walking-lunge",
+     "sets": 1,
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "as linear day",
+     "how": "See linear day.",
+     "equipment": "none"
+    },
+    {
+     "name": "Inverted hamstring stretch",
+     "heat": null,
+     "near": "one-leg-hinge-reach",
+     "sets": 1,
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "as linear day",
+     "how": "See linear day.",
+     "equipment": "none"
+    },
+    {
+     "name": "Pillar skip (lateral)",
+     "heat": null,
+     "near": "skips",
+     "sets": 1,
+     "reps": null,
+     "seconds": null,
+     "note": "10 yards each side",
+     "how": "Skip sideways with a tall, stiff trunk: drive the lead knee up and out while the feet stay under the hips, push off the trail leg and land on the balls of the feet.",
+     "equipment": "none"
+    },
+    {
+     "name": "Two-foot rapid response (linear)",
+     "heat": null,
+     "near": "skips",
+     "sets": 2,
+     "reps": null,
+     "seconds": 5,
+     "note": "as linear day",
+     "how": "See linear day.",
+     "equipment": "none"
+    },
+    {
+     "name": "Lateral hurdle hop",
+     "heat": null,
+     "near": "box-jump",
+     "sets": "2-3",
+     "reps": "5 hurdles each side",
+     "seconds": null,
+     "note": "plyometrics",
+     "how": "Stand side-on to a row of low hurdles. Jump sideways off both feet over each hurdle in turn, landing softly and rebounding at once.",
+     "equipment": "mini hurdles"
+    },
+    {
+     "name": "Lateral bound",
+     "heat": null,
+     "near": "eleven-bounding",
+     "sets": "2-3",
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "plyometrics; stick each landing",
+     "how": "Stand on one leg, sink into the hip and push off sideways as far as possible, landing on the opposite leg with the knee over the foot. Hold the landing, then bound back.",
+     "equipment": "none"
+    },
+    {
+     "name": "Lateral shuffle to cut",
+     "heat": null,
+     "near": "eleven-plant-cut",
+     "sets": "2-3",
+     "reps": "4 each side",
+     "seconds": null,
+     "note": "movement skills",
+     "how": "Shuffle sideways in a low athletic stance for a few steps, then plant the outside foot and cut hard into a forward sprint for a few yards.",
+     "equipment": "cones"
+    },
+    {
+     "name": "3-hurdle drill (stabilization, continuous, to drop step)",
+     "heat": null,
+     "near": null,
+     "sets": "2-3",
+     "reps": "3 (drop-step version: 3 each side)",
+     "seconds": null,
+     "note": "three versions",
+     "how": "Three low hurdles in a line, stand side-on. Step laterally over them with high knees; stabilization version stops and holds on one leg after each hurdle, continuous goes without pauses, drop-step version ends by opening the hips and sprinting off.",
+     "equipment": "mini hurdles"
+    },
+    {
+     "name": "Mirror drill",
+     "heat": null,
+     "near": "side-shuffle",
+     "sets": "3-4",
+     "reps": null,
+     "seconds": "5-10",
+     "note": "partner reaction",
+     "how": "Face a partner in an athletic stance. The partner shuffles and sprints short distances in any direction and you copy each move as fast as possible.",
+     "equipment": "partner"
+    }
+   ]
+  },
+  {
+   "name": "Weighted chin-ups with Bret Contreras",
+   "context": "MLS off-season, December 2023, Glute Lab (Miami area), shown in Antonela Roccuzzo's Instagram story captioned 'Chin ups'",
+   "source": "https://bolavip.com/en/amp/soccer/lionel-messi-hits-the-gym-with-antonelas-trainer-bret-contreras-aka-glute-guy-20231205-BUS-90019.html",
+   "strength": "reported",
+   "exercises": [
+    {
+     "name": "Weighted chin-up",
+     "heat": "chin-up",
+     "near": "pull-up",
+     "sets": null,
+     "reps": null,
+     "seconds": null,
+     "note": "weight hung from a dip belt between the legs",
+     "how": null,
+     "equipment": "pull-up bar, dip belt, plate"
+    }
+   ]
+  },
+  {
+   "name": "One-to-one physio sessions with Juanjo Brau (Barcelona)",
+   "context": "Daily, before and after each team training, from 2008 (Guardiola era) onward",
+   "source": "https://www.goal.com/en-gb/news/how-messi-went-from-injury-prone-teenager-to-bionic-man/bltc57a1278697d35b5",
+   "strength": "reported",
+   "exercises": [
+    {
+     "name": "Stretching and muscle relaxation with the physio",
+     "heat": null,
+     "near": "strap-hamstring-stretch",
+     "sets": null,
+     "reps": null,
+     "seconds": 2700,
+     "note": "about 45 min before training and about 30 min after; exact stretches never published",
+     "how": "Assisted stretching on a treatment table: the physio moves each leg through hamstring, hip and calf stretches while the player lies relaxed.",
+     "equipment": "treatment table, physio"
+    }
+   ]
+  }
+ ],
+ "week": "No source gives Messi's own weekly count. Friedman's plan: alternate workout 1 and workout 2 on different days. Brau sessions: every training day. In 2026 Rodrigo De Paul said he and Messi added a second daily session ('double shift') with a dedicated trainer at Inter Miami, content not given.",
+ "facts": [
+  {
+   "text": "After a March 2008 thigh tear (his 7th injury in 2 years), Guardiola told physio Juanjo Brau to watch Messi closely; Brau did about 45 minutes one to one before and 30 minutes after each session. Brau: the work is long term. Diet (fish, vegetables), daily vitamins and more sleep were also changed.",
+   "source": "https://www.goal.com/en-gb/news/how-messi-went-from-injury-prone-teenager-to-bionic-man/bltc57a1278697d35b5"
+  },
+  {
+   "text": "Inter Miami head of strength and conditioning Ben Young: Messi is first in and last out, does his own individual activation and strength sessions, does all his recovery, massage and treatment, and trains the day after returning from Argentina duty. No exercises named.",
+   "source": "https://www.beinsports.com/en-us/soccer/mls/articles-video/messi-s-secret-to-staying-on-top-at-36-2024-06-06"
+  },
+  {
+   "text": "Craig Friedman (Athletes' Performance) told ESPN that Messi has very high rate of force development, an excellent power-to-weight ratio, and stability at ankles, hips and torso; this is the context of the 'train like Messi' speed plan.",
+   "source": "https://www.goal.com/en/news/what-are-lionel-messis-diet-workout-and-training-secrets/212dtr4u2i61ayjpjiekd31l"
+  },
+  {
+   "text": "Rodrigo De Paul (May 2026) said he and Messi started an extra 'double shift' of training with a dedicated trainer two to three months earlier, aiming for top shape for the 2026 World Cup.",
+   "source": "https://www.foxsports.com/stories/soccer/double-training-for-lionel-messi-how-argentine-goat-is-preparing-for-2026-world-cup-as-rodrigo-de-paul-lifts-the-lid-on-gruelling-inter-miami-regime?rand=1513"
+  },
+  {
+   "text": "A PSG squad gym video (January 2023) showed Messi lifting a barbell for about one second; fans noted it was rare to see him lift weights.",
+   "source": "https://www.givemesport.com/88105693-lionel-messi-rare-footage-of-psg-star-lifting-weights-goes-viral"
+  },
+  {
+   "text": "On 24 June 2026 (39th birthday) Messi posted a gym video of an upper-body and arm workout; the report names no exercises.",
+   "source": "https://www.freepressjournal.in/sports/no-off-days-lionel-messi-posts-video-of-high-intensity-workout-on-39th-birthday-ahead-of-jordan-fifa-wc-clash"
+  }
+ ],
+ "not_confirmed": [
+  "The 'Messi speed workout' (pillar bridge, knee hug lunge, inverted hamstring stretch, pillar skips, 2-foot rapid response, hurdle hops, split squat jumps, wall drills; lateral version with lateral bounds, 3-hurdle drill, mirror drill) is Messi's own routine. Origin: Craig Friedman of Athletes' Performance (now EXOS) designed it for ESPN Insider (about 2009, story id 4205102) as a plan to train the qualities Messi shows. The ESPN original now returns 404 and I could not open an archive copy; the exercise list here comes from copies (Man of Many) and the Friedman quotes from Goal.",
+  "Messi stretches for over an hour every day (fitness blogs; the nearest real fact is Brau's 45 + 30 minute sessions).",
+  "Goal credits 'Pinata magazine' for agility-before-matchday and linear speed focus; no such original found.",
+  "Lists of Messi's gym exercises from his birthday video (pull-ups, single-arm rows, curls, Russian twists with medicine ball, crunches, overhead medicine-ball sit-ups) appear only in search snippets of aggregator sites; I could not open a page that confirms them.",
+  "Men's Fitness UK says Messi does unilateral compound lifts with core focus, from a 'leaked' World Cup session; page refused access (403), not checked.",
+  "2019 return-from-injury sand work (band-resisted sprints, cone shuttles) in Goal has no named source.",
+  "Any exercise plan by Fernando Signorini (Argentina fitness coach, 2010 World Cup) or by later Argentina staff: search found only opinion interviews, no exercises; pages not opened."
+ ],
+ "sources": [
+  {
+   "url": "https://manofmany.com/culture/fitness/lionel-messis-football-diet-workout-plan",
+   "who": "Man of Many (copy of the Friedman/ESPN plan, no source named)",
+   "opened": true
+  },
+  {
+   "url": "https://www.goal.com/en/news/what-are-lionel-messis-diet-workout-and-training-secrets/212dtr4u2i61ayjpjiekd31l",
+   "who": "Goal, quotes Craig Friedman via ESPN",
+   "opened": true
+  },
+  {
+   "url": "https://www.goal.com/en-gb/news/how-messi-went-from-injury-prone-teenager-to-bionic-man/bltc57a1278697d35b5",
+   "who": "Goal, excerpt of the book The Messi Mystery; Juanjo Brau",
+   "opened": true
+  },
+  {
+   "url": "https://www.beinsports.com/en-us/soccer/mls/articles-video/messi-s-secret-to-staying-on-top-at-36-2024-06-06",
+   "who": "beIN Sports, Ben Young (Inter Miami S&C) via The Mirror",
+   "opened": true
+  },
+  {
+   "url": "https://www.goal.com/en-gb/lists/lionel-messi-stayed-top-coach-reveals-secrets-inter-miami-superstar-success/blt492d5fcefccd63ca",
+   "who": "Goal, Ben Young",
+   "opened": true
+  },
+  {
+   "url": "https://bolavip.com/en/amp/soccer/lionel-messi-hits-the-gym-with-antonelas-trainer-bret-contreras-aka-glute-guy-20231205-BUS-90019.html",
+   "who": "Bolavip, Antonela Roccuzzo Instagram story with Bret Contreras",
+   "opened": true
+  },
+  {
+   "url": "https://www.foxsports.com/stories/soccer/double-training-for-lionel-messi-how-argentine-goat-is-preparing-for-2026-world-cup-as-rodrigo-de-paul-lifts-the-lid-on-gruelling-inter-miami-regime?rand=1513",
+   "who": "FOX Sports, Rodrigo De Paul",
+   "opened": true
+  },
+  {
+   "url": "https://www.givemesport.com/88105693-lionel-messi-rare-footage-of-psg-star-lifting-weights-goes-viral",
+   "who": "GiveMeSport, PSG club video",
+   "opened": true
+  },
+  {
+   "url": "https://www.freepressjournal.in/sports/no-off-days-lionel-messi-posts-video-of-high-intensity-workout-on-39th-birthday-ahead-of-jordan-fifa-wc-clash",
+   "who": "Free Press Journal, Messi Instagram",
+   "opened": true
+  },
+  {
+   "url": "https://www.fourfourtwo.com/us/performance/training/performance-lab-lionel-messi",
+   "who": "FourFourTwo, ball drills inspired by Messi (no trainer, no sets)",
+   "opened": true
+  },
+  {
+   "url": "https://www.fourfourtwo.com/us/performance/training/instagram-football-fitness-workouts-explained",
+   "who": "FourFourTwo, Rayan Wilson on a Messi hurdle clip",
+   "opened": true
+  },
+  {
+   "url": "https://www.espn.com/espn/insider/news/story?id=4205102",
+   "who": "ESPN Insider original of the Friedman plan",
+   "opened": false
+  },
+  {
+   "url": "https://mensfitness.co.uk/features/lionel-mess-functional-fitness-strength/",
+   "who": "Men's Fitness UK",
+   "opened": false
+  }
+ ]
+}

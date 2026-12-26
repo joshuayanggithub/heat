@@ -1,0 +1,63 @@
+{"athlete": "Roger Federer",
+ "summary": "Federer trained with Swiss fitness coach Pierre Paganini from about 2000 (they first met at the Swiss national centre in the mid-1990s) until his retirement in 2022. Paganini says each year has 3-4 blocks of at least 2-3 weeks (December, February-April, summer, sometimes autumn) that work speed, agility, endurance, strength and explosiveness, with maintenance and injury-prevention weeks between them. The only first-hand exercise numbers come from Federer himself (ShortList, 2012): 30 s on / 30 s off run intervals, 3 sets of 7-12 explosive leg reps with jumps at varied loads, and about 10 quick medicine ball throws. Most 'Federer workout' lists on the web have no traceable source.",
+ "sessions": [
+  {"name": "Explosive strength (Federer's own description)", "context": "training blocks (off-season / between tournament series)", "source": "https://www.shortlist.com/news/training-confidential-roger-federer", "strength": "direct",
+   "exercises": [
+    {"name": "Quad strength combined with jumps", "heat": null, "near": "back-squat", "sets": 3, "reps": "7-12", "seconds": null, "note": "Federer: no 'normal repetitions'; he changes the weight from set to set and pairs the leg work with jumps for explosive endurance. Exact lift not named.", "how": "Do a loaded squat (barbell or dumbbells) for 7-12 fast reps, then right away do jumps (for example squat jumps or box jumps). Change the load from set to set.", "equipment": "barbell or dumbbells, box"},
+    {"name": "Quick medicine ball throws (upper body)", "heat": "medicine-ball-throw", "near": null, "sets": null, "reps": "about 10", "seconds": null, "note": "Federer: 'maybe 10 quick throws' for the upper body.", "how": null, "equipment": "medicine ball"},
+    {"name": "Run intervals 30 s on / 30 s off", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": 30, "note": "Run 30 s, rest 30 s, repeat. Federer says he is weaker at continuous running. Number of repeats not given.", "how": "Run hard for 30 seconds (a straight line or court sprints), then walk or stand for 30 seconds. Repeat.", "equipment": "none"}
+   ]},
+  {"name": "Paganini interval structure", "context": "training blocks", "source": "https://www.swissinfo.ch/eng/life-aging/why-age-is-no-barrier-for-roger-federer/30280846", "strength": "direct",
+   "exercises": [
+    {"name": "Speed / agility efforts with partial recovery", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "Paganini: rest pauses of 25 s and 90 s give only partial recovery between efforts. Effort type and length not given.", "how": "Do a short, fast court effort (sprint, shuffle or direction change), then rest only 25 seconds (short series) or 90 seconds (long series) before the next effort.", "equipment": "court, cones"}
+   ]},
+  {"name": "Rehab footwork (knee comeback, 2022)", "context": "rehab after knee surgery", "source": "https://www.tennismajors.com/atp/federer-fleet-of-foot-in-latest-rehab-update-595797.html", "strength": "reported",
+   "exercises": [
+    {"name": "Agility ladder in-and-out steps", "heat": null, "near": "crossover-steps", "sets": null, "reps": null, "seconds": null, "note": "Shown in Federer's own Instagram video, April 2022.", "how": "Stand at the end of a ladder on the floor. Step quickly in and out of each box with small fast steps, moving forward along the ladder.", "equipment": "agility ladder"},
+    {"name": "Cone change-of-direction drill", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "Moves around cones; same video.", "how": "Put 3-4 cones a few metres apart. Run, shuffle and turn around each cone with low hips and short steps, changing direction at each one.", "equipment": "cones"}
+   ]},
+  {"name": "Popular 'Federer' court-fitness drills", "context": "unknown", "source": "https://tennisinstruction.com/roger-federer-fitness", "strength": "weak",
+   "exercises": [
+    {"name": "Medicine ball shuffle pass", "heat": null, "near": "side-shuffle", "sets": 3, "reps": "3 sideline-to-sideline crossings", "seconds": null, "note": "Partner pass at chest height while both shuffle; do not cross the feet. No named origin.", "how": "Face a partner about 3 m away. Both shuffle sideways from sideline to sideline, passing a medicine ball back and forth at chest height, without crossing the feet.", "equipment": "medicine ball, partner"},
+    {"name": "Lateral lunge with twist", "heat": null, "near": "cossack-squat", "sets": null, "reps": "10", "seconds": null, "note": "Blog: 'sets of 10'; often shown with a medicine ball or bar. No named origin.", "how": "Stand tall holding a medicine ball at the chest. Step wide to one side and sit into that hip, keeping the other leg straight, and turn the ball and chest toward the bent leg. Push back to standing and do the other side.", "equipment": "medicine ball or barbell"},
+    {"name": "Rope skipping", "heat": null, "near": "skips", "sets": null, "reps": null, "seconds": 60, "note": "Blog circuit: 60 s rope between core stations; session 20-40 min.", "how": "Jump rope with both feet, low and light on the balls of the feet; single or double jumps.", "equipment": "jump rope"},
+    {"name": "Plank", "heat": "plank", "near": null, "sets": null, "reps": null, "seconds": 30, "note": "Blog circuit station.", "how": null, "equipment": "none"},
+    {"name": "Side plank", "heat": "side-plank", "near": null, "sets": null, "reps": null, "seconds": 30, "note": "Each side; blog circuit.", "how": null, "equipment": "none"},
+    {"name": "Windshield wipers", "heat": null, "near": "dead-bug", "sets": null, "reps": null, "seconds": null, "note": "Blog circuit station.", "how": "Lie on the back, arms out to the sides, legs straight up. Slowly lower both legs to one side without touching the floor, bring them back up, then lower to the other side.", "equipment": "none"},
+    {"name": "Butt kicks", "heat": "heel-kicks", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Warm-up item in blog lists.", "how": null, "equipment": "none"},
+    {"name": "One-leg volley on trampoline", "heat": null, "near": "one-leg-stand", "sets": null, "reps": null, "seconds": null, "note": "Balance drill in blog lists.", "how": "Stand on one leg on a mini-trampoline or soft surface and hit or catch balls a partner sends, keeping balance.", "equipment": "mini-trampoline, balls"}
+   ]}
+ ],
+ "week": "No source gives sessions per week. Paganini: blocks of at least 2-3 weeks, 3-4 times a year, with planned rest days; he was with Federer about 140 days a year. Federer: some periods of almost 40 days of play in a row, then 2-4 weeks with no play.",
+ "facts": [
+  {"text": "Federer does run intervals of 30 s on / 30 s off and says he is weaker at continuous running.", "source": "https://www.shortlist.com/news/training-confidential-roger-federer"},
+  {"text": "Federer likes weights but does not do 'normal' reps: he changes the load and does 3 sets of 7-12 for the quads with jumps, for explosive endurance.", "source": "https://www.shortlist.com/news/training-confidential-roger-federer"},
+  {"text": "Federer said in 2012 that he never does push-ups.", "source": "https://www.shortlist.com/news/training-confidential-roger-federer"},
+  {"text": "Paganini splits the year into blocks (December, February-April, summer, sometimes autumn) of at least 2-3 weeks, with maintenance and injury-prevention weeks between them; rest pauses of 25 s and 90 s give partial recovery.", "source": "https://www.swissinfo.ch/eng/life-aging/why-age-is-no-barrier-for-roger-federer/30280846"},
+  {"text": "Surface-specific loading: clay works the quads and adductors, grass the lower back, hard court the feet, knees and hips. Rest days are part of training. Factors: endurance, strength, agility, explosiveness.", "source": "https://www.blick.ch/sport/tennis/kondi-trainer-paganini-ueber-federers-trainingseifer-vor-der-sandsaison-roger-geht-ins-sand-training-wie-ein-kind-id15294279.html"},
+  {"text": "Before a match Federer has long stretching and massage, warms up, then does back exercises; after a match he stretches and relaxes the back (second-hand, from Claudio Mezzadri).", "source": "https://www.ibtimes.co.uk/claudio-mezzadri-reveals-federers-routine-before-after-games-avoid-injury-1648882"},
+  {"text": "2022 knee rehab video: agility ladder, cones, shadow swings.", "source": "https://www.tennismajors.com/atp/federer-fleet-of-foot-in-latest-rehab-update-595797.html"}
+ ],
+ "not_confirmed": [
+  "Medicine ball shuffle and side lunges with a twist as Federer 'staples': in every blog, but no named origin was found.",
+  "18-step rope-skipping and core circuit (60 s rope between planks, push-ups, windshield wipers): no origin, and Federer himself said he never does push-ups.",
+  "HIIT of 15 s on / 15 s off for 7-12 sets (Man of Many): unattributed. Federer's own figure is 30 s / 30 s.",
+  "Off-season bench press, flys, curls, leg press, lat pulldown with 3x15: unattributed blog lists.",
+  "Warm-up of jump rope, sideline sprints and butt kicks, then a full-body static stretch: blog only.",
+  "'10 hours a week off court in the off-season': blog only."
+ ],
+ "sources": [
+  {"url": "https://www.shortlist.com/news/training-confidential-roger-federer", "who": "Federer interview, ShortList, April 2012", "opened": true},
+  {"url": "https://www.swissinfo.ch/eng/life-aging/why-age-is-no-barrier-for-roger-federer/30280846", "who": "Paganini interview, swissinfo", "opened": true},
+  {"url": "https://www.blick.ch/sport/tennis/kondi-trainer-paganini-ueber-federers-trainingseifer-vor-der-sandsaison-roger-geht-ins-sand-training-wie-ein-kind-id15294279.html", "who": "Paganini interview, Blick, April 2019", "opened": true},
+  {"url": "https://tennis.com/news/articles/federer-s-trainer-roger-hasn-t-lost-a-step", "who": "Paganini, tennis.com (no exercise details)", "opened": true},
+  {"url": "https://www.tennisnet.com/en/news/fitness-guru-paganini-roger-federer-and-stan-wawrinka-like-junior-players", "who": "Paganini, tennisnet (principles only)", "opened": true},
+  {"url": "https://www.fitnesseducation.edu.au/blog/personal-training/the-trainer-behind-federers-fitness/", "who": "summary of Tages-Anzeiger and NYT interviews (no exercises)", "opened": true},
+  {"url": "https://www.puntodebreak.com/2018/01/15/paganini-federer-trabajador-totalmente-infravalorado", "who": "Paganini via NZZ am Sonntag (mindset only)", "opened": true},
+  {"url": "https://www.tennismajors.com/atp/federer-fleet-of-foot-in-latest-rehab-update-595797.html", "who": "report on Federer's own rehab video, 2022", "opened": true},
+  {"url": "https://www.ibtimes.co.uk/claudio-mezzadri-reveals-federers-routine-before-after-games-avoid-injury-1648882", "who": "Claudio Mezzadri (ex Swiss player), second-hand", "opened": true},
+  {"url": "https://gulfnews.com/sport/tennis/deuce-report-how-tennis-players-keep-fit-off-court-1.62275529", "who": "Gulf News, repeats a blog (weak)", "opened": true},
+  {"url": "https://manofmany.com/culture/fitness/roger-federers-tennis-diet-workout-plan", "who": "Man of Many blog, no sources (weak)", "opened": true},
+  {"url": "https://tennisinstruction.com/roger-federer-fitness", "who": "tennis blog, no sources (weak)", "opened": true},
+  {"url": "https://www.si.com/tennis/2014/03/07/video-roger-federer-stretching-routine-set-to-music", "who": "SI, fan video of practice warm-up (no details)", "opened": true}
+ ]}

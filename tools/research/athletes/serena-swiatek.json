@@ -1,0 +1,87 @@
+{
+ "athlete": "Serena Williams and Iga Swiatek",
+ "summary": "Published sources give almost no gym prescriptions for either player: Serena's trainer Mackie Shilstone (about 2009-2015 and later) spoke of endurance, flexibility, core and short NHL-style bursts, and Serena herself talks about prehab for knees and shoulders, PNF and hip-flexor stretching. The only full, timed session that has a named designer is her 2016 Nike Training Club workout by Nike trainer Ben Monk. For Swiatek, fitness coach and physiotherapist Maciej Ryszczuk (from 2020) says he trains strength in different ranges of motion, speed and power, but the team will not publish the details; only single drills (nasal-breathing practice, stick-on-cans foot balance, water-bag shadow swings) are documented.",
+ "sessions": [
+  {"name": "Serena Williams - Nike partner workout (warm-up, total body, metabolic)", "context": "general fitness workout, 2016, about 15 minutes; Nike trainer Ben Monk designed it (not her tour trainer)", "source": "https://www.si.com/edge/2016/07/12/serena-williams-kevin-hart-workout-nike-training", "strength": "reported",
+   "exercises": [
+    {"name": "Bodyweight squat", "heat": null, "near": "goblet-squat", "sets": 1, "reps": null, "seconds": 20, "note": "warm-up block", "how": "Stand with feet shoulder width, arms forward. Sit the hips back and down until the thighs are about parallel, then stand up again.", "equipment": "none"},
+    {"name": "Heel kicks", "heat": "heel-kicks", "near": null, "sets": 1, "reps": null, "seconds": 20, "note": "warm-up block", "how": null, "equipment": "none"},
+    {"name": "A-skips", "heat": "skips", "near": null, "sets": 1, "reps": null, "seconds": 20, "note": "warm-up block; Heat skips is near, A-skip drives the knee high", "how": null, "equipment": "none"},
+    {"name": "Lateral hip openers", "heat": null, "near": "hip-cars", "sets": 1, "reps": null, "seconds": 30, "note": "warm-up block; article does not describe the exact form", "how": "Stand tall, lift one knee to hip height in front, then turn the knee out to the side in a circle and put the foot down. Change legs each repetition.", "equipment": "none"},
+    {"name": "Sprint to backpedal", "heat": null, "near": "high-knees", "sets": 1, "reps": null, "seconds": 30, "note": "warm-up block", "how": "Sprint forward 3 to 5 short steps, stop, then run backward on the balls of the feet to the start. Repeat.", "equipment": "none"},
+    {"name": "Partner hand rows", "heat": null, "near": "one-arm-dumbbell-row", "sets": 2, "reps": null, "seconds": 40, "note": "up to 40 s; two rounds in the circuit", "how": "Two people stand face to face and hold each other's right hand. One pulls the elbow back like a row while the partner resists, then they change roles and arms.", "equipment": "partner"},
+    {"name": "Partner push-up with high five", "heat": null, "near": "push-up", "sets": 2, "reps": null, "seconds": 40, "note": "up to 40 s; alone: push-up and touch the opposite shoulder", "how": "Two people in push-up position face each other. Each does a push-up, then at the top both lift one hand and slap palms; change hands each repetition.", "equipment": "partner"},
+    {"name": "Lateral lunge", "heat": null, "near": "cossack-squat", "sets": 1, "reps": null, "seconds": 40, "note": "alternate sides", "how": "Stand with feet together. Step wide to one side, bend that knee and push the hips back while the other leg stays straight, then push back to start. Change sides.", "equipment": "none"},
+    {"name": "Side plank knee drive", "heat": null, "near": "side-plank", "sets": 2, "reps": null, "seconds": 40, "note": "up to 40 s; do both sides", "how": "Hold a side plank on the forearm. Drive the top knee forward toward the chest, then extend the leg back in line with the body. Repeat, then change sides.", "equipment": "none"},
+    {"name": "Forward lunge", "heat": null, "near": "walking-lunge", "sets": 1, "reps": null, "seconds": 40, "note": "alternate legs, step back to start", "how": "Stand tall. Step one foot forward and lower until both knees are bent about 90 degrees, then push back to the start. Change legs.", "equipment": "none"},
+    {"name": "Lateral shuffle", "heat": "side-shuffle", "near": null, "sets": 1, "reps": null, "seconds": 40, "note": "", "how": null, "equipment": "none"},
+    {"name": "Lateral bounds", "heat": null, "near": "eleven-bounding", "sets": 1, "reps": null, "seconds": 40, "note": "SI text says 'later bounds', likely lateral", "how": "Stand on one leg. Jump sideways and land softly on the other leg, hold a moment, then jump back. Keep the knee over the toes.", "equipment": "none"},
+    {"name": "Split jumps", "heat": null, "near": "walking-lunge", "sets": 1, "reps": null, "seconds": null, "note": "metabolic block; no time given", "how": "Start in a lunge. Jump up and switch legs in the air so you land in a lunge with the other foot in front. Repeat.", "equipment": "none"},
+    {"name": "Quick feet forward and back", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "metabolic block", "how": "On the balls of the feet, tap fast steps forward over a line, then back behind it, keeping the steps very short and quick.", "equipment": "none (line on floor)"},
+    {"name": "Burpee", "heat": null, "near": "push-up", "sets": 2, "reps": null, "seconds": null, "note": "metabolic block, twice", "how": "From standing, squat and put the hands on the floor, jump the feet back to a plank, jump them back in, then jump up with arms overhead.", "equipment": "none"},
+    {"name": "Quick feet in and outs", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "metabolic block", "how": "Feet together on the balls of the feet. Step quickly out wide one foot at a time, then back in, as fast as possible.", "equipment": "none"}
+   ]},
+  {"name": "Serena Williams - stretching session (hips, hamstrings)", "context": "home session May 2020 with Venus, 25 minutes; April 2020 video on hip flexors", "source": "https://prod.tennis.com/news/articles/watch-serena-joins-venus-in-fun-stretching-workout", "strength": "reported",
+   "exercises": [
+    {"name": "Neck, head and body rolls", "heat": null, "near": "upper-trap-stretch", "sets": null, "reps": null, "seconds": null, "note": "slow, warm-up", "how": "Stand tall and roll the head slowly in a half circle from shoulder to shoulder, then circle the trunk slowly with hands on hips.", "equipment": "none"},
+    {"name": "Hip flexor stretch", "heat": "half-kneeling-hip-flexor", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Serena says the hip flexors get tight; exact form not described", "how": null, "equipment": "none"},
+    {"name": "Squats", "heat": null, "near": "deep-squat-hold", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Stand feet shoulder width and squat down and up slowly.", "equipment": "none"},
+    {"name": "Hamstring stretch", "heat": "strap-hamstring-stretch", "near": null, "sets": null, "reps": null, "seconds": null, "note": "exact form not described", "how": null, "equipment": "none"}
+   ]},
+  {"name": "Serena Williams - pregnancy floor workout (2023)", "context": "her own YouTube workout during her second pregnancy, 2023", "source": "https://atlantablackstar.com/2023/07/25/loveeee-to-see-this-kind-of-strength-in-pregnancy-serena-williams-new-workout-video-showing-off-her-flexibility-leaves-fans-speechless/", "strength": "reported",
+   "exercises": [
+    {"name": "Fire hydrant", "heat": null, "near": "side-lying-hip-abduction", "sets": null, "reps": null, "seconds": null, "note": "glute work on the floor", "how": "On hands and knees, keep the knee bent 90 degrees and lift one leg out to the side until the thigh is about level with the hip, then lower. Change sides.", "equipment": "mat"},
+    {"name": "Squat", "heat": null, "near": "goblet-squat", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Bodyweight squat, hips back and down, then stand.", "equipment": "none"},
+    {"name": "Calf raise", "heat": "standing-calf-raise", "near": null, "sets": null, "reps": null, "seconds": null, "note": "", "how": null, "equipment": "none"},
+    {"name": "Hip-opening warm-up", "heat": null, "near": "hip-90-90-switch", "sets": null, "reps": null, "seconds": null, "note": "form not described", "how": "Gentle hip openers before the workout; exact moves not described in the source.", "equipment": "mat"}
+   ]},
+  {"name": "Serena Williams - 'Shilstone-era' gym routine (web copy)", "context": "claimed pre-pregnancy routine; origin is workoutinfoguru.com, not Shilstone", "source": "https://www.healthista.com/?p=116576", "strength": "weak",
+   "exercises": [
+    {"name": "Barbell pause squat", "heat": null, "near": "back-squat", "sets": 3, "reps": "8-12", "seconds": null, "note": "3-5 sets", "how": "Back squat with a 1 to 2 second stop at the bottom before standing up.", "equipment": "barbell"},
+    {"name": "Barbell front squat", "heat": "front-squat", "near": null, "sets": 3, "reps": "8-12", "seconds": null, "note": "3-5 sets", "how": null, "equipment": "barbell"},
+    {"name": "Barbell box squat", "heat": null, "near": "back-squat", "sets": 3, "reps": "8-12", "seconds": null, "note": "3-5 sets", "how": "Back squat down until you sit briefly on a box behind you, then stand up.", "equipment": "barbell, box"},
+    {"name": "Bicycle crunch", "heat": null, "near": "dead-bug", "sets": 3, "reps": "8-12", "seconds": null, "note": "", "how": "Lie on the back, hands at the head, legs raised. Bring one elbow toward the opposite knee while the other leg extends, then change sides in a pedalling motion.", "equipment": "mat"},
+    {"name": "Pillar hold", "heat": "plank", "near": null, "sets": 3, "reps": null, "seconds": null, "note": "no hold time given", "how": null, "equipment": "mat"},
+    {"name": "Dumbbell walking lunge", "heat": "walking-lunge", "near": null, "sets": 3, "reps": "8-12", "seconds": null, "note": "", "how": null, "equipment": "dumbbells"},
+    {"name": "Dumbbell step-up", "heat": "step-up", "near": null, "sets": 3, "reps": "8-12", "seconds": null, "note": "", "how": null, "equipment": "dumbbells, box"},
+    {"name": "Plank row", "heat": null, "near": "one-arm-dumbbell-row", "sets": null, "reps": null, "seconds": 210, "note": "3.5-4 min block", "how": "In a high plank with hands on dumbbells, row one dumbbell up to the ribs without turning the hips, put it down, then row the other.", "equipment": "dumbbells"}
+   ]},
+  {"name": "Iga Swiatek - on-court and conditioning drills (Ryszczuk era)", "context": "single drills shown or explained 2020-2026; no full session published", "source": "https://www.foxnews.com/sports/top-ranked-tennis-star-iga-swiatek-explains-wearing-tape-over-her-mouth-during-bizarre-practice-session.print", "strength": "reported",
+   "exercises": [
+    {"name": "Nasal-breathing practice (mouth taped)", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Ryszczuk's drill, 2023; breathing only through the nose makes the heart rate rise; no duration given", "how": "Normal court practice or conditioning, but breathe only through the nose for the whole drill.", "equipment": "mouth tape (optional)"},
+    {"name": "Stick-on-cans foot balance", "heat": null, "near": "one-leg-stand", "sets": null, "reps": null, "seconds": null, "note": "warm-up with coach Piotr Sierzputowski; source: https://prod.tennis.com/news/articles/watch-swiatek-shares-strange-new-warm-up", "how": "Stand on one leg. With the other foot, lift a light stick off two cans and place it on another pair of cans without dropping it. Change feet.", "equipment": "stick, 4 cans"},
+    {"name": "Water-bag shadow strokes", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "off-season Nov 2026; shifting water trains balance and core; source: https://tennisuptodate.com/wta/who-you-gonna-call-iga-swiatek-goes-full-ghostbusters-mode-in-bizarre-off-season-training-video", "how": "Wear a backpack half full of water. Do shadow forehand and backhand swings with full footwork and hip turn while the water moves.", "equipment": "water-filled backpack (Aqua Bag)"}
+   ]}
+ ],
+ "week": "Swiatek 2020 pre-season: six weeks, usually two units a day (one general fitness + one tennis), sometimes three (coach Sierzputowski, Forum Trenera). No source gives Serena's weekly count.",
+ "facts": [
+  {"text": "Sierzputowski: in the six-week 2020 block they usually did two units a day, general fitness plus tennis, sometimes three; Ryszczuk planned each unit; details are written down but kept secret.", "source": "https://olimpijski.pl/wp-content/uploads/2021/01/Forum-Trenera.pdf"},
+  {"text": "Ryszczuk (former track athlete, works with hurdler Damian Czykier): the training base is the same as athletics - strength, speed, maximal quickness; Swiatek recovers well so they can load more.", "source": "https://olimpijski.pl/wp-content/uploads/2021/01/Forum-Trenera.pdf"},
+  {"text": "Ryszczuk builds strength in different ranges of motion for tissue strength and endurance, keeps her at 80-90 percent through the season, and uses football and frisbee as light sessions.", "source": "https://www.tennismajors.com/?p=766878"},
+  {"text": "Shilstone trains tennis players like NHL players because both need short bursts; a point lasts about 4-10 seconds; focus was endurance, flexibility and core.", "source": "https://www.lcmchealth.org/east-jefferson-general-hospital/blog/2011/august/ny-times-features-mackie-shilstone-and-tennis-gr/"},
+  {"text": "Serena: strengthen the muscles around a weak knee or shoulder; these 'boring' prehab exercises (VMO work, shoulder work, PNF stretching) were key to her long career.", "source": "https://www.tonal.com/blog/serena-williams-talks-strength/"},
+  {"text": "Serena's 2014 pre-match warm-up video included handstands and handstand push-ups.", "source": "https://www.si.com/tennis/2014/08/15/serena-williams-warmup-routine-video"},
+  {"text": "Serena: 'when I work out it's about flexibility, and staying limber'; her April 2020 video focused on hip flexors.", "source": "https://mother.ly/news/serena-williams-lower-body-stretches"}
+ ],
+ "not_confirmed": [
+  "The common 'Serena Williams workout' (pause/front/box squats, ball transfers, rolling knee tucks, band knee extensions) copied across fitness sites comes from workoutinfoguru.com with no link to Shilstone.",
+  "Shilstone's baseline sprint and shuffle-back assessment drill, and his deep-end pool work after her 2011 embolism: seen only in search snippets (inkl/Sportskeeda), pages could not be opened.",
+  "Swiatek dumbbell lunges with Ryszczuk in a pre-season Instagram post: reported by Sportskeeda, page could not be opened.",
+  "No source gives Swiatek's sets, reps or gym exercise list; her team says it keeps them private."
+ ],
+ "sources": [
+  {"url": "https://www.si.com/edge/2016/07/12/serena-williams-kevin-hart-workout-nike-training", "who": "Sports Illustrated on Nike Training Club workout by Ben Monk", "opened": true},
+  {"url": "https://prod.tennis.com/news/articles/watch-serena-joins-venus-in-fun-stretching-workout", "who": "Tennis.com on Serena/Venus Instagram stretching session", "opened": true},
+  {"url": "https://atlantablackstar.com/2023/07/25/loveeee-to-see-this-kind-of-strength-in-pregnancy-serena-williams-new-workout-video-showing-off-her-flexibility-leaves-fans-speechless/", "who": "Atlanta Black Star on Serena's own YouTube pregnancy workout", "opened": true},
+  {"url": "https://www.healthista.com/?p=116576", "who": "Healthista, copies workoutinfoguru.com (weak)", "opened": true},
+  {"url": "https://www.lcmchealth.org/east-jefferson-general-hospital/blog/2011/august/ny-times-features-mackie-shilstone-and-tennis-gr/", "who": "Shilstone's hospital, summary of NY Times 2011 feature", "opened": true},
+  {"url": "https://www.tonal.com/blog/serena-williams-talks-strength/", "who": "Tonal (sponsor) interview with Serena", "opened": true},
+  {"url": "https://www.si.com/tennis/2014/08/15/serena-williams-warmup-routine-video", "who": "Sports Illustrated on her warm-up video", "opened": true},
+  {"url": "https://mother.ly/news/serena-williams-lower-body-stretches", "who": "Motherly on her April 2020 Instagram stretching video", "opened": true},
+  {"url": "https://olimpijski.pl/wp-content/uploads/2021/01/Forum-Trenera.pdf", "who": "Forum Trenera (Polish Olympic Committee magazine), interviews with Ryszczuk and Sierzputowski", "opened": true},
+  {"url": "https://www.tennismajors.com/?p=766878", "who": "Tennis Majors interview with Ryszczuk", "opened": true},
+  {"url": "https://www.foxnews.com/sports/top-ranked-tennis-star-iga-swiatek-explains-wearing-tape-over-her-mouth-during-bizarre-practice-session.print", "who": "Fox News quoting Swiatek and WTA", "opened": true},
+  {"url": "https://prod.tennis.com/news/articles/watch-swiatek-shares-strange-new-warm-up", "who": "Tennis.com on Swiatek's balance warm-up", "opened": true},
+  {"url": "https://tennisuptodate.com/wta/who-you-gonna-call-iga-swiatek-goes-full-ghostbusters-mode-in-bizarre-off-season-training-video", "who": "Tennis Uptodate on Swiatek's Nov 2026 Instagram video", "opened": true}
+ ]
+}

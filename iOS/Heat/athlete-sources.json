@@ -1,0 +1,3158 @@
+[
+ {
+  "id": "ronaldo",
+  "name": "Cristiano Ronaldo",
+  "sport": "soccer",
+  "known": "The best sources are his own videos from 2020 and his strength coach at Manchester United, Mick Clegg. His later clubs published no session with exercises and sets.",
+  "claims": [
+   "3,000 sit-ups a day: false. He told the newspaper Marca in 2017 that he plans 3 or 4 core sessions a week, and maybe not 1,000 in total.",
+   "Tables called \"Ronaldo workout\" with sets and repetitions: no origin was found.",
+   "Pilates as a fixed part of his training: no words from him or from a trainer were found."
+  ],
+  "plans": [
+   "ronaldo"
+  ],
+  "sources": [
+   {
+    "url": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory",
+    "who": "FourFourTwo, Mick Clegg (former Man Utd power coach)",
+    "opened": true,
+    "facts": [
+     "Clegg: Ronaldo never lifted very heavy; loads were set relative to bodyweight (~76 kg), sets of seven on bench, squat and deadlift; in the gym every day.",
+     "Clegg: Ronaldo used a light-reaction machine after training; Ronaldo and Scholes were very good at reaction work. Before United he built strength with weights, swimming and stadium-stair runs."
+    ],
+    "sessions": [
+     {
+      "name": "Main lifts at Manchester United (Clegg)",
+      "kind": "reported",
+      "exercises": [
+       "Back squat: 7 repetitions",
+       "Bench press: 7 repetitions",
+       "Deadlift: 7 repetitions"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.fourfourtwo.com/us/performance/training/manchester-uniteds-gym-club-0",
+    "who": "FourFourTwo, Mick Clegg",
+    "opened": true,
+    "facts": [
+     "Clegg used plyometrics and a boxing-style medicine-ball core drill; Ronaldo surpassed the boxers' numbers within weeks."
+    ],
+    "sessions": [
+     {
+      "name": "Boxing-style core drill (Clegg)",
+      "kind": "reported",
+      "exercises": [
+       "Medicine-ball catch, sit-up and twist, throw back"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://fourfourtwo.com/performance/training/ronaldos-training-ground-secrets",
+    "who": "FourFourTwo, Tony Strudwick (Man Utd head of performance)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Quick-feet with ankle weights",
+      "kind": "reported",
+      "exercises": [
+       "Fast-feet drill with ankle weights: 20 min"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en/news/cristiano-ronaldo-in-lockdown-training-haircut-diet/11rdavywoxgpd1mg7fwxe7d4o8",
+    "who": "Goal 2020, describes Ronaldo's own Instagram videos",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Home bodyweight circuit (CR7 Fitness by Crunch video)",
+      "kind": "direct",
+      "exercises": [
+       "Forward lunge: 5 × 10-20",
+       "Side lunge with jump: 5 × 10-20",
+       "Push-up: 5 × 10-20",
+       "Ab crunch: 5 × 10-20",
+       "Glute donkey kick: 5 × 10-20",
+       "Bodyweight squat: 5 × 10-20",
+       "Plank: 5 sets",
+       "Lower back raise (prone): 5 × 10-20"
+      ]
+     },
+     {
+      "name": "Other lockdown gym work",
+      "kind": "reported",
+      "exercises": [
+       "Leg extension",
+       "Hill sprints",
+       "Exercise bike intervals"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://global.espn.com/football/story/_/id/37582760/coronavirus-lockdown-beat-cristiano-ronaldo-ab-crunch-challenge",
+    "who": "ESPN 2020, Ronaldo's Instagram challenge",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "45-second crunch challenge (Nike Living Room Cup)",
+      "kind": "direct",
+      "exercises": [
+       "Fast crunch for 45 s ('core crusher'): 1 × 142 (his score)"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.fourfourtwo.com/performance/training/ronaldos-training-ground-secrets",
+    "who": "Tony Strudwick, Man Utd head of performance, FourFourTwo",
+    "opened": true,
+    "facts": [
+     "Tony Strudwick: Ronaldo did about 20 minutes of solo passing and skills in the astro cage, wearing ankle weights, for quick feet."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://sportsjoe.ie/football/cristiano-ronaldo-leg-exercises-training-regime-111560",
+    "who": "SportsJOE 2017 interview with Ronaldo (PokerStars campaign)",
+    "opened": true,
+    "facts": [
+     "A widely shared Ronaldo quote calls one home leg routine 'an important stretching technique', but the article does not describe the movement."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en/news/why-you-can-t-copy-ronaldo-man-utd-gym-routine/blt1be246777560624a",
+    "who": "Goal 2022, Clegg via The Independent",
+    "opened": true,
+    "facts": [
+     "Clegg (to The Independent, via Goal 2022): five and a half years of the hardest work he saw from any athlete; no exercises named."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi",
+    "who": "Goal 2023, Ronaldo quotes",
+    "opened": true,
+    "facts": [
+     "Ronaldo: training starts with laps, stretching and cardio warm-up; 'a lot of sprinting drills', add them to every workout. No numbers.",
+     "Ronaldo describes the training warm-up as a few laps of the pitch, stretching and cardio warm-up exercises, and says the team does a lot of sprint drills."
+    ],
+    "sessions": [
+     {
+      "name": "Team training warm-up (his own description)",
+      "kind": "reported",
+      "exercises": [
+       "Easy laps of the pitch: a few laps repetitions",
+       "Stretching (type not stated)",
+       "Cardio warm-up exercises",
+       "Sprint drills"
+      ]
+     },
+     {
+      "name": "Bedroom abs (his tip)",
+      "kind": "reported",
+      "exercises": [
+       "Abs workout on waking or before bed (exercises not named)"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportsjoe.ie/sport/football/cristiano-ronaldo-has-given-some-great-advice-how-he-stays-fit-and-healthy-11943",
+    "who": "SportsJoe 2015, Ronaldo to Eurosport",
+    "opened": true,
+    "facts": [
+     "Ronaldo's 2015 tips (Eurosport, CR7 underwear launch): mix cardio (running, rowing) with weights; do an abs workout at home on waking or before bed."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.purebreak.com/news/cristiano-ronaldo-3-000-abdos-par-jour-cr7-repond-enfin-a-la-rumeur/123676",
+    "who": "Purebreak 2017, Ronaldo to Marca",
+    "opened": true,
+    "facts": [
+     "Ronaldo to Marca: he does not do 3,000 sit-ups a day; he plans 3-4 ab sessions a week and is not sure the total reaches 1,000."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportsjoe.ie/football/cristiano-ronaldo-man-united-solskjaer-174293",
+    "who": "SportsJOE quoting Mick Clegg and Solskjaer",
+    "opened": true,
+    "facts": [
+     "Mick Clegg: at United, Ronaldo came to the gym early each morning for core work, then activation, then football training; after extra pitch work he went back to the gym for leg power work."
+    ],
+    "sessions": [
+     {
+      "name": "Early-morning core and activation with Mick Clegg (Manchester United)",
+      "kind": "reported",
+      "exercises": [
+       "Core work (exercises not named)",
+       "Activation (exercises not named)",
+       "Light-reaction drill (D2-type board): 60 s"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/fletcher-reveals-man-utd-stars-used-to-laugh-at-ronaldo-for-bizarre-training-routine/lafvuklm3qqv1e27k8i1zw8o6",
+    "who": "Darren Fletcher via Sky Sports, reported by Goal (2018)",
+    "opened": true,
+    "facts": [
+     "Darren Fletcher: Ronaldo wore ankle weights in training and did fast-feet work; team-mates laughed but respected it."
+    ],
+    "sessions": [
+     {
+      "name": "Fast feet with ankle weights",
+      "kind": "reported",
+      "exercises": [
+       "Fast-feet footwork wearing ankle weights",
+       "Ball skills and passing wearing ankle weights: 20 min"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://worldsoccertalk.com/news/cristiano-ronaldos-daily-habits-revealed-as-carlos-tevez-singles-out-what-cr7-did-after-training-that-left-manchester-united-teammates-stunned/",
+    "who": "Carlos Tevez on a livestream, reported by World Soccer Talk",
+    "opened": true,
+    "facts": [
+     "Carlos Tevez: order after training was extra free kicks/shooting/1v1, then hot and cold treatment, then 30-40 min swimming in an Olympic-size pool; he also did gym before training."
+    ],
+    "sessions": [
+     {
+      "name": "After-training recovery and pool",
+      "kind": "reported",
+      "exercises": [
+       "Hot and cold (contrast) treatment",
+       "Swimming: 35 min"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.fourfourtwo.com/news/push-ups-in-the-shower-and-2am-saunas-former-teammate-reveals-secrets-behind-cristiano-ronaldos-success",
+    "who": "Jose Fonte BBC column, FourFourTwo (2024)",
+    "opened": true,
+    "facts": [
+     "Jose Fonte: push-ups after training, extra gym work, and squad ice baths and saunas at 2 am because of Ronaldo."
+    ],
+    "sessions": [
+     {
+      "name": "Post-training extras with Portugal / Sporting (Fonte)",
+      "kind": "reported",
+      "exercises": [
+       "Push-ups after training",
+       "Ice bath and sauna"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en-my/lists/cristiano-ronaldo-back-grind-georgina-rodriguez-films-al-nassr-superstar-training-sprints-kids-poolside-kickaround/blt89aff59cd0b1314b",
+    "who": "Goal describing Georgina Rodriguez's Instagram video (2024)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Home band work and short sprints (Georgina Rodriguez video)",
+      "kind": "reported",
+      "exercises": [
+       "Resistance band exercises (not specified)",
+       "Short sprints"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes",
+    "who": "ESPN with sports scientist Simon Brundish",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Lockdown and rehab conditioning (sports-scientist analysis)",
+      "kind": "reported",
+      "exercises": [
+       "Hill (driveway) sprints",
+       "Underwater treadmill running"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://fourfourtwo.com/performance/training/how-sprint-and-jump-cristiano-ronaldo",
+    "who": "FourFourTwo 2017, coach Jamie Reynolds (not Ronaldo staff)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "'Sprint and jump like Ronaldo' (FourFourTwo, coach Jamie Reynolds)",
+      "kind": "weak",
+      "exercises": [
+       "Single-leg box jump: 2 × 10 each leg",
+       "TRX sprinter start: 2 × 12 (6 each leg)",
+       "Knee-spring into jump: 3 × 6"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "messi",
+  "name": "Lionel Messi",
+  "sport": "soccer",
+  "known": "No trainer and no club has published his gym plan. The sources say who works with him and when, not which exercises he does.",
+  "claims": [
+   "The \"Messi speed workout\" is not his own. Coach Craig Friedman made it for a magazine.",
+   "One hour of stretching each day: no origin. The nearest fact is his physiotherapist, who worked with him before and after each training session."
+  ],
+  "plans": [
+   "messi-speed"
+  ],
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/what-are-lionel-messis-diet-workout-and-training-secrets/212dtr4u2i61ayjpjiekd31l",
+    "who": "Goal, quotes Craig Friedman via ESPN",
+    "opened": true,
+    "facts": [
+     "Craig Friedman (Athletes' Performance) told ESPN that Messi has very high rate of force development, an excellent power-to-weight ratio, and stability at ankles, hips and torso; this is the context of the 'train like Messi' speed plan."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en-gb/news/how-messi-went-from-injury-prone-teenager-to-bionic-man/bltc57a1278697d35b5",
+    "who": "Goal, excerpt of the book The Messi Mystery; Juanjo Brau",
+    "opened": true,
+    "facts": [
+     "After a March 2008 thigh tear (his 7th injury in 2 years), Guardiola told physio Juanjo Brau to watch Messi closely; Brau did about 45 minutes one to one before and 30 minutes after each session. Brau: the work is long term. Diet (fish, vegetables), daily vitamins and more sleep were also changed."
+    ],
+    "sessions": [
+     {
+      "name": "One-to-one physio sessions with Juanjo Brau (Barcelona)",
+      "kind": "reported",
+      "exercises": [
+       "Stretching and muscle relaxation with the physio: 45 min"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.beinsports.com/en-us/soccer/mls/articles-video/messi-s-secret-to-staying-on-top-at-36-2024-06-06",
+    "who": "BeIN Sports, Ben Young (Inter Miami S&C) via The Mirror",
+    "opened": true,
+    "facts": [
+     "Inter Miami head of strength and conditioning Ben Young: Messi is first in and last out, does his own individual activation and strength sessions, does all his recovery, massage and treatment, and trains the day after returning from Argentina duty. No exercises named."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://bolavip.com/en/amp/soccer/lionel-messi-hits-the-gym-with-antonelas-trainer-bret-contreras-aka-glute-guy-20231205-BUS-90019.html",
+    "who": "Bolavip, Antonela Roccuzzo Instagram story with Bret Contreras",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Weighted chin-ups with Bret Contreras",
+      "kind": "reported",
+      "exercises": [
+       "Weighted chin-up"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.foxsports.com/stories/soccer/double-training-for-lionel-messi-how-argentine-goat-is-preparing-for-2026-world-cup-as-rodrigo-de-paul-lifts-the-lid-on-gruelling-inter-miami-regime?rand=1513",
+    "who": "FOX Sports, Rodrigo De Paul",
+    "opened": true,
+    "facts": [
+     "Rodrigo De Paul (May 2026) said he and Messi started an extra 'double shift' of training with a dedicated trainer two to three months earlier, aiming for top shape for the 2026 World Cup."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.givemesport.com/88105693-lionel-messi-rare-footage-of-psg-star-lifting-weights-goes-viral",
+    "who": "GiveMeSport, PSG club video",
+    "opened": true,
+    "facts": [
+     "A PSG squad gym video (January 2023) showed Messi lifting a barbell for about one second; fans noted it was rare to see him lift weights."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.freepressjournal.in/sports/no-off-days-lionel-messi-posts-video-of-high-intensity-workout-on-39th-birthday-ahead-of-jordan-fifa-wc-clash",
+    "who": "Free Press Journal, Messi Instagram",
+    "opened": true,
+    "facts": [
+     "On 24 June 2026 (39th birthday) Messi posted a gym video of an upper-body and arm workout; the report names no exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://manofmany.com/culture/fitness/lionel-messis-football-diet-workout-plan",
+    "who": "Man of Many (copy of the Friedman/ESPN plan, no source named)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Linear speed workout ('Messi speed workout', Friedman design)",
+      "kind": "weak",
+      "exercises": [
+       "Pillar bridge (front): 2 × 30 s",
+       "Knee hug lunge: 1 × 4 each side",
+       "Inverted hamstring stretch: 1 × 4 each side",
+       "Pillar skip (linear): 1 sets",
+       "Two-foot rapid response (linear): 2 × 5 s",
+       "Hurdle hop: 2-3 × 5 hurdles",
+       "Split squat jump: 2-3 × 4 each side",
+       "Acceleration wall drill (march, single exchange, triple exchange): 2 × 5 each side (each version)",
+       "Acceleration (split stance): 3-5 × 1 x 10 yards",
+       "Acceleration to base: 3-5 × 1 x 10 yards"
+      ]
+     },
+     {
+      "name": "Multidirectional speed workout ('Messi speed workout', Friedman design)",
+      "kind": "weak",
+      "exercises": [
+       "Pillar bridge (front): 2 × 30 s",
+       "Knee hug lunge: 1 × 4 each side",
+       "Inverted hamstring stretch: 1 × 4 each side",
+       "Pillar skip (lateral): 1 sets",
+       "Two-foot rapid response (linear): 2 × 5 s",
+       "Lateral hurdle hop: 2-3 × 5 hurdles each side",
+       "Lateral bound: 2-3 × 4 each side",
+       "Lateral shuffle to cut: 2-3 × 4 each side",
+       "3-hurdle drill (stabilization, continuous, to drop step): 2-3 × 3 (drop-step version: 3 each side)",
+       "Mirror drill: 3-4 × 5-10 s"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "salah-lewandowski",
+  "name": "Mohamed Salah and Robert Lewandowski",
+  "sport": "soccer",
+  "known": "The sources describe their own clips and interviews. No full gym plan is published for either player.",
+  "claims": [
+   "The Lewandowski plan with Russian twists and side planks on fitness sites: no source is given."
+  ],
+  "plans": [
+   "lewandowski-hang",
+   "salah-balance"
+  ],
+  "sources": [
+   {
+    "url": "https://www.liverpoolfc.com/news/interview-mohamed-salah-shares-secrets-behind-his-elite-mindset",
+    "who": "Liverpool FC, interview with Salah",
+    "opened": true,
+    "facts": [
+     "Salah (Liverpool FC interview): 'I do a lot of yoga and also meditation'. Some mornings he does visualisation, sitting upright with his eyes closed."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://amp.sport360.com/article/football/liverpool/281669/liverpools-mohamed-salah-reveals-training-regime-which-has-powered-his-rise",
+    "who": "Sport360 reports Salah's interview with ON Ent (May 2018)",
+    "opened": true,
+    "facts": [
+     "Salah (ON Ent interview, 2018): he gets up early to train; the club gym is optional; after training he stretches and does recovery, and spends almost 2 hours on recovery (therapy, massage); he also uses a pool; his day ends at about 7-8 pm. Klopp decides about the shooting work; the player chooses gym or therapy."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en/news/flexibility-injury-prevention-yoga-salah-haaland-top/blt9987b0143ad38421",
+    "who": "GOAL, Neil Jones, January 2022; Salah quote + yoga teacher",
+    "opened": true,
+    "facts": [
+     "A yoga teacher quoted by GOAL says that tree postures, balance work and one-leg squats are used with footballers, and that a sun-salutation warm-up of less than 10 minutes is a good start."
+    ],
+    "sessions": [
+     {
+      "name": "Salah - yoga balance (tree pose)",
+      "kind": "reported",
+      "exercises": [
+       "Tree pose"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportbible.com/football/liverpool-news-mo-salah-workout-pre-season-947978-20230625",
+    "who": "SPORTbible, June 2023, about Salah's own video",
+    "opened": true,
+    "facts": [
+     "Salah posted a video of a Pilates exercise on a machine (a reformer) in his pre-season (June 2023). The article does not name the exercise."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/football/story/_/id/37615673/espn-rates-top-stars-workout-regimes",
+    "who": "ESPN, Chris Wright, April 2021; describes the players' own clips, rated by Simon Brundish",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Salah - peg board climb",
+      "kind": "reported",
+      "exercises": [
+       "Peg board climb (arms only)"
+      ]
+     },
+     {
+      "name": "Lewandowski - hanging core circuit",
+      "kind": "reported",
+      "exercises": [
+       "Hanging leg raise",
+       "Hanging pelvic tilt",
+       "Hanging scissors",
+       "Hanging bicycle (cycling)"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.bundesliga.com/en/bundesliga/news/why-is-robert-lewandowski-never-injured-bayern-munich-poland-4200",
+    "who": "Bundesliga.com 2019, quotes Lewandowski to Welt am Sonntag",
+    "opened": true,
+    "facts": [
+     "Lewandowski (Welt am Sonntag, reported 2019): 'We've got a gym at home and I use it on my days off, usually with my wife Anna'; 'I need strength in order to compete against powerful defenders'. He also does concentration exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://bundesliga.com/en/bundesliga/news/how-robert-lewandowski-family-anna-built-his-record-breaking-foundations-13474",
+    "who": "Bundesliga.com 2020, Anna Lewandowska",
+    "opened": true,
+    "facts": [
+     "Anna Lewandowska (Bayern/Bundesliga 2020): the changes she made were to sleep (mattress, no blue light) and diet (no lactose, wheat flour, white sugar or fried food; dessert first), with regular blood tests. She does not describe exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://bundesliga.com/en/bundesliga/news/inside-robert-lewandowski-s-pre-match-routine-for-bayern-munich-15587",
+    "who": "Bundesliga.com 2021 from GQ Germany (no exercises)",
+    "opened": true,
+    "facts": [
+     "Lewandowski's pre-match routine article (GQ Germany, 2021) gives no warm-up or stretching. It covers only sleep (his own pillow), coffee, fruit and music."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "mbappe-neymar",
+  "name": "Kylian Mbappé and Neymar",
+  "sport": "soccer",
+  "known": "No trainer of either player has published a list of exercises. Heat has no plan for them.",
+  "claims": [
+   "The \"Mbappé workout\" with 5 gym days comes from one article, which says itself that a part of it is estimated."
+  ],
+  "plans": [],
+  "sources": [
+   {
+    "url": "https://www.lance.com.br/selecao-brasileira/july-2016.html",
+    "who": "Lance!, interview with Ricardo Rosa",
+    "opened": true,
+    "facts": [
+     "Ricardo Rosa: in a 2-week break before Rio 2016, Neymar trained in two sessions on almost every day, about 1-1.5 h each. The aim was more strength and muscle without loss of agility, speed or endurance. They test him regularly and would reduce muscle if those qualities dropped."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://bleacherreport.com/articles/2627715-breaking-down-the-changes-neymar-has-made-to-take-his-game-forward",
+    "who": "Bleacher Report, citing Sport, with Rosa quote",
+    "opened": true,
+    "facts": [
+     "Rosa and physiotherapist Rafael Martini came with Neymar from Santos to Barcelona. Their main work was injury prevention; the club did general fitness, speed and agility. Sport reported +5 kg of muscle. Rosa: physiotherapy and physical preparation complement each other."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.tnh1.com.br/noticia/nid/exercicio-de-neymar-na-academia-que-viralizou-foi-feito-errado-treinador-responde/",
+    "who": "TNH1, coach Danrley Alves Jacinto about viral video",
+    "opened": true,
+    "facts": [
+     "In July 2026, a video of Neymar doing a heavy lat pulldown with trunk swing spread online. A coach said: use less load, keep the trunk stable, keep the shoulder blades down."
+    ],
+    "sessions": [
+     {
+      "name": "Neymar - Gym pull (seen in video)",
+      "kind": "reported",
+      "exercises": [
+       "Lat pulldown"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.fakti.bg/en/sport/1028108-what-s-behind-neymar-s-painful-physiotherapy-video",
+    "who": "Fakti, about Neymar Instagram rehab video",
+    "opened": true,
+    "facts": [
+     "In January 2026, after a knee operation, Neymar posted his painful physiotherapy session with friends; the article does not name the exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/fr/news/le-probleme-de-kylian-c-est-le-preparateur-physique-du-real-madrid-deballe-tout/blt8d7653db10298928",
+    "who": "GOAL France citing Defensa Central, Pintus quote",
+    "opened": true,
+    "facts": [
+     "Real Madrid fitness coach Antonio Pintus said (via Defensa Central) that Mbappe's problem is not physical: 'fine and powerful'. No exercises given."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.band.com.br/esportes/futebol/neymar-se-despede-dos-donos-e-se-emociona-com-ricardo-rosa-veja",
+    "who": "Band",
+    "opened": false,
+    "facts": [
+     "Neymar ended his 16-year work with Rosa in December 2026."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824",
+    "who": "GOAL.com, Abhinav Sharma, partly estimated",
+    "opened": true,
+    "facts": [
+     "GOAL's Mbappe routine article (Dec 2023) does not name the trainer and says some details are 'informed estimations'."
+    ],
+    "sessions": [
+     {
+      "name": "Mbappe - Leg strength A",
+      "kind": "weak",
+      "exercises": [
+       "Squat: 3 × 10-15",
+       "Deadlift: 3 × 10-15",
+       "Walking lunge: 3 × 10-15",
+       "Leg curl: 3 × 10-15",
+       "Leg extension: 3 × 10-15"
+      ]
+     },
+     {
+      "name": "Mbappe - Leg strength B (glutes and power)",
+      "kind": "weak",
+      "exercises": [
+       "Barbell deep squat: 3 × 10-15",
+       "Bulgarian split squat: 3 × 10-15",
+       "Hip thrust: 3 × 10-15",
+       "Glute cable kickback: 3 × 10-15",
+       "Hip abduction machine: 3 × 10-15",
+       "Single-leg press ('single-leg pushdown'): 3 × 10-15",
+       "Box jump: 3 × 10-15 or null"
+      ]
+     },
+     {
+      "name": "Mbappe - Core",
+      "kind": "weak",
+      "exercises": [
+       "Hanging leg raise holding a ball",
+       "Plank: 3 × 60 s",
+       "Side plank: 3 × 60 s",
+       "Bicycle crunch",
+       "Scissor kicks",
+       "Crunch / cross crunch"
+      ]
+     },
+     {
+      "name": "Mbappe - Warm-up and mobility",
+      "kind": "weak",
+      "exercises": [
+       "Easy cycling or running",
+       "Pillar bridge front",
+       "Lunges",
+       "Hamstring stretch",
+       "Pillar skips"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   },
+   {
+    "url": "https://www.mansworldindia.com/lifestyle/sports/kylian-mbappe-s-workout-secrets-that-make-him-the-fastest-player-in-the-world",
+    "who": "Man's World India staff, cites GOAL",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Mbappe - Sprint and agility",
+      "kind": "weak",
+      "exercises": [
+       "Acceleration sprint 20 m plus flying sprint: 6-9 repetitions",
+       "Band-resisted sprint",
+       "Shuttle run",
+       "T-drill",
+       "Ladder drill"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "modric-vandijk",
+  "name": "Luka Modrić (with notes on Virgil van Dijk and Gareth Bale)",
+  "sport": "soccer",
+  "known": "His trainer, Vlatko Vučetić, says that most of the work is with elastic bands, in small parts through the day. He does not name the exercises, so Heat has no plan.",
+  "claims": [
+   "The \"speed of Bale\" workout is by coach Karl Halabi. It is not the routine of Bale."
+  ],
+  "plans": [],
+  "sources": [
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/l-uomo-che-ha-allungato-la-carriera-a-modric-grazie-ai-miei-esercizi-giochera-ben-oltre-i-40-anni-2161485",
+    "who": "TMW interview with Vlatko Vucetic",
+    "opened": true,
+    "facts": [
+     "Vucetic: about 80% of Modric's work is done with elastic bands; the day is split into small doses (morning, before training, after training, sometimes evening); every day of the year; load increases a little each year."
+    ],
+    "sessions": [
+     {
+      "name": "Luka Modric - daily band micro-dose (structure only)",
+      "kind": "direct",
+      "exercises": []
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/il-segreto-della-seconda-giovinezza-di-modric-micro-dosing-e-bande-elastiche-ogni-giorno-2161503",
+    "who": "TMW, Vucetic quotes",
+    "opened": true,
+    "facts": [
+     "Modric's goals when he came to Vucetic: better condition, fewer injuries, longer career; Vucetic says Luka had no serious injury in ten years because he does the exercises every day."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.croatiaweek.com/how-luka-modric-defies-age-an-insight-from-his-trainer/",
+    "who": "Croatia Week, from Sportske novosti interview with Vucetic",
+    "opened": true,
+    "facts": [
+     "Vucetic: Modric does 30 to 45 minutes of his exercises daily, following plans sent every morning, then club training and recovery; 350-360 sessions a year."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.beinsports.com/fr-fr/football/uefa-ligue-des-champions/articles/ligue-des-champions-luka-modric-ne-fait-pas-son-%C3%A2ge-2025-03-12",
+    "who": "BeIN SPORTS, citing Vucetic in Relevo",
+    "opened": true,
+    "facts": [
+     "Vucetic (via Relevo): about 45 minutes with long elastic bands before training, more than 350 times a year; programme built on eight parameters (lifestyle, hydration, family, psychology, motor skills and others); summer work was swimming and treadmill running."
+    ],
+    "sessions": [
+     {
+      "name": "Luka Modric - pre-training band session",
+      "kind": "reported",
+      "exercises": [
+       "Long elastic band strength and endurance work: 45 min"
+      ]
+     },
+     {
+      "name": "Luka Modric - summer base conditioning",
+      "kind": "reported",
+      "exercises": [
+       "Swimming",
+       "Treadmill running"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportbible.com/football/luka-modric-real-madrid-workout-fitness-diet-20220910",
+    "who": "SPORTbible, Modric quotes from AS",
+    "opened": true,
+    "facts": [
+     "Modric (to AS, via SPORTbible): arrives about 1 h 15 min before training and does his own work with the physios in the gym to be warm before training; sometimes extra physio work after."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.index.hr/clanak.aspx?id=2797698",
+    "who": "Index.hr on Sportreact training with Vucetic",
+    "opened": true,
+    "facts": [
+     "Modric and Kovacic used Sportreact light-reaction modules (touch the lit module with hand, foot or ball; timed sprints and change-of-direction tests) with Vucetic before the 2022 World Cup."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://sportsjoe.ie/football/gareth-bale-workout-205865",
+    "who": "SportsJOE writer at Rowbots class",
+    "opened": true,
+    "facts": [
+     "Bale: the only concrete session is a Rowbots class (45 min: 7-min rowing intervals alternated with 7 one-minute floor stations, 3 rounds; med-ball slam / max row warm-down; 3-5 min stretch). The writer attended the class; Bale is not quoted on it."
+    ],
+    "sessions": [
+     {
+      "name": "Gareth Bale - Rowbots row + floor class (gym he helped launch, not his own programme)",
+      "kind": "weak",
+      "exercises": [
+       "Rowing intervals 15/15, 30/30, 60/60 s medium/fast: 7 min",
+       "Alternating lunge into dumbbell squat: 3 × 20-30",
+       "Side lunge: 3 × 20-30",
+       "Dumbbell row: 3 × 20-30",
+       "Biceps curl: 3 × 20-30",
+       "Surrender with overhead dumbbell: 3 × 20-30",
+       "Burpee: 3 × 20-30",
+       "Butterfly sit-up: 3 × 20-30",
+       "Medicine ball slam: 45 s"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "giggs",
+  "name": "Ryan Giggs",
+  "sport": "soccer",
+  "known": "He tells in interviews why he began yoga. The poses are not published, so Heat chose the moves of the plan.",
+  "claims": [],
+  "plans": [
+   "giggs-yoga"
+  ],
+  "sources": [
+   {
+    "url": "https://coachweb.com/exercises/sport-workouts/1894/ryan-giggs-interview",
+    "who": "Coach, interview with Ryan Giggs",
+    "opened": true,
+    "facts": [
+     "He took up yoga after hamstring injuries. The interview is about his fitness DVD."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.rsng.com/stories/ryan-giggs/",
+    "who": "RSNG, words of Ryan Giggs",
+    "opened": true,
+    "facts": [
+     "He tore his hamstrings at 29 and took up yoga. He says that it helped him to play until 40 and to know his body."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://soccer-training-info.com/?p=11336",
+    "who": "Soccer Training Info, about his yoga video",
+    "opened": true,
+    "facts": [
+     "The video has five parts and takes about 40 minutes."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "haaland",
+  "name": "Erling Haaland",
+  "sport": "soccer",
+  "known": "One story from a coach who visited. It is not a training plan.",
+  "claims": [],
+  "plans": [
+   "haaland"
+  ],
+  "sources": [
+   {
+    "url": "https://www.goal.com/en/news/haaland-modern-ibrahimovic-made-for-real-madrid-dortmund/1pn5yjj77xkrx1vitkimbojzqv",
+    "who": "Goal, 2020, words of coach Stanislav Macek",
+    "opened": true,
+    "facts": [
+     "Haaland told the coach that he does 1,000 sit-ups and 300 press-ups each day at home."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "zlatan",
+  "name": "Zlatan Ibrahimović",
+  "sport": "soccer",
+  "known": "Two interviews. He names no exercises, so Heat chose the moves of the plan.",
+  "claims": [],
+  "plans": [
+   "zlatan"
+  ],
+  "sources": [
+   {
+    "url": "https://blogs.bmj.com/bjsm/2013/04/08/zlatan-ibrahimovic-the-passionate-football-star-interviewed-about-physical-health-and-team-doctors/",
+    "who": "British Journal of Sports Medicine blog, 2013, interview",
+    "opened": true,
+    "facts": [
+     "He finds the warm-up boring, but he says that it matters more with age."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.fitbook.de/fitness/zlatan-ibrahimovic-training-ernaehrung",
+    "who": "Fitbook, 2023 (in German)",
+    "opened": true,
+    "facts": [
+     "About his training and his flexibility."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "lebron",
+  "name": "LeBron James",
+  "sport": "basketball",
+  "known": "The best sources are his trainer, Mike Mancias, in Men's Health and in a long interview, and reporters of ESPN.",
+  "claims": [
+   "The four-day dumbbell plan from Fox News is copied on many sites. It names no trainer.",
+   "Lists of \"LeBron core exercises\" on fitness sites: no origin was found."
+  ],
+  "plans": [
+   "lebron-gym",
+   "lebron-yoga",
+   "lebron-bottom-up"
+  ],
+  "sources": [
+   {
+    "url": "https://www.yahoo.com/news/nbas-top-training-talent-share-173900292.html",
+    "who": "Men's Health (Emily Shiffer, 2020) with Mike Mancias",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Mancias gym session (Men's Health visit)",
+      "kind": "reported",
+      "exercises": [
+       "Foam rolling, whole body: 10 min",
+       "Spider-Man crawl: 1 × 10-12",
+       "VersaClimber: 3 × 30 s",
+       "Inverted row (barbell): 3 × 8-10",
+       "Landmine rotational press: 3 × 8-12 per side",
+       "Multi-planar lunge: 3 × 3 rounds per side",
+       "Cable lateral chop: 3 × 10 per side"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://tim.blog/2018/11/30/the-tim-ferriss-show-transcripts-lebron-james-and-mike-mancias/",
+    "who": "LeBron and Mancias, Tim Ferriss Show #349 transcript (2018)",
+    "opened": true,
+    "facts": [
+     "Offseason conditioning includes 100-yard field sprints end zone to end zone, no fixed count; Mancias stops them when enough.",
+     "Mancias says there is no particular exercise or stretch; he first assesses movement from the big toe up through ankle, knee, hip, low back and shoulders, then adds or removes exercises. He manages training volume.",
+     "Mancias screens mobility from the feet up: big toe first, then ankle, knee, hip, lower back and shoulders, and adjusts work to what limits range of motion.",
+     "Sleep: room about 68-70 F, dark, devices off 30-45 min before bed, Calm app; aim 8-9 h, else a nap of about 2.5 h.",
+     "Off-season conditioning includes 100-yard end-zone-to-end-zone sprints with no fixed count."
+    ],
+    "sessions": [
+     {
+      "name": "Post-game recovery",
+      "kind": "direct",
+      "exercises": [
+       "Cold: cold tank, ice bags or cryotherapy chamber",
+       "Normatec compression"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tonal.com/blog/lebron-james-training-tips/",
+    "who": "Tonal blog, Mancias tips (2021)",
+    "opened": true,
+    "facts": [
+     "Mancias: no need for many sit-ups; core = chest to groin including back; vary reps, exercises and cadence; short walk after a hard session."
+    ],
+    "sessions": [
+     {
+      "name": "Core stability (Mancias tips)",
+      "kind": "reported",
+      "exercises": [
+       "Straight-arm pull-down",
+       "Pallof press, varied resistance",
+       "Plank variations",
+       "Leg marches"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tonal.com/blog/lebron-james-talks-strength-training/",
+    "who": "Tonal blog, LeBron and Mancias (2022)",
+    "opened": true,
+    "facts": [
+     "Tonal Strength Institute on the 2022 Mancias session: efficiency in time, load and stress; doing the basics well. LeBron calls strength training 'like brushing your teeth'."
+    ],
+    "sessions": [
+     {
+      "name": "Tonal total-body session by Mancias (under 25 min)",
+      "kind": "reported",
+      "exercises": [
+       "ISO split squat chop",
+       "Front rack lunge",
+       "Pallof press"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://brobible.com/sports/article/lebron-james-workout-routine",
+    "who": "BroBible (2019) summary of Men's Health video with Mancias",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Warm-up and mobility shown by Mike Mancias (Men's Health video)",
+      "kind": "reported",
+      "exercises": [
+       "Foam rolling, whole body: 10 min",
+       "Spider-Man crawl: 1 × 10-12",
+       "VersaClimber: 3 × 30 s"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/19389249/nba-cavs-favor-machine-training-edge",
+    "who": "ESPN, Dave McMenamin (2017)",
+    "opened": true,
+    "facts": [
+     "LeBron has used the VersaClimber since his third NBA season (introduced by Cavs coach Stan Kellers), owns three, and says it is the one machine he would keep; Mancias uses it because there is no pounding on the joints."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/22778062/how-lebron-james-fixed-back-track-play-all-82-games-espn",
+    "who": "ESPN, Brian Windhorst (2018)",
+    "opened": true,
+    "facts": [
+     "Since 2015 biomechanist Donnie Raimon (ex-Navy SEAL, referred by Miami trainer David Alexander) does core and posture work to unload the low back, mostly before practices and games, some on a physio ball; dunks rose from 88 (2014-15) to 145 (2016-17)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.foxnews.com/health/the-lebron-james-workout.print",
+    "who": "Fox News (2015); med-ball drill credited to Cavs coach Stan Kellers, plan uncredited",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Medicine ball jump (Cavs strength coach Stan Kellers)",
+      "kind": "reported",
+      "exercises": [
+       "Medicine ball overhead jump to target: 3-6 repetitions"
+      ]
+     },
+     {
+      "name": "Popular 4-day 'LeBron James workout plan' (Fox News 2015)",
+      "kind": "weak",
+      "exercises": [
+       "Push-up: 3 × max",
+       "Pull-up: 3 × 10",
+       "Dumbbell snatch: 3 × 5 per arm",
+       "Single-arm cable row: 3 × 10 per arm",
+       "Dumbbell squat: 3 × 8-12",
+       "Swiss-ball hip raise and leg curl: 3 × 12",
+       "Dumbbell step-up: 3 × 10 per leg",
+       "Single-leg dumbbell calf raise: 3 × 12 per leg",
+       "Dumbbell incline bench press: 3 × 10",
+       "Lat pulldown: 3 × 10",
+       "Single-arm dumbbell shoulder press: 3 × 6-8 per arm",
+       "Single-arm neutral-grip row and rotation: 3 × 10 per side",
+       "Single-leg squat: 3 × 5 per leg",
+       "Single-leg Swiss-ball leg curl: 3 × 10 per leg",
+       "Dumbbell side lunge: 3 × 10 each direction",
+       "Jump rope on soft surface: 3 × 45 s"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://nikelebron.net/lebrons_extra_edge_devotion_to_yoga_helps_keep_james_healthy/",
+    "who": "Repost of Brian Windhorst, Cleveland Plain Dealer, March 2009 (quotes LeBron, Mancias)",
+    "opened": true,
+    "facts": [
+     "Yoga targets ankles, shoulders and hips; Mancias says the focus is balance and core strength. Game day 2009: morning stretching, pregame stretching mixed with weights, massage, ankle taping and shooting, post-game ice baths; ice on feet, lower back and sometimes shoulders."
+    ],
+    "sessions": [
+     {
+      "name": "Yoga and flexibility (Cavaliers era)",
+      "kind": "reported",
+      "exercises": [
+       "Thunderbolt pose (Vajrasana)",
+       "Hero pose (Virasana)",
+       "Downward-facing dog",
+       "Supported shoulder stand (Salamba Sarvangasana)",
+       "Firefly pose (Tittibhasana)",
+       "Stretching with elastic bands and a large inflatable ball"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/nba/2014/06/09/lebron-james-yoga-class-cramping-heat-nba-finals",
+    "who": "Sports Illustrated 2014",
+    "opened": true,
+    "facts": [
+     "Before 2014 Finals Game 2 he took an 8 a.m. outdoor hotel yoga class and did firefly pose as a warm-up."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://sports.yahoo.com/mc-spears_yoga_keeps_lebron_james_strong_052111.html",
+    "who": "Marc Spears, Yahoo Sports 2011, LeBron quotes",
+    "opened": true,
+    "facts": [
+     "LeBron says he took Pilates classes, yoga classes and swam laps in Akron (2011)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.espn.com.sg/nba/story/_/id/22778062/how-lebron-james-fixed-back-track-play-all-82-games-nba",
+    "who": "Brian Windhorst / Dave McMenamin, ESPN, March 2018",
+    "opened": true,
+    "facts": [
+     "Raimon's work is core and posture strengthening to take stress off the lower back after the 2015 back problems; pregame core activation, then heat pads, again at halftime."
+    ],
+    "sessions": [
+     {
+      "name": "Pregame core activation with Donnie Raimon",
+      "kind": "reported",
+      "exercises": [
+       "Kneeling on Swiss ball, catch med-ball passes",
+       "Kneeling on Swiss ball holding kettlebells",
+       "Bodyblade while kneeling on physio ball"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.complex.com/sports/a/jose-martinez/lebron-james-extensive-routine-back-to-back-games",
+    "who": "Complex Jan 2026, LeBron quoted by ESPN's Dave McMenamin",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Game-day chain (Lakers 2025-26)",
+      "kind": "reported",
+      "exercises": [
+       "Cold tub",
+       "Hyperbaric chamber, then nap",
+       "Normatec leg compression: 1 × 45 min",
+       "Arena: activation, treatment, rehab, stretching, lifting"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://fortune.com/well/article/lebron-james-biohacking-regimen-routine",
+    "who": "Fortune, from Netflix Starting 5 and Mancias quotes",
+    "opened": true,
+    "facts": [
+     "Game-day recovery tools also named: red light therapy, cryotherapy, hyperbaric chamber, cold plunge 10-15 min."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "westbrook",
+  "name": "Russell Westbrook",
+  "sport": "basketball",
+  "known": "He keeps his gym work private. The best source is a workout in the magazine STACK, from his years in Oklahoma City.",
+  "claims": [
+   "Plans with sets for five days on fitness sites: they do not agree with each other, and they name no trainer."
+  ],
+  "plans": [
+   "westbrook"
+  ],
+  "sources": [
+   {
+    "url": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique",
+    "who": "David Gardner, Bleacher Report, 21 Apr 2017; quotes Wes Long, Rob McClanaghan, teammates",
+    "opened": true,
+    "facts": [
+     "He arrives about three hours before a game and does midrange jumpers, free throws and post-entry passes against a defender.",
+     "Teammates Sabonis and Christon said they had seen him lift weights once or never; he said on NBA TV he works out a lot, just not with cameras around.",
+     "Wes Long first feared heavy loading would cost him explosiveness and later said he was wrong; Westbrook returns to UCLA each off-season to train."
+    ],
+    "sessions": [
+     {
+      "name": "UCLA conditioning (Wes Long)",
+      "kind": "reported",
+      "exercises": [
+       "Progressive ladder sprints (line touches)"
+      ]
+     },
+     {
+      "name": "Pregame on-court warm-up",
+      "kind": "reported",
+      "exercises": [
+       "Hurdle jump added to pregame (2016)"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://sports.yahoo.com/russell-westbrooks-explosive-speed-workout-091040734.html",
+    "who": "STACK via Yahoo Sports; quotes Thunder's Dwight Daub",
+    "opened": true,
+    "facts": [
+     "Thunder performance director Dwight Daub described instability/core and balance work for a player who attacks the lane, to limit repeat injuries."
+    ],
+    "sessions": [
+     {
+      "name": "Instability / core and balance strength (STACK)",
+      "kind": "reported",
+      "exercises": [
+       "Physioball TRX row (suspended inverted row, feet on ball): 3-4 × 6-10",
+       "Single-leg dumbbell curl-to-press: 3 × 8 each leg",
+       "Walking dumbbell push-up to row: 2-4 × 8 each side"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.republicworld.com/sports/basketball/russell-westbrook-kevin-hart-undergo-grueling-training-sessions",
+    "who": "Republic World, May 2020, describing Ron Everline's videos",
+    "opened": true,
+    "facts": [
+     "Spring 2020: trainer Ron 'Boss' Everline filmed sand-court sprints and backpedals, then single-leg jumps and skaters; Kevin Hart joined one session."
+    ],
+    "sessions": [
+     {
+      "name": "Sand-court speed and jump session (Ron 'Boss' Everline, spring 2020 lockdown)",
+      "kind": "reported",
+      "exercises": [
+       "Straight-on sand sprint",
+       "Sand backpedal",
+       "Single-leg jumps",
+       "Skaters (lateral bound)"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.thescore.com/nba/news/1138261",
+    "who": "TheScore, Oct 2016 (video)",
+    "opened": true,
+    "facts": [
+     "He added a hurdle to his pregame routine before the 2016-17 opener."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.cbssports.com/nba/news/russell-westbrook-blames-hamstring-injury-on-preseason-benching-i-didnt-even-know-what-to-do-pregame",
+    "who": "CBS Sports, 19 Oct 2022, Westbrook quotes",
+    "opened": true,
+    "facts": [
+     "In October 2022 he linked a hamstring injury to coming off the bench: after 14 years of a starter's pregame routine he did not know how to stay warm and loose."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://news.yahoo.com/nba-player-russell-westbrook-says-180614720.html",
+    "who": "Insider via Yahoo, retelling 2021 GQ interview",
+    "opened": false,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Morning push-ups",
+      "kind": "reported",
+      "exercises": [
+       "Push-up: 1 × 25-50"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "curry",
+  "name": "Stephen Curry",
+  "sport": "basketball",
+  "known": "Good reports by ESPN with the words of his trainers. They name the exercises, but no sets and no repetitions.",
+  "claims": [
+   "Direct ankle exercises: no source reports them. His trainers worked on the hips on purpose."
+  ],
+  "plans": [
+   "curry-hips"
+  ],
+  "sources": [
+   {
+    "url": "https://www.aol.com/steph-curry-spends-5-9-130101788.html",
+    "who": "Business Insider (via AOL), March 2025, Curry interview",
+    "opened": true,
+    "facts": [
+     "Recovery (Curry, 2025): cold tubs, sauna, compression sleeves, Normatec boots in the evening, sleep focus, walking the golf course instead of riding."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/14750602/how-golden-state-warriors-stephen-curry-got-best-worst-ankles-sports",
+    "who": "Pablo S. Torre, ESPN The Magazine, Feb 2016, quoting Keke Lyles and Brandon Payne",
+    "opened": true,
+    "facts": [
+     "About 90 percent of his lower-body strength work with Payne is single-leg (reverse lunge, rear-foot elevated squat, single-leg deadlift).",
+     "Trap-bar deadlift went from about 200-225 lb to about 400 lb in about two years at about 190 lb bodyweight."
+    ],
+    "sessions": [
+     {
+      "name": "Hip and glute strength (Keke Lyles programme)",
+      "kind": "reported",
+      "exercises": [
+       "Single-leg hip airplane",
+       "Hip hinge drill",
+       "Trap-bar (hex-bar) deadlift"
+      ]
+     },
+     {
+      "name": "Single-leg lower-body strength (Brandon Payne)",
+      "kind": "reported",
+      "exercises": [
+       "Single-leg reverse lunge",
+       "Rear-foot elevated single-leg squat",
+       "Single-leg deadlift"
+      ]
+     },
+     {
+      "name": "Balance and neuromuscular warm-up (Brandon Payne)",
+      "kind": "reported",
+      "exercises": [
+       "One-leg balance on foam pad with strobe goggles and ball catches",
+       "Lateral movement drills",
+       "Band-resisted on-court moves, then unloaded (contrast): a couple of sets (Curry's words) repetitions"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.espn.com/nba/playoffs/2015/story/_/id/13019137/2015-nba-playoffs-how-stephen-curry-put-ankle-issues-him",
+    "who": "Tom Haberstroh, ESPN, 2015, quoting Keke Lyles",
+    "opened": true,
+    "facts": [
+     "Lyles's idea: change of direction had relied on the ankles; power should come from the hips and glutes, so the remedy was hip/glute strength, balance and core.",
+     "Lyles: the staff trains players to control their bodies in awkward positions to extend usable range of motion."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/14378254/unorthodox-training-routine-golden-state-warriors-stephen-curry",
+    "who": "ESPN reporter at Accelerate Basketball, quoting Payne and Curry",
+    "opened": true,
+    "facts": [
+     "Payne's drills: every drill is a game, competitive, against time and score; skill drills overload perception (two balls, heavy ball, tennis-ball catch while dribbling)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.nba.com/news/how-stephen-curry-maintains-peak-conditioning",
+    "who": "NBA.com, quoting Payne, Bruce Fraser, Curry",
+    "opened": true,
+    "facts": [
+     "Each off-season and practice workout starts with conditioning drills to raise heart rate; he also does breathing exercises for stamina (no details)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/insider/story/_/id/34061374/the-secret-strength-fuels-stephen-curry-golden-state-warriors",
+    "who": "ESPN, June 2022, quoting Draymond Green, Kerr, Fraser, Curry",
+    "opened": true,
+    "facts": [
+     "Curry (2022): the key is keeping flexibility while adding strength."
+    ],
+    "sessions": [
+     {
+      "name": "Upper body (later years)",
+      "kind": "reported",
+      "exercises": [
+       "Dumbbell bench press"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://preview-prod.w.sfchronicle.com/sports/warriors/article/warriors-steph-curry-changed-preparations-17th-21081923.php",
+    "who": "Ron Kroichick, SF Chronicle, Oct 2025, Curry, Kerr, Fraser",
+    "opened": true,
+    "facts": [
+     "2025: about 60 percent of his preparation is now off court; heart-rate and foot-strike data guide load."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "jordan-kobe",
+  "name": "Michael Jordan and Kobe Bryant",
+  "sport": "basketball",
+  "known": "For Jordan: sample sessions by his trainer, Tim Grover. For Bryant: the Lakers staff describe his game day, but they do not name the moves.",
+  "claims": [
+   "The Kobe \"666\" workout: no words from him, from a trainer or from a magazine were found.",
+   "Exact sets for Jordan's morning lifts: no numbers from his trainer were found."
+  ],
+  "plans": [
+   "jordan-grover",
+   "kobe-gameday"
+  ],
+  "sources": [
+   {
+    "url": "https://www.espn.com/nba/story/_/id/14427243/truehoop-presents-kobe-bryant-all-day-process",
+    "who": "ESPN TrueHoop; Seto, Vitti, DiFrancesco, Kobe quoted",
+    "opened": true,
+    "facts": [
+     "Kobe's pre-game order (~40 min): Seto alignment 10-15 min, massage ~20 min, DiFrancesco band hip/glute activation ~5 min. Seto: align first, then activate the muscle. Vitti: lack of flexibility is the biggest barrier for aging athletes."
+    ],
+    "sessions": [
+     {
+      "name": "Kobe Bryant - game-day process (Lakers staff, 2015-16)",
+      "kind": "direct",
+      "exercises": [
+       "Toe, foot and Achilles stretching",
+       "Banded knee and ankle range-of-motion work",
+       "Physio alignment (Judy Seto): 10 min",
+       "Massage + percussion (lower body 80%): 20 min",
+       "Banded hip and glute activation (DiFrancesco): 5 min",
+       "Bench movement (run in place, bounce)"
+      ]
+     },
+     {
+      "name": "Kobe Bryant - post-game recovery",
+      "kind": "direct",
+      "exercises": [
+       "Ice knees and shoulders + cold tub"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.yahoo.com/lifestyle/difference-between-michael-jordan-kobe-203139423.html",
+    "who": "Yahoo, interview with trainer Tim Grover",
+    "opened": true,
+    "facts": [
+     "Grover (trained Kobe 2007-2012) found Kobe's acceleration far ahead of his deceleration, which was causing knee problems, and rebuilt his routine around it."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.maxpreps.com/news/DTeDjT2PYk-Fn64Z6Krz2Q/train-like-mike.htm",
+    "who": "STACK reprint; Tim Grover sample sequence",
+    "opened": true,
+    "facts": [
+     "Grover's Jump ATTACK method combines a timed weight exercise, a plyometric and a stretch in one sequence (sample: back squat 30 s, squat jump 6-10, quad stretch 30 s; 1-3 rounds, 2x/week, change every 4 weeks)."
+    ],
+    "sessions": [
+     {
+      "name": "Michael Jordan - Grover 'Jump ATTACK' sample sequence (strength + plyo + stretch)",
+      "kind": "reported",
+      "exercises": [
+       "Back squat (or leg press): 30 s",
+       "Squat jump (hands to floor between feet): 6-10 repetitions",
+       "Standing quad stretch: 30 s"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.maxpreps.com/m/news/WpxTIZzCckWkptFeAcuDrw/how-michael-became-his-airness.htm",
+    "who": "STACK/MaxPreps; Grover and Fred Whitfield quoted",
+    "opened": true,
+    "facts": [
+     "Grover's core circuit called 'MJ-tested': 6 moves, 2-3 sets of 10-15, 2x/week; Grover: injury can occur if any part of the core is weak."
+    ],
+    "sessions": [
+     {
+      "name": "Michael Jordan - Grover core/stability circuit ('MJ-tested')",
+      "kind": "reported",
+      "exercises": [
+       "One-leg anterior reach: 3 × 10-15",
+       "Squat on unstable surface: 3 × 10-15",
+       "Walk-outs on hands: 3 × 10-15",
+       "Push-up on medicine / stability balls: 3 × 10-15",
+       "Medicine ball sit-up: 3 × 10-15",
+       "6-inch leg raise: 3 × 10-15"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.cbssports.com/nba/news/how-michael-jordan-bulked-up-to-outmuscle-pistons-win-first-nba-championship-with-bulls",
+    "who": "CBS Sports; Grover and Jordan quotes from The Last Dance",
+    "opened": true,
+    "facts": [
+     "Jordan added muscle in 5-lb steps from 200 to 215 lb under Grover starting with a 30-day trial; Grover: if he asked for 6 reps Jordan did 12."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/nba/bulls/old-school/how-tim-grover-helped-michael-jordan-get-back-into-basketball-shape",
+    "who": "Sports Illustrated; Grover quotes via GQ",
+    "opened": true,
+    "facts": [
+     "In summer 1995 Jordan trained with Grover in a 2-hour midday break during Space Jam filming (7am-7pm, Mon-Sat) at a built 'Jordan Dome' with a weight room, gaining 8 lb of muscle."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/edge/2014/08/28/kobe-bryant-recovery-lakers-judy-seto-knee-injury",
+    "who": "Sports Illustrated; Judy Seto",
+    "opened": true,
+    "facts": [
+     "Seto used a shuttle leg press (adjustable resistance; leg press, explosive jumps, calf, core, hip, hamstring) and rubber tubing in Kobe's rehab; AlterG treadmill after the knee fracture. No sets given."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.trainheroic.com/blog/dont-let-achilles-tendon-pain-become-your-achilles-heel",
+    "who": "Tim DiFrancesco (general method; no Kobe mention)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Kobe Bryant - DiFrancesco's published Achilles/calf method (not stated as Kobe's)",
+      "kind": "weak",
+      "exercises": [
+       "Tip-toe hold: 15 s",
+       "Tip-toe walk",
+       "Eccentric step calf raise",
+       "Tip-toe farmer carry: 3 × 60 s",
+       "Stationary pogo jump: 3 × 10-20",
+       "Pogo box jump with tip-toe stick: 3 × 6-12"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   },
+   {
+    "url": "https://ballislife.com/kobe-bryant-muse-motivational-workout-mix-his-666-workout-routine/",
+    "who": "Ballislife, credits 'Born To Workout'",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Kobe Bryant - '666' off-season workout (popular claim)",
+      "kind": "weak",
+      "exercises": [
+       "Track intervals 100/200/400",
+       "Defensive slides: 10 min"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportskeeda.com/basketball/news-when-michael-came-back-baseball-how-tim-grover-got-michael-jordan-basketball-shape-using-bowls-uncooked-rice-1995",
+    "who": "Sportskeeda",
+    "opened": false,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Michael Jordan - finger and wrist work (1995 return)",
+      "kind": "weak",
+      "exercises": [
+       "Rice bucket finger work",
+       "Rubber band finger extension"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "giannis-durant",
+  "name": "Giannis Antetokounmpo and Kevin Durant",
+  "sport": "basketball",
+  "known": "Very little is published about their exercises. Heat has no plan for them.",
+  "claims": [
+   "Weekly plans for Giannis and gym plans for Durant on fitness sites: no origin was found."
+  ],
+  "plans": [],
+  "sources": [
+   {
+    "url": "https://www.truehoop.com/p/how-were-built",
+    "who": "Henry Abbott, quoting Suki Hobson",
+    "opened": true,
+    "facts": [
+     "Suki Hobson, Bucks strength coach, started with Giannis in 2013, says he arrived at about 197 lb, she oversaw perhaps 800 of his lifting sessions, and he never had a weak session."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/26473393/giannis-antetokounmpo-carefully-scripted-pregame-routines",
+    "who": "ESPN reporter on site, 2019",
+    "opened": true,
+    "facts": [
+     "On game days Giannis does about 30 min of stretching and soft-tissue work with PT Laura Tietjen, then shooting, then two 15-min compression and two 15-min ice rounds."
+    ],
+    "sessions": [
+     {
+      "name": "Giannis - Game-day body prep (Bucks)",
+      "kind": "reported",
+      "exercises": [
+       "Nap before the game: 1 sets",
+       "Stretching and soft-tissue work with physical therapist: 1 × 30 min",
+       "Form shooting and midrange shooting routine: 1 sets",
+       "Pneumatic compression boots: 2 × 15 min",
+       "Ice: 2 × 15 min"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://thesportsrush.com/nba-news-giannis-antetokounmpos-weight-workouts-make-him-so-much-better-than-other-7-footers-claims-former-laker/",
+    "who": "Michael Beasley on Club 520 podcast, via The SportsRush",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Giannis - Heavy hip bridge",
+      "kind": "reported",
+      "exercises": [
+       "Hip bridge, loaded"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://sports.yahoo.com/articles/gym-dont-even-stretch-giannis-050433201.html",
+    "who": "Giannis quotes via Basketball Network, Oct 2026",
+    "opened": true,
+    "facts": [
+     "In 2026 with the Miami Heat, Giannis said he does not stretch before gym work, has never run this much, and the strength staff lift and run with the players."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://news.hss.edu/how-kevin-durant-beat-the-worst-injury-in-basketball/",
+    "who": "HSS (surgeon's hospital) citing WSJ",
+    "opened": true,
+    "facts": [
+     "Durant's summer 2019 rehab: 90 min morning treatment, gym, 90 min afternoon treatment, evening pool, anti-gravity treadmill; aim was to stop the repaired tendon from stretching."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/nba/story/_/id/40016845/you-fake-fire-fueled-kevin-durant-incredible-return-game",
+    "who": "ESPN feature with Andy Barr, 2024",
+    "opened": true,
+    "facts": [
+     "Physiotherapist Andy Barr (ex Manchester City, ex Knicks) led Durant's rehab from fall 2019; early work included jumping off a box and banded stance steps; Durant asked for sets and reps and did them."
+    ],
+    "sessions": [
+     {
+      "name": "Kevin Durant - Achilles return (Andy Barr)",
+      "kind": "reported",
+      "exercises": [
+       "Jump off a box (drop landing)",
+       "Banded step into stance",
+       "Slide movement broken into parts",
+       "Walk, jog, run progression",
+       "Anti-gravity treadmill moves"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.yardbarker.com/nba/articles/nba_trainer_reveals_kevin_durants_unique_warmup_routine/s1_17087_41595147",
+    "who": "Chris Brickley on Backyard Podcast, via Burn City Sports",
+    "opened": true,
+    "facts": [
+     "Trainer Chris Brickley: Durant warms up by light play until a sweat, a short stretch, then the first drill at 100 percent; sessions are 60 min at full intensity."
+    ],
+    "sessions": [
+     {
+      "name": "Kevin Durant - Workout warm-up (Chris Brickley)",
+      "kind": "reported",
+      "exercises": [
+       "Light play until a sweat: 1 sets",
+       "Short stretch: 1 sets",
+       "First drill at full intensity: 1 sets"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.yardbarker.com/nba/articles/years_after_debunking_andre_iguodalas_doesnt_lift_claims_kevin_durant_opens_up_about_training_following_his_achilles_rupture/s1_17667_42422345",
+    "who": "Yardbarker, posts of Durant on X",
+    "opened": true,
+    "facts": [
+     "Durant on X (July 2025): what helped was being 'more intentional in the weight room'."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://fadeawayworld.net/nba-media/kevin-durant-destroys-coach-in-hard-knocks-who-asked-him-when-was-the-last-time-he-did-a-calf-raise-today",
+    "who": "Fadeaway World, headline only",
+    "opened": true,
+    "facts": [
+     "On Hard Knocks a coach asked Durant when he last did a calf raise; he answered 'Today' (headline only, no detail)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://basketballtrainingproducts.blogspot.com/2012/01/kevin-durants-training-program.html",
+    "who": "Blog copy of a STACK article",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Kevin Durant - Single-leg stability (Thunder era)",
+      "kind": "weak",
+      "exercises": [
+       "Single-leg dumbbell curl to press: 3 × 6-8",
+       "Medicine ball multi-direction lunge onto a balance board: 2 × 9-12",
+       "Three-way medicine ball single-leg Romanian deadlift: 2 × 5-7"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "djokovic",
+  "name": "Novak Djokovic",
+  "sport": "tennis",
+  "known": "His coach and his physiotherapist speak about method and daily stretching. No full gym plan is published.",
+  "claims": [
+   "The \"Djokovic workout\" with 100 kettlebell swings: no source is given.",
+   "The yoga poses cobra and downward dog each morning: no origin was found."
+  ],
+  "plans": [
+   "djokovic"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tennisnet.com/en/news/gebhard-gritsch-australian-open-final-2012-the-master-s-examination",
+    "who": "Tennisnet, Gritsch interview (via Sport Tirol)",
+    "opened": true,
+    "facts": [
+     "Gritsch's pre-match order before the 2012 Australian Open final: intense rope jumping, light dynamic stretching, work on the ligaments, then loose taping."
+    ],
+    "sessions": [
+     {
+      "name": "Pre-match warm-up (Australian Open final 2012)",
+      "kind": "reported",
+      "exercises": [
+       "Jump rope, intense",
+       "Dynamic light stretching"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://journal.aspetar.com/en/journals/volume-3-issue-1/novak-djokovic",
+    "who": "Aspetar journal interview with Djokovic, 2014",
+    "opened": true,
+    "facts": [
+     "Djokovic said he practises 4 to 5 hours a day, that each day the focus is a different part of the body, and that he also cycles, swims, runs and plays football and basketball; much time goes to stretching."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.sportsenators.it/27/03/2020/atleti-al-tempo-del-coronavirus-come-si-allena-da-casa-il-n-1-del-tennis-djokovic",
+    "who": "Sport Senators, interview with coach Marco Panichi, 2020",
+    "opened": true,
+    "facts": [
+     "During the 2020 lockdown Panichi said the home work was aerobic plus muscle strengthening with special attention to hips, shoulders and knees, done as circuits."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis.com/news/articles/coco-gauff-responds-to-novak-djokovic-s-flexibility-challenge-in-preseason-training",
+    "who": "Tennis.com, Dec 2023",
+    "opened": true,
+    "facts": [
+     "Flexibility Challenge posted on X on 15 Dec 2023 after the 60 Minutes gym stretching scene; steps: one leg, touch ground, extend the bent leg straight up."
+    ],
+    "sessions": [
+     {
+      "name": "Novak Flexibility Challenge (his own drill)",
+      "kind": "direct",
+      "exercises": [
+       "Figure-4 stand, floor touch, leg extend overhead: 1 each side repetitions"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennisnet.com/en/news/gebhard-gritsch-a-globetrotter-who-taught-the-djoker-efficiency",
+    "who": "Tennisnet, excerpt of book Die Starmacher about Gritsch",
+    "opened": true,
+    "facts": [
+     "Gritsch said Djokovic's 2009 problem was movement and stroke efficiency, and that he travelled with him about 40 weeks a year."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://coachtube.com/tennis/articles/how-to-build-your-kinetic-chain-like-djokovic",
+    "who": "CoachTube, course page of coach Marco Panichi",
+    "opened": true,
+    "facts": [
+     "Panichi's course shows a water-container instability drill used with Djokovic for dynamic balance."
+    ],
+    "sessions": [
+     {
+      "name": "Panichi instability drill",
+      "kind": "reported",
+      "exercises": [
+       "Movement with a part-filled water container on the back"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.lbc.co.uk/news/sport/tennis/novak-djokovic-workout-age-fitness/",
+    "who": "LBC, describes Djokovic Instagram clip",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Elastic-band footwork warm-up",
+      "kind": "reported",
+      "exercises": [
+       "Lateral steps back and forth over elastic bands"
+      ]
+     },
+     {
+      "name": "Pre-practice / pre-match warm-up",
+      "kind": "reported",
+      "exercises": [
+       "Light jog or exercise bike: 1 × 5 min",
+       "Dynamic stretching",
+       "Elastic-band footwork to music (back and forth over bands)"
+      ]
+     },
+     {
+      "name": "Flexibility extras (social media / reports)",
+      "kind": "weak",
+      "exercises": [
+       "Front splits practice",
+       "Straddle split hold (seated, on court)",
+       "Aerial (anti-gravity) yoga",
+       "IT band stretch",
+       "Foam rolling"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis.com/news/articles/just-a-week-after-knee-surgery-novak-djokovic-is-back-in-the-gym",
+    "who": "Tennis.com, describes Djokovic video June 2024",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Gym return after meniscus surgery (June 2024)",
+      "kind": "reported",
+      "exercises": [
+       "Stationary bike",
+       "Footwork drills",
+       "Balance on a half-round ball (BOSU type)",
+       "Resistance-band circuits"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis.com/baseline/articles/watch-djokovic-works-on-his-balance-and-flexibility",
+    "who": "Tennis.com 2018",
+    "opened": true,
+    "facts": [
+     "A 2018 tennis.com piece shows Djokovic on obstacle courses for balance and flexibility (no detail)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://tennisnow.com/djokovic-jumps-into-training/",
+    "who": "Tennis Now, Instagram clip 2017",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Lateral agility footwork (Belgrade river and beach clips, 2017)",
+      "kind": "reported",
+      "exercises": [
+       "Lateral agility footwork drill",
+       "Side-to-side footwork in sand"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.puntodebreak.com/2015/12/30/asi-dia-dia-djokovic-segun-fisioterapeuta",
+    "who": "Punto de Break, words of physio Milan Amanovic, 2015",
+    "opened": true,
+    "facts": [
+     "Amanovic: on waking he drinks a large glass of room-temperature water and two spoons of honey, then does some stretching or rhythmic gymnastics before breakfast.",
+     "Amanovic: meditation 15 min every day, then yoga to loosen muscles, then breathing exercises; he stretches every single day, also on holiday."
+    ],
+    "sessions": [
+     {
+      "name": "Morning wake-up routine",
+      "kind": "reported",
+      "exercises": [
+       "Full-body stretching or 'rhythmic gymnastics': 20 min",
+       "Meditation (welcome thoughts, do not silence them): 1 × 15 min",
+       "Yoga to loosen the muscles",
+       "Breathing exercises"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.atptour.com/en/news/djokovic-nitto-atp-finals-2023-movement-feature",
+    "who": "ATP Tour, Nov 2023",
+    "opened": true,
+    "facts": [
+     "ATP: Djokovic can lift his leg onto a team member's shoulder with ease; flexibility linked to his hard-court sliding."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://ubitennis.com/blog/2024/01/25/losteopata-zimaglia-dal-team-sinner-al-team-djokovic-io-studio-il-corpo-loro-due-studiano-la-mente-esclusiva",
+    "who": "Ubitennis, interview with osteopath Claudio Zimaglia",
+    "opened": true,
+    "facts": [
+     "Zimaglia (Djokovic physio/osteopath from Dec 2022, after Badio) says he uses Pilates in athletes' warm-ups to activate the whole body; not stated as Djokovic-specific."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://ausopen.com/node/261639",
+    "who": "Australian Open, physio Alan Obst (general)",
+    "opened": true,
+    "facts": [
+     "Tennis Australia physio Alan Obst (general, not Djokovic): top players get at least 30 min physio (joint range spine-hips-ankles), then at least 30 min S&C active warm-up/mobility/activation before the pre-match hit."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://fliist.com/en/profile/novak-djokovic/categories/practice",
+    "who": "Fan page, a quote with no source",
+    "opened": true,
+    "facts": [
+     "Fan page quote (no citation): 'I drink a glass of water and do my stretching, maybe mixed with some yoga or tai chi, for 20 minutes.' Matches Serve to Win reviews."
+    ],
+    "sessions": [],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "nadal",
+  "name": "Rafael Nadal",
+  "sport": "tennis",
+  "known": "Other players tell about his warm-up before a match. His team has published no gym plan.",
+  "claims": [
+   "Shoulder bands and balance work come from one fitness blog from 2013 that names no source."
+  ],
+  "plans": [
+   "nadal"
+  ],
+  "sources": [
+   {
+    "url": "https://thesportsrush.com/tennis-news-hes-doing-sprints-next-to-you-novak-djokovic-admits-being-intimidated-by-rafael-nadals-pre-match-routine-during-early-days/",
+    "who": "Novak Djokovic (60 Minutes) via TheSportsRush",
+    "opened": true,
+    "facts": [
+     "Djokovic told 60 Minutes (2023) that Nadal sprinted and jumped in the locker room next to him before French Open matches, with headphones on.",
+     "Nadal said the pre-match routine was preparation, not intimidation: he exercises to be ready."
+    ],
+    "sessions": [
+     {
+      "name": "Pre-match warm-up (gym, corridor, locker room)",
+      "kind": "reported",
+      "exercises": [
+       "Table mobility and massage by physio (knees bent and stretched; legs, shoulder, feet)",
+       "Short corridor sprints",
+       "Explosive jumps in place",
+       "Shadow swings with racket",
+       "Gym warm-up, about 30 minutes: 30 min"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/power-plater-exercise-helps-rafael-nadal-serve-up-victory-at-the-french-open-rise-again-to-number-one-in-the-world-95759869.html",
+    "who": "Power Plate press release quoting Nadal",
+    "opened": true,
+    "facts": [
+     "Power Plate press release (June 2010) quotes Nadal saying vibration training is part of how he works out regularly; it lists no exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.puntodebreak.com/2019/02/04/hombre-cuida-nadal",
+    "who": "Punto de Break, team quotes on Maymo",
+    "opened": true,
+    "facts": [
+     "Maymo was with Nadal at all tournaments and practices for about 13 years by 2019 and works at the treatment table and in the pool with him."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://fitness4london.com/fitness-regimes-of-the-top-tennis-players/",
+    "who": "Fitness blog, 2013, no sources",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Shoulder and knee prehab, balance (web 'Nadal routine')",
+      "kind": "weak",
+      "exercises": [
+       "Band shoulder external rotation",
+       "Band shoulder internal rotation",
+       "Scapular protraction/retraction in push-up position",
+       "Scapular retraction in hang (pull-up position)",
+       "Single-leg balance on vibration plate",
+       "Isometric squat hold on vibration plate",
+       "Single-leg balance on Bosu",
+       "Deep-water running"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis-x.com/xblog/?p=5876",
+    "who": "Tennis-X blog (Tom Gainey) and a reader comment",
+    "opened": true,
+    "facts": [
+     "The 2010 blog post lists stretching/yoga, jump rope, resistance bands, balance ball and core work from clips that a reader says show Forcades in a small gym in Manacor."
+    ],
+    "sessions": [
+     {
+      "name": "Home gym clips with Forcades (DVD 'Learn to Play Tennis with Toni & Rafa Nadal', 2009)",
+      "kind": "weak",
+      "exercises": [
+       "Jump rope",
+       "Core work on stability ball",
+       "Standing band crunch ('standing sit-up')"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "federer",
+  "name": "Roger Federer",
+  "sport": "tennis",
+  "known": "The best source is an interview from 2012, in his own words. His coach, Pierre Paganini, speaks about method.",
+  "claims": [
+   "Core circuits with push-ups: he said himself that he never does push-ups.",
+   "Medicine ball lunges as his main exercise: on many blogs, with no origin."
+  ],
+  "plans": [
+   "federer"
+  ],
+  "sources": [
+   {
+    "url": "https://www.shortlist.com/news/training-confidential-roger-federer",
+    "who": "Federer interview, ShortList, April 2012",
+    "opened": true,
+    "facts": [
+     "Federer does run intervals of 30 s on / 30 s off and says he is weaker at continuous running.",
+     "Federer likes weights but does not do 'normal' reps: he changes the load and does 3 sets of 7-12 for the quads with jumps, for explosive endurance.",
+     "Federer said in 2012 that he never does push-ups."
+    ],
+    "sessions": [
+     {
+      "name": "Explosive strength (Federer's own description)",
+      "kind": "direct",
+      "exercises": [
+       "Quad strength combined with jumps: 3 × 7-12",
+       "Quick medicine ball throws (upper body): about 10 repetitions",
+       "Run intervals 30 s on / 30 s off: 30 s"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.swissinfo.ch/eng/life-aging/why-age-is-no-barrier-for-roger-federer/30280846",
+    "who": "Paganini interview, swissinfo",
+    "opened": true,
+    "facts": [
+     "Paganini splits the year into blocks (December, February-April, summer, sometimes autumn) of at least 2-3 weeks, with maintenance and injury-prevention weeks between them; rest pauses of 25 s and 90 s give partial recovery."
+    ],
+    "sessions": [
+     {
+      "name": "Paganini interval structure",
+      "kind": "direct",
+      "exercises": [
+       "Speed / agility efforts with partial recovery"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.blick.ch/sport/tennis/kondi-trainer-paganini-ueber-federers-trainingseifer-vor-der-sandsaison-roger-geht-ins-sand-training-wie-ein-kind-id15294279.html",
+    "who": "Paganini interview, Blick, April 2019",
+    "opened": true,
+    "facts": [
+     "Surface-specific loading: clay works the quads and adductors, grass the lower back, hard court the feet, knees and hips. Rest days are part of training. Factors: endurance, strength, agility, explosiveness."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennismajors.com/atp/federer-fleet-of-foot-in-latest-rehab-update-595797.html",
+    "who": "Report on Federer's own rehab video, 2022",
+    "opened": true,
+    "facts": [
+     "2022 knee rehab video: agility ladder, cones, shadow swings."
+    ],
+    "sessions": [
+     {
+      "name": "Rehab footwork (knee comeback, 2022)",
+      "kind": "reported",
+      "exercises": [
+       "Agility ladder in-and-out steps",
+       "Cone change-of-direction drill"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.ibtimes.co.uk/claudio-mezzadri-reveals-federers-routine-before-after-games-avoid-injury-1648882",
+    "who": "Claudio Mezzadri (ex Swiss player), second-hand",
+    "opened": true,
+    "facts": [
+     "Before a match Federer has long stretching and massage, warms up, then does back exercises; after a match he stretches and relaxes the back (second-hand, from Claudio Mezzadri)."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://tennisinstruction.com/roger-federer-fitness",
+    "who": "Tennis blog, no sources",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Popular 'Federer' court-fitness drills",
+      "kind": "weak",
+      "exercises": [
+       "Medicine ball shuffle pass: 3 × 3 sideline-to-sideline crossings",
+       "Lateral lunge with twist: 10 repetitions",
+       "Rope skipping: 60 s",
+       "Plank: 30 s",
+       "Side plank: 30 s",
+       "Windshield wipers",
+       "Butt kicks",
+       "One-leg volley on trampoline"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "alcaraz-sinner",
+  "name": "Carlos Alcaraz and Jannik Sinner",
+  "sport": "tennis",
+  "known": "For Alcaraz: his own clips, described by a magazine. For Sinner: his team speaks about method. No sets are published.",
+  "claims": [
+   "The \"Alcaraz complete workout\" of one magazine names no trainer."
+  ],
+  "plans": [
+   "alcaraz"
+  ],
+  "sources": [
+   {
+    "url": "https://www.puntodebreak.com/2022/03/13/alcaraz-llegado-cuerpo-ideal",
+    "who": "Punto de Break, interview with coach Alberto Lledo",
+    "opened": true,
+    "facts": [
+     "Lledo: speed is a form of strength; Alcaraz must be strong and fast but also have metabolic endurance for 4-5 hour best-of-five matches. He gained about 4 kg in one year (about 2 kg muscle)."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.atptour.com/en/news/jannik-sinner-entourage-2023",
+    "who": "ATP with Ferrara, Naldi, Vagnozzi quotes",
+    "opened": true,
+    "facts": [
+     "Sinner's day: Naldi runs mobility and preventive work and tapes the feet; Ferrara does morning mobility, ankle prehab, then strength and speed; then 1.5 h on court and 1 h technique in the afternoon."
+    ],
+    "sessions": [
+     {
+      "name": "Sinner - Daily morning prep (mobility, ankle prehab, strength and speed)",
+      "kind": "direct",
+      "exercises": [
+       "Morning mobility drills",
+       "Ankle prehab",
+       "Strength and speed work 'to move better'"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.vitonica.com/entrenamiento/calentamiento-carlos-alcaraz-que-se-aleja-mucho-comun-sus-ejercicios-fuerza-para-prevenir-lesiones",
+    "who": "Vitonica describing Alcaraz and Moreno social clips",
+    "opened": true,
+    "facts": [
+     "Alcaraz's named gym clip: dumbbell lateral lunges, deadlift, weighted skier jumps, explosive squats last; other clips show a flywheel (conical pulley / yo-yo) machine."
+    ],
+    "sessions": [
+     {
+      "name": "Alcaraz - Gym strength and power (Instagram clip)",
+      "kind": "reported",
+      "exercises": [
+       "Dumbbell lateral lunge",
+       "Deadlift",
+       "Weighted skier jumps",
+       "Explosive squat (jump squat)",
+       "Flywheel (yo-yo / conical pulley) pull"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.atptour.com/en/news/alcaraz-practise-london-2025-thursday",
+    "who": "ATP reporter at practice",
+    "opened": true,
+    "facts": [
+     "At Queen's 2025 Alcaraz did blood flow restriction training with bands around the thighs before a light warm-up."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis365.com/tennis-news/inside-carlos-alcarazs-pre-season-2027-physio-full-training-plan",
+    "who": "Juanjo Moreno Instagram via Tennis365",
+    "opened": true,
+    "facts": [
+     "Moreno: pre-season covers recovery, then strength, mobility, endurance and injury prevention, then technique and load planning."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.liberoquotidiano.it/news/sport/38944539/jannik-sinner-umberto-ferrara-torturatore-senza-racchetta-violenza/",
+    "who": "Ferrara interview to Repubblica, via Libero",
+    "opened": true,
+    "facts": [
+     "Ferrara (Repubblica, via Libero 2024): kettlebells, weights, machines, bands for shoulders, foam roller, much road running plus bike and treadmill; about 3 kg muscle added."
+    ],
+    "sessions": [
+     {
+      "name": "Sinner - Gym strength (Ferrara method)",
+      "kind": "reported",
+      "exercises": [
+       "Kettlebell strength work",
+       "Band shoulder exercises",
+       "Medicine ball work",
+       "Mixed racket-and-ball physical drills",
+       "Foam rolling"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.oasport.it/2021/06/tennis-jannik-sinner-devo-mettere-su-muscoli-non-ne-ho-molti-lavoro-su-mobilita-e-forza/",
+    "who": "OA Sport, Sinner at Technogym Village",
+    "opened": true,
+    "facts": [
+     "Sinner (2021): gym is strength, mobility and stability; strength is his favourite; he does not like endurance work but needs it."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://en.ilsole24ore.com/art/jannik-sinner-gets-back-into-shape-whilst-sailing-the-high-seas-AJaLrwW",
+    "who": "Il Sole 24 Ore",
+    "opened": true,
+    "facts": [
+     "Sinner's method also lists medicine ball, treadmill/bike, and focus drills watching a small ball; heavy gym in December, lighter in tournaments."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.insidehook.com/fitness/carlos-alcaraz-warm-routine",
+    "who": "InsideHook writer (mixed sources)",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Alcaraz - Pre-match warm-up and activation",
+      "kind": "weak",
+      "exercises": [
+       "Copenhagen plank variations",
+       "Scorpion",
+       "Cat-cow",
+       "Thoracic openers",
+       "Dynamic child's pose",
+       "Step-throughs",
+       "Wall sit",
+       "Racket ball juggling and ball reaction drills",
+       "Shadow tennis reaction"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "serena-swiatek",
+  "name": "Serena Williams and Iga Świątek",
+  "sport": "tennis",
+  "known": "The only full session is a workout that Nike made for a public event with Serena Williams. The team of Świątek keeps her exercises private.",
+  "claims": [
+   "The common \"Serena Williams workout\" comes from one website, with no link to her trainer."
+  ],
+  "plans": [
+   "serena-nike"
+  ],
+  "sources": [
+   {
+    "url": "https://www.tonal.com/blog/serena-williams-talks-strength/",
+    "who": "Tonal (sponsor) interview with Serena",
+    "opened": true,
+    "facts": [
+     "Serena: strengthen the muscles around a weak knee or shoulder; these 'boring' prehab exercises (VMO work, shoulder work, PNF stretching) were key to her long career."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://olimpijski.pl/wp-content/uploads/2021/01/Forum-Trenera.pdf",
+    "who": "Forum Trenera (Polish Olympic Committee magazine), interviews with Ryszczuk and Sierzputowski",
+    "opened": true,
+    "facts": [
+     "Sierzputowski: in the six-week 2020 block they usually did two units a day, general fitness plus tennis, sometimes three; Ryszczuk planned each unit; details are written down but kept secret.",
+     "Ryszczuk (former track athlete, works with hurdler Damian Czykier): the training base is the same as athletics - strength, speed, maximal quickness; Swiatek recovers well so they can load more."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennismajors.com/?p=766878",
+    "who": "Tennis Majors interview with Ryszczuk",
+    "opened": true,
+    "facts": [
+     "Ryszczuk builds strength in different ranges of motion for tissue strength and endurance, keeps her at 80-90 percent through the season, and uses football and frisbee as light sessions."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/edge/2016/07/12/serena-williams-kevin-hart-workout-nike-training",
+    "who": "Sports Illustrated on Nike Training Club workout by Ben Monk",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Serena Williams - Nike partner workout (warm-up, total body, metabolic)",
+      "kind": "reported",
+      "exercises": [
+       "Bodyweight squat: 1 × 20 s",
+       "Heel kicks: 1 × 20 s",
+       "A-skips: 1 × 20 s",
+       "Lateral hip openers: 1 × 30 s",
+       "Sprint to backpedal: 1 × 30 s",
+       "Partner hand rows: 2 × 40 s",
+       "Partner push-up with high five: 2 × 40 s",
+       "Lateral lunge: 1 × 40 s",
+       "Side plank knee drive: 2 × 40 s",
+       "Forward lunge: 1 × 40 s",
+       "Lateral shuffle: 1 × 40 s",
+       "Lateral bounds: 1 × 40 s",
+       "Split jumps: 1 sets",
+       "Quick feet forward and back: 1 sets",
+       "Burpee: 2 sets",
+       "Quick feet in and outs: 1 sets"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://prod.tennis.com/news/articles/watch-serena-joins-venus-in-fun-stretching-workout",
+    "who": "Tennis.com on Serena/Venus Instagram stretching session",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Serena Williams - stretching session (hips, hamstrings)",
+      "kind": "reported",
+      "exercises": [
+       "Neck, head and body rolls",
+       "Hip flexor stretch",
+       "Squats",
+       "Hamstring stretch"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://atlantablackstar.com/2023/07/25/loveeee-to-see-this-kind-of-strength-in-pregnancy-serena-williams-new-workout-video-showing-off-her-flexibility-leaves-fans-speechless/",
+    "who": "Atlanta Black Star on Serena's own YouTube pregnancy workout",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Serena Williams - pregnancy floor workout (2023)",
+      "kind": "reported",
+      "exercises": [
+       "Fire hydrant",
+       "Squat",
+       "Calf raise",
+       "Hip-opening warm-up"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.lcmchealth.org/east-jefferson-general-hospital/blog/2011/august/ny-times-features-mackie-shilstone-and-tennis-gr/",
+    "who": "Shilstone's hospital, summary of NY Times 2011 feature",
+    "opened": true,
+    "facts": [
+     "Shilstone trains tennis players like NHL players because both need short bursts; a point lasts about 4-10 seconds; focus was endurance, flexibility and core."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/tennis/2014/08/15/serena-williams-warmup-routine-video",
+    "who": "Sports Illustrated on her warm-up video",
+    "opened": true,
+    "facts": [
+     "Serena's 2014 pre-match warm-up video included handstands and handstand push-ups."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://mother.ly/news/serena-williams-lower-body-stretches",
+    "who": "Motherly on her April 2020 Instagram stretching video",
+    "opened": true,
+    "facts": [
+     "Serena: 'when I work out it's about flexibility, and staying limber'; her April 2020 video focused on hip flexors."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.foxnews.com/sports/top-ranked-tennis-star-iga-swiatek-explains-wearing-tape-over-her-mouth-during-bizarre-practice-session.print",
+    "who": "Fox News quoting Swiatek and WTA",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Iga Swiatek - on-court and conditioning drills (Ryszczuk era)",
+      "kind": "reported",
+      "exercises": [
+       "Nasal-breathing practice (mouth taped)",
+       "Stick-on-cans foot balance",
+       "Water-bag shadow strokes"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.healthista.com/?p=116576",
+    "who": "Healthista, copies workoutinfoguru.com",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Serena Williams - 'Shilstone-era' gym routine (web copy)",
+      "kind": "weak",
+      "exercises": [
+       "Barbell pause squat: 3 × 8-12",
+       "Barbell front squat: 3 × 8-12",
+       "Barbell box squat: 3 × 8-12",
+       "Bicycle crunch: 3 × 8-12",
+       "Pillar hold: 3 sets",
+       "Dumbbell walking lunge: 3 × 8-12",
+       "Dumbbell step-up: 3 × 8-12",
+       "Plank row: 210 s"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "murray",
+  "name": "Andy Murray",
+  "sport": "tennis",
+  "known": "His strength coach, Matt Little, explains the method in an interview. The exact numbers come only from search results, so they are weak.",
+  "claims": [
+   "The \"Wimbledon complex\" with paired jumps is known only from a shop blog. That page is gone."
+  ],
+  "plans": [
+   "murray"
+  ],
+  "sources": [
+   {
+    "url": "https://christianbosse.com/matt-little/",
+    "who": "Matt Little, Murray's S&C coach, podcast interview",
+    "opened": true,
+    "facts": [
+     "Little keeps key base lifts (deadlift, squat, lunge) all year and adds explosive work on top; gym sessions 60-75 min.",
+     "About 2 hours before practice: 1 hour physio treatment and activation, then 1 hour warm-up with Little.",
+     "Tennis needs up to about 800 accelerations/decelerations per match; max-speed running is rarely needed."
+    ],
+    "sessions": [
+     {
+      "name": "Daily structure and pre-practice preparation",
+      "kind": "direct",
+      "exercises": [
+       "Physio treatment and activation on the couch: 60 min",
+       "Warm-up and activation with S&C coach: 30 min",
+       "Gym strength or mobility session: 75 min"
+      ]
+     },
+     {
+      "name": "Foundation strength (all year)",
+      "kind": "direct",
+      "exercises": [
+       "Deadlift",
+       "Squat",
+       "Lunge",
+       "Pull-up, overhand grip: 26 in a row (test, 2013); Jez Green said 27 repetitions",
+       "Leg press"
+      ]
+     },
+     {
+      "name": "Conditioning",
+      "kind": "direct",
+      "exercises": [
+       "On-court interval: 3 min work, 1 min rest: 3 min",
+       "VersaClimber",
+       "400 m repeats"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.tennis365.com/news/andy-murray-gives-advice-on-how-to-stay-tennis-fit-during-lockdown",
+    "who": "Murray via tennis365, 2020",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Home 'stay tennis fit' tips",
+      "kind": "direct",
+      "exercises": [
+       "Press-up",
+       "Triceps dip",
+       "Burpee",
+       "Lunges (as stretch)",
+       "Toe touch",
+       "Chin tuck",
+       "Figure-of-eight footwork around two balls"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.si.com/tennis/2016/05/09/andy-murray-training-fitness-gyrotonics-flexibilty-wimbledon",
+    "who": "Sports Illustrated, Murray quotes, 2016",
+    "opened": true,
+    "facts": [
+     "About 1 hour of flexibility work (Gyrotonic with Teresina Goheen) before each court session, with extra shoulder work.",
+     "Pre-French Open block: 2-3 hours on clay plus 60-90 min gym per day; tennis is shortened on heavy gym days."
+    ],
+    "sessions": [
+     {
+      "name": "Flexibility block: Gyrotonic, Pilates, yoga",
+      "kind": "reported",
+      "exercises": [
+       "Gyrotonic rotational spine work: 60 min",
+       "Pilates",
+       "Straight-leg raise progression",
+       "Bikram (hot) yoga class"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.hellomagazine.com/healthandbeauty/health-and-fitness/693196/inside-andy-murray-gruelling-fitness-regime-diet",
+    "who": "Hello magazine summary of Murray quotes (220 Triathlon, Men's Health, Jez Green)",
+    "opened": true,
+    "facts": [
+     "Typical day 2021: physio 9am, 30 min warm-up with S&C coach, court until lunch, gym for strength or mobility, second physio, done about 6pm. No running; VersaClimber for cardio."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://assets.tenniscanada.com/production/TPA/Resources/Andy-Murrays-Appliance-of-Science-by-Jim-White.pdf",
+    "who": "Daily Telegraph 2013, Jim White (copy)",
+    "opened": true,
+    "facts": [
+     "In 2013 he could do 26 consecutive overhand pull-ups from full hang; Green and Little ran gym work, sprint runs and Bikram yoga; after matches: ice bath and deep massage."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.irishtimes.com/sport/murray-ready-to-stretch-himself-1.927009",
+    "who": "Irish Times 2008, Murray quotes",
+    "opened": true,
+    "facts": [
+     "Bikram yoga in Dec 2007 (5-6 classes, room above 40 C); straight-leg raise held at 90 degrees then raised higher as a progression."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://archive.news.stv.tv/sport/1432744-soft-play-and-skiing-andy-murray-s-unorthodox-training-methods.html",
+    "who": "STV News",
+    "opened": true,
+    "facts": [
+     "Post-hip-surgery training clips showed diving over soft-play hurdles, a Skiers Edge agility machine and slam-ball drills."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://publishing.hardiegrant.com/books/the-way-of-the-tortoise-by-matt-little/9781789293326",
+    "who": "Publisher listing of Matt Little's book",
+    "opened": false,
+    "facts": [
+     "Matt Little's book 'The Way of the Tortoise' (2021, foreword by Murray) is a mindset/development book; its exercises are mental, not gym exercises."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.fitshop.co.uk/blog/?p=12409",
+    "who": "Retailer blog quoting Men's Health 2018 Jez Green interview",
+    "opened": false,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Complex (strength + jump/throw pairs) before Wimbledon",
+      "kind": "weak",
+      "exercises": [
+       "Back squat paired with box jump",
+       "Box jump (1 m)",
+       "Walking lunge paired with cycle split jump",
+       "Cycle split jump",
+       "Weighted pull-up paired with medicine-ball throw-down",
+       "Medicine-ball throw-down (5 kg)",
+       "Weighted dip paired with medicine-ball chest pass",
+       "Medicine-ball chest pass (5 kg)"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": true
+   },
+   {
+    "url": "http://www.menshealth.co.uk/workout/the-andy-murray-dynamic-strength-workout",
+    "who": "Men's Health UK, workout by Matt Little",
+    "opened": false,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Dynamic strength workout (explosive speed and power)",
+      "kind": "weak",
+      "exercises": [
+       "Standing overhead cable triceps extension: 3 × 5",
+       "Medicine-ball slam: 3 × 5",
+       "Medicine-ball full twist: 3 × 5",
+       "Treadmill sprints"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "bolt-lyles",
+  "name": "Usain Bolt and Noah Lyles",
+  "sport": "sprint",
+  "known": "Lyles gave his lifts and sets himself to Men's Health. For Bolt there are interviews and a list of the exercises in his clips, with no sets.",
+  "claims": [
+   "Bolt's list of core exercises, 3 times 10: no origin was found.",
+   "Gym plans for Bolt on fitness sites: the numbers do not agree."
+  ],
+  "plans": [
+   "lyles",
+   "bolt"
+  ],
+  "sources": [
+   {
+    "url": "https://coachweb.com/sport/2095/mf-meets-olympic-champion-usain-bolt",
+    "who": "Men's Fitness UK interview with Bolt",
+    "opened": true,
+    "facts": [
+     "Bolt says he needs a strong core and back to stop back pain and tight leg muscles; he does a lot of leg extensions and leg presses and says sprinters must work hip flexibility. He takes 6-minute ice baths after training.",
+     "Glen Mills was worried that more muscle would hurt Bolt's technique."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://africa.espn.com/olympics/story/_/id/7294360/olympics-usain-bolt-being-fastest-man-world-espn-magazine",
+    "who": "ESPN The Magazine, Bolt interview",
+    "opened": true,
+    "facts": [
+     "Bolt told ESPN that if he keeps his core and back strong, the scoliosis does not really bother him; early in his career he was injured every year."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://www.aol.com/olympic-champion-noah-lyles-shares-185200225.html",
+    "who": "Men's Health (Brett Williams), Lyles workout, Aug 2024",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Noah Lyles - Power and strength lifts",
+      "kind": "direct",
+      "exercises": [
+       "Power clean: 3 × 4-6",
+       "Box squat: 3 × 4-6",
+       "Bench press: 3 × 8-10",
+       "Hip thrust / glute bridge: 3 × 8-10"
+      ]
+     }
+    ],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://trackandfieldnews.com/article/tfn-interview-noah-lyles/",
+    "who": "Track & Field News interview, 2023",
+    "opened": true,
+    "facts": [
+     "Lyles lifts to handle ground force, not to get bigger; physio Jo Brown works on his left glute, right shoulder, ankle and arches."
+    ],
+    "sessions": [],
+    "kind": "direct",
+    "gone": false
+   },
+   {
+    "url": "https://bretcontreras.com/how-does-usain-bolt-train/",
+    "who": "Bret Contreras, from Bolt's Instagram videos and a documentary",
+    "opened": true,
+    "facts": [
+     "Bolt's documentary gym clip shows hip and thoracic-spine mobility and glute activation before machine squats, hip extensions, calf raises and lunges; his hang clean load stayed near 135 lb."
+    ],
+    "sessions": [
+     {
+      "name": "Usain Bolt - Lower body strength (his own gym clips)",
+      "kind": "reported",
+      "exercises": [
+       "Hang clean",
+       "Pendulum quadruped hip extension",
+       "Leg extension",
+       "Leg press",
+       "Machine squat",
+       "Calf raise",
+       "Walking dumbbell lunge",
+       "Ankle-weight step-up into hip flexion",
+       "Sled drag"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://simplifaster.com/articles/usain-bolts-world-record-warm-up/",
+    "who": "Pierre-Jean Vazel, filmed Bolt in Berlin 2009",
+    "opened": true,
+    "facts": [
+     "Before races Bolt gets physio and assisted stretching on a table, a few strides, then goes to the call room; in the 2009 Berlin final warm-up he did only two starts without blocks."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://www.t3.com/active/workouts/olympic-gold-winner-noah-lyles-8-tips-to-increase-running-speed",
+    "who": "T3, from Lyles's own drill video, Aug 2024",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Noah Lyles - Sprint warm-up drills",
+      "kind": "reported",
+      "exercises": [
+       "Walking high knees",
+       "Pogo hops: 1 × 10",
+       "High knees",
+       "A-skip",
+       "B-skip",
+       "C-skip",
+       "Karaoke (carioca)",
+       "Fast legs",
+       "Stick-it drill",
+       "1-2-3 drill: 3 hops each side repetitions"
+      ]
+     }
+    ],
+    "kind": "reported",
+    "gone": false
+   },
+   {
+    "url": "https://blackdoctor.com/usain-bolts-rock-solid-workout-faster-stronger-winning/2/",
+    "who": "BlackDoctor, Derrick Lane 2016",
+    "opened": true,
+    "facts": [],
+    "sessions": [
+     {
+      "name": "Usain Bolt - Core and back (for scoliosis)",
+      "kind": "weak",
+      "exercises": [
+       "Leg raises (lying): 3 × 10",
+       "Side sweeps: 3 × 10",
+       "Reverse crunch: 3 × 10",
+       "Side plank clam: 3 × 10 each side",
+       "Alternating active straight leg raise",
+       "Seated medicine ball Russian twist",
+       "Supine alternating knee raises",
+       "V-up",
+       "Hanging leg raise: 3 × 10",
+       "Superman rotation"
+      ]
+     },
+     {
+      "name": "Usain Bolt - Power and hip flexor gym session",
+      "kind": "weak",
+      "exercises": [
+       "Bunny hops: 5 × 20",
+       "Box jump: 4 × 8",
+       "Bounding: 3 × 10",
+       "Cable knee drive (standing cable hip flexion): 3 × 10 each leg"
+      ]
+     }
+    ],
+    "kind": "weak",
+    "gone": false
+   }
+  ]
+ },
+ {
+  "id": "brady",
+  "name": "Tom Brady",
+  "sport": "American football",
+  "known": "The plan uses the guide of his company, TB12. It is not a log of his own training.",
+  "claims": [],
+  "plans": [
+   "tb12-bands"
+  ],
+  "sources": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/1004/2586/files/Strength_Conditioning_Guide_2022_13c41928-d7ef-42e7-bb31-694b2d5661b4.pdf",
+    "who": "TB12, Strength and Conditioning Guide 2022",
+    "opened": true,
+    "facts": [
+     "Band exercises, 20 seconds for each exercise, 3 rounds."
+    ],
+    "sessions": [],
+    "kind": "reported",
+    "gone": false
+   }
+  ]
+ }
+]

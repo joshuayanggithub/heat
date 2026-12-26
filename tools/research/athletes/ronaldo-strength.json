@@ -1,0 +1,73 @@
+{"athlete": "Cristiano Ronaldo (part 1: gym strength, power, sprint, core)",
+ "summary": "At Manchester United (2003-2009) power coach Mick Clegg kept Ronaldo on moderate, bodyweight-relative loads: bench press, squat and deadlift for sets of 7 at about his own 76 kg, plus plyometrics and a boxing-style medicine-ball core drill, in the gym almost every day. Ronaldo's own statements (Eurosport tips 2015, Marca 2017, Instagram 2020) give only general rules: mix running/rowing cardio with weights, add sprint drills to every workout, 3-4 ab sessions a week. The only published session with exercises and repetitions is his May 2020 lockdown bodyweight circuit (CR7 Fitness by Crunch); no Real Madrid, Juventus or Al Nassr staff source with sets was found.",
+ "sessions": [
+  {"name": "Main lifts at Manchester United (Clegg)", "context": "Man Utd 2003-2009, gym almost daily", "source": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory", "strength": "reported",
+   "exercises": [
+    {"name": "Back squat", "heat": "back-squat", "near": null, "sets": null, "reps": "7", "seconds": null, "note": "load about his bodyweight (~76 kg); Clegg: never too heavy, lean and quick not bulky", "equipment": "barbell"},
+    {"name": "Bench press", "heat": "barbell-bench-press", "near": null, "sets": null, "reps": "7", "seconds": null, "note": "load about bodyweight (~76 kg)", "equipment": "barbell, bench"},
+    {"name": "Deadlift", "heat": "deadlift", "near": null, "sets": null, "reps": "7", "seconds": null, "note": "load about bodyweight (~76 kg)", "equipment": "barbell"}
+   ]},
+  {"name": "Boxing-style core drill (Clegg)", "context": "Man Utd, core session borrowed from boxers; Ronaldo beat the boxers' numbers after a few weeks", "source": "https://www.fourfourtwo.com/us/performance/training/manchester-uniteds-gym-club-0", "strength": "reported",
+   "exercises": [
+    {"name": "Medicine-ball catch, sit-up and twist, throw back", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "partner throws ball; no counts given", "how": "Sit on the floor with knees bent, feet flat, facing a partner. Catch the medicine ball at the chest, lower the back to the floor, sit up, twist the torso to one side then the other with the ball, and throw it back to the partner.", "equipment": "medicine ball, partner"}
+   ]},
+  {"name": "Quick-feet with ankle weights", "context": "extra session alone on the Carrington astro cage, about 20 min", "source": "https://fourfourtwo.com/performance/training/ronaldos-training-ground-secrets", "strength": "reported",
+   "exercises": [
+    {"name": "Fast-feet drill with ankle weights", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": 1200, "note": "Tony Strudwick (Man Utd head of performance) saw ~20 min of quick-feet, passing and skill work; then found the ankle weights", "how": "Wear light ankle weights. Stand tall on the balls of the feet and make very fast, small steps in place and in short patterns (forward, back, side), feet staying close to the ground.", "equipment": "ankle weights"}
+   ]},
+  {"name": "Home bodyweight circuit (CR7 Fitness by Crunch video)", "context": "May 2020 lockdown, Madeira", "source": "https://www.goal.com/en/news/cristiano-ronaldo-in-lockdown-training-haircut-diet/11rdavywoxgpd1mg7fwxe7d4o8", "strength": "direct",
+   "exercises": [
+    {"name": "Forward lunge", "heat": null, "near": "walking-lunge", "sets": 5, "reps": "10-20", "seconds": null, "note": "circuit: 5 rounds (3 for beginners), 10 or 20 reps each", "how": "Stand with feet hip-width. Step one foot forward and bend both knees until the back knee nearly touches the floor, then push back to standing. Change legs.", "equipment": "none"},
+    {"name": "Side lunge with jump", "heat": null, "near": "cossack-squat", "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit", "how": "Step wide to one side and bend that knee, hips back, other leg straight. Push off explosively, jump back to centre and repeat to the other side.", "equipment": "none"},
+    {"name": "Push-up", "heat": "push-up", "near": null, "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit", "equipment": "none"},
+    {"name": "Ab crunch", "heat": null, "near": "cable-crunch", "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit; one of his 'favourite' ab exercises", "how": "Lie on the back, knees bent, feet flat, hands by the head. Curl the shoulders and upper back off the floor toward the knees, then lower slowly.", "equipment": "none"},
+    {"name": "Glute donkey kick", "heat": null, "near": "glute-bridge", "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit, each leg", "how": "Start on hands and knees. Keep the knee bent at 90 degrees and push one foot up toward the ceiling until the thigh is level with the back, then lower. Do not arch the low back.", "equipment": "none"},
+    {"name": "Bodyweight squat", "heat": null, "near": "goblet-squat", "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit", "how": "Stand with feet shoulder-width, arms forward. Sit the hips back and down until thighs are about parallel, then stand up.", "equipment": "none"},
+    {"name": "Plank", "heat": "plank", "near": null, "sets": 5, "reps": null, "seconds": null, "note": "same circuit; no hold time given", "equipment": "none"},
+    {"name": "Lower back raise (prone)", "heat": null, "near": "back-extension", "sets": 5, "reps": "10-20", "seconds": null, "note": "same circuit", "how": "Lie face down, arms by the head or along the body. Lift chest and arms (and optionally legs) a few centimetres off the floor, hold briefly, lower.", "equipment": "none"}
+   ]},
+  {"name": "Other lockdown gym work", "context": "spring 2020 home gym, Madeira", "source": "https://www.goal.com/en/news/cristiano-ronaldo-in-lockdown-training-haircut-diet/11rdavywoxgpd1mg7fwxe7d4o8", "strength": "reported",
+   "exercises": [
+    {"name": "Leg extension", "heat": "leg-extension", "near": null, "sets": null, "reps": null, "seconds": null, "note": "seen in his Instagram posts", "equipment": "machine"},
+    {"name": "Hill sprints", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "with family around Madeira; no counts", "how": "On a moderate uphill slope, sprint hard for a short distance with strong arm drive and high knees, then walk back down to recover.", "equipment": "hill"},
+    {"name": "Exercise bike intervals", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "mix of HIIT and endurance; no numbers", "how": "Sit on a stationary bike; alternate short very hard pedalling bursts with easy pedalling, or ride steady for endurance.", "equipment": "stationary bike"}
+   ]},
+  {"name": "45-second crunch challenge (Nike Living Room Cup)", "context": "5 April 2020, Instagram challenge", "source": "https://global.espn.com/football/story/_/id/37582760/coronavirus-lockdown-beat-cristiano-ronaldo-ab-crunch-challenge", "strength": "direct",
+   "exercises": [
+    {"name": "Fast crunch for 45 s ('core crusher')", "heat": null, "near": "cable-crunch", "sets": 1, "reps": "142 (his score)", "seconds": 45, "note": "max reps in 45 s; exact form not described in the source opened", "how": "Lie on the back, knees bent. Crunch up quickly and lower, as many times as possible in 45 seconds with short range and a fast rhythm.", "equipment": "none"}
+   ]},
+  {"name": "'Sprint and jump like Ronaldo' (FourFourTwo, coach Jamie Reynolds)", "context": "magazine workout INSPIRED by Ronaldo, not his own staff", "source": "https://fourfourtwo.com/performance/training/how-sprint-and-jump-cristiano-ronaldo", "strength": "weak",
+   "exercises": [
+    {"name": "Single-leg box jump", "heat": null, "near": "box-jump", "sets": 2, "reps": "10 each leg", "seconds": null, "note": "30 cm box; land on both feet", "how": "Stand on one leg in front of a low box. Dip slightly and jump onto the box from that one leg, land on both feet, step down, repeat.", "equipment": "30 cm box"},
+    {"name": "TRX sprinter start", "heat": null, "near": "high-knees", "sets": 2, "reps": "12 (6 each leg)", "seconds": null, "note": "", "how": "Hold TRX handles and lean forward in a standing plank. Step one foot back, then drive that knee hard up toward the chest, return; repeat.", "equipment": "TRX suspension trainer"},
+    {"name": "Knee-spring into jump", "heat": null, "near": "box-jump", "sets": 3, "reps": "6", "seconds": null, "note": "", "how": "Kneel tall. Swing the arms and snap the hips to jump from the knees onto the feet into a squat, then jump vertically, land, and kneel down again.", "equipment": "mat"}
+   ]}
+ ],
+ "week": "Clegg: in the gym every day at Man Utd. Ronaldo (Marca, 2017): 3-4 ab sessions per week. A LadBible claim of gym five times a week is unsourced.",
+ "facts": [
+  {"text": "Clegg: Ronaldo was never lifted heavy; loads were set relative to bodyweight (~76 kg), sets of seven on bench, squat and deadlift; in the gym every day.", "source": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory"},
+  {"text": "Clegg used plyometrics and a boxing-style medicine-ball core drill; Ronaldo surpassed the boxers' numbers within weeks.", "source": "https://www.fourfourtwo.com/us/performance/training/manchester-uniteds-gym-club-0"},
+  {"text": "Clegg (to The Independent, via Goal 2022): five and a half years of the hardest work he saw from any athlete; no exercises named.", "source": "https://www.goal.com/en/news/why-you-can-t-copy-ronaldo-man-utd-gym-routine/blt1be246777560624a"},
+  {"text": "Ronaldo's 2015 tips (Eurosport, CR7 underwear launch): mix cardio (running, rowing) with weights; do an abs workout at home on waking or before bed.", "source": "https://www.sportsjoe.ie/sport/football/cristiano-ronaldo-has-given-some-great-advice-how-he-stays-fit-and-healthy-11943"},
+  {"text": "Ronaldo: training starts with laps, stretching and cardio warm-up; 'a lot of sprinting drills', add them to every workout. No numbers.", "source": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi"},
+  {"text": "Ronaldo to Marca: he does not do 3,000 sit-ups a day; he plans 3-4 ab sessions a week and is not sure the total reaches 1,000.", "source": "https://www.purebreak.com/news/cristiano-ronaldo-3-000-abdos-par-jour-cr7-repond-enfin-a-la-rumeur/123676"}
+ ],
+ "not_confirmed": [
+  "'3,000 sit-ups a day': FALSE by Ronaldo's own denial to Marca (reported 14 Mar 2017): 3-4 ab sessions a week, maybe under 1,000 total. Secondary sites say the claim began in a 2009 British tabloid (Daily Star); that origin article was not opened.",
+  "Popular 'Ronaldo workout' tables with sets and reps (setforset, exercise.com, kairos, totalshape, ur-cristiano-fc.github.io): no traceable origin; not used.",
+  "'3-4 hours of training a day' and 'gym five times a week': unsourced blog claims.",
+  "Pilates and swimming as regular work: only secondary (Mirror/LadBible); no direct quote found.",
+  "Real Madrid, Juventus and Al Nassr staff: no published session with named exercises and sets was found."
+ ],
+ "sources": [
+  {"url": "https://www.fourfourtwo.com/us/performance/training/inside-ronaldo-factory", "who": "FourFourTwo, Mick Clegg (former Man Utd power coach)", "opened": true},
+  {"url": "https://www.fourfourtwo.com/us/performance/training/manchester-uniteds-gym-club-0", "who": "FourFourTwo, Mick Clegg", "opened": true},
+  {"url": "https://fourfourtwo.com/performance/training/ronaldos-training-ground-secrets", "who": "FourFourTwo, Tony Strudwick (Man Utd head of performance)", "opened": true},
+  {"url": "https://www.goal.com/en/news/why-you-can-t-copy-ronaldo-man-utd-gym-routine/blt1be246777560624a", "who": "Goal 2022, Clegg via The Independent", "opened": true},
+  {"url": "https://www.goal.com/en/news/cristiano-ronaldo-diet-workout-fitness-regime-real-madrid/1ez74ip78o20715bzr1947rwhi", "who": "Goal 2023, Ronaldo quotes", "opened": true},
+  {"url": "https://www.sportsjoe.ie/sport/football/cristiano-ronaldo-has-given-some-great-advice-how-he-stays-fit-and-healthy-11943", "who": "SportsJoe 2015, Ronaldo to Eurosport", "opened": true},
+  {"url": "https://www.purebreak.com/news/cristiano-ronaldo-3-000-abdos-par-jour-cr7-repond-enfin-a-la-rumeur/123676", "who": "Purebreak 2017, Ronaldo to Marca", "opened": true},
+  {"url": "https://www.goal.com/en/news/cristiano-ronaldo-in-lockdown-training-haircut-diet/11rdavywoxgpd1mg7fwxe7d4o8", "who": "Goal 2020, describes Ronaldo's own Instagram videos", "opened": true},
+  {"url": "https://global.espn.com/football/story/_/id/37582760/coronavirus-lockdown-beat-cristiano-ronaldo-ab-crunch-challenge", "who": "ESPN 2020, Ronaldo's Instagram challenge", "opened": true},
+  {"url": "https://fourfourtwo.com/performance/training/how-sprint-and-jump-cristiano-ronaldo", "who": "FourFourTwo 2017, coach Jamie Reynolds (not Ronaldo staff)", "opened": true}
+ ]}

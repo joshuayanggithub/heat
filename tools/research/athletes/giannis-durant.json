@@ -1,0 +1,99 @@
+{
+  "athlete": "Giannis Antetokounmpo and Kevin Durant",
+  "summary": "Very little exercise-level detail is published for either player: Bucks strength coach Suki Hobson is quoted only on his effort (about 800 lifting sessions overseen, 'never a weak session'), and the best Giannis facts are an ESPN 2019 game-day timeline plus a second-hand heavy hip-bridge claim. For Durant, the only named exercise list is a 2012 single-leg stability program (originally a STACK article that could not be opened; a blog copy gives sets and reps), plus trainer Chris Brickley's description of his warm-up (2025) and physiotherapist Andy Barr's Achilles rehab work (2019-2021, ESPN 2024). No source gives a full weekly gym program for either player.",
+  "sessions": [
+    {
+      "name": "Giannis - Game-day body prep (Bucks)",
+      "context": "in season, game days, about 2019",
+      "source": "https://africa.espn.com/nba/story/_/id/26473393/giannis-antetokounmpo-carefully-scripted-pregame-routines",
+      "strength": "reported",
+      "exercises": [
+        {"name": "Nap before the game", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "about 1:00 to 3:45 pm after shootaround; he says he cannot play without it", "how": "Recovery item, not a movement: lie down and sleep. No animation needed.", "equipment": "none"},
+        {"name": "Stretching and soft-tissue work with physical therapist", "heat": null, "near": "worlds-greatest-stretch", "sets": 1, "reps": null, "seconds": 1800, "note": "about 30 min at the arena with PT Laura Tietjen; the article does not name the stretches", "how": "Therapist-led stretch and soft-tissue (massage) block. The source names no single stretch, so show a general lower-body stretch sequence or treat as a timer item.", "equipment": "treatment table"},
+        {"name": "Form shooting and midrange shooting routine", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "led by assistant Ben Sullivan; catch on the move, one-motion shot, ends with free throws; starts more than 2 h before tip (NBA.com 2019)", "how": "Basketball skill work: stand near the rim and flip the ball in, then step back after each make and move out to the foul line and wings. Not a gym movement.", "equipment": "basketball, hoop"},
+        {"name": "Pneumatic compression boots", "heat": null, "near": null, "sets": 2, "reps": null, "seconds": 900, "note": "two 15-min NormaTec rounds after shooting", "how": "Sit or lie with legs in inflatable compression sleeves. Timer item only.", "equipment": "compression boots"},
+        {"name": "Ice", "heat": null, "near": null, "sets": 2, "reps": null, "seconds": 900, "note": "two 15-min icing rounds after shooting", "how": "Ice packs on the knees or legs while seated. Timer item only.", "equipment": "ice packs"}
+      ]
+    },
+    {
+      "name": "Giannis - Heavy hip bridge",
+      "context": "Bucks weight room, period not stated (told on a 2024 podcast)",
+      "source": "https://thesportsrush.com/nba-news-giannis-antetokounmpos-weight-workouts-make-him-so-much-better-than-other-7-footers-claims-former-laker/",
+      "strength": "reported",
+      "exercises": [
+        {"name": "Hip bridge, loaded", "heat": "hip-thrust", "near": "glute-bridge", "sets": null, "reps": null, "seconds": null, "note": "ex-teammate Michael Beasley (Club 520 podcast) says he loads '200, 250' - unit not stated, probably lb; heavy barbell bridge", "how": null, "equipment": "barbell, bench or floor"}
+      ]
+    },
+    {
+      "name": "Kevin Durant - Single-leg stability (Thunder era)",
+      "context": "off-season / general strength, about 2011-2012",
+      "source": "https://basketballtrainingproducts.blogspot.com/2012/01/kevin-durants-training-program.html",
+      "strength": "weak",
+      "exercises": [
+        {"name": "Single-leg dumbbell curl to press", "heat": null, "near": "dumbbell-shoulder-press", "sets": 3, "reps": "6-8", "seconds": null, "note": "3-4 sets; balancing knee a little bent, no back arch, no swinging; change legs", "how": "Stand on one leg, slight knee bend, one dumbbell in each hand at the sides. Curl both dumbbells to the shoulders, then press them straight overhead, lower back to the shoulders and down to the sides, keeping balance the whole time.", "equipment": "2 dumbbells"},
+        {"name": "Medicine ball multi-direction lunge onto a balance board", "heat": null, "near": "walking-lunge", "sets": 2, "reps": "9-12", "seconds": null, "note": "2-4 sets; step forward and 45 degrees out; one rep = one lunge to each side; front knee behind toes, shoulders level", "how": "Start in an athletic stance holding a medicine ball at the chest. Step forward and 45 degrees out to one side onto a wobble/balance board and sink into a lunge, push back to the start, then repeat to the other side.", "equipment": "medicine ball, balance board"},
+        {"name": "Three-way medicine ball single-leg Romanian deadlift", "heat": null, "near": "one-leg-reach-three", "sets": 2, "reps": "5-7", "seconds": null, "note": "2-4 sets; three cones in front (left, middle, right); touch all three, then change legs", "how": "Stand on one leg holding a medicine ball in front of the body. Hinge at the hips with a flat back, free leg going back, and lower the ball toward one of three cones placed in an arc in front; stand up and repeat to the next cone until all three are touched.", "equipment": "medicine ball, 3 cones"}
+      ]
+    },
+    {
+      "name": "Kevin Durant - Workout warm-up (Chris Brickley)",
+      "context": "before each private workout, about 2024-2025",
+      "source": "https://www.yardbarker.com/nba/articles/nba_trainer_reveals_kevin_durants_unique_warmup_routine/s1_17087_41595147",
+      "strength": "reported",
+      "exercises": [
+        {"name": "Light play until a sweat", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "in street clothes: easy one-on-one with a friend or shoot-around until a light sweat", "how": "Easy basketball play (shooting or relaxed one-on-one) at low intensity until the body is warm. Timer item.", "equipment": "basketball, hoop"},
+        {"name": "Short stretch", "heat": null, "near": "worlds-greatest-stretch", "sets": 1, "reps": null, "seconds": null, "note": "brief; stretches not named", "how": "Brief general stretch after changing clothes; source names no stretches.", "equipment": "none"},
+        {"name": "First drill at full intensity", "heat": null, "near": null, "sets": 1, "reps": null, "seconds": null, "note": "Brickley: first drill is at 100 percent; whole 60-min session stays at full speed", "how": "Begin the first skill drill at game speed straight away instead of a slow build-up.", "equipment": "basketball"}
+      ]
+    },
+    {
+      "name": "Kevin Durant - Achilles return (Andy Barr)",
+      "context": "rehab after Achilles rupture and surgery, 2019-2021",
+      "source": "https://africa.espn.com/nba/story/_/id/40016845/you-fake-fire-fueled-kevin-durant-incredible-return-game",
+      "strength": "reported",
+      "exercises": [
+        {"name": "Jump off a box (drop landing)", "heat": null, "near": "box-jump", "sets": null, "reps": null, "seconds": null, "note": "early rehab item named by ESPN; height not given", "how": "Stand on top of a low box, step or hop off, and land softly on both feet in a half squat with knees over toes, then hold the landing.", "equipment": "plyo box"},
+        {"name": "Banded step into stance", "heat": null, "near": "banded-lateral-walk", "sets": null, "reps": null, "seconds": null, "note": "resistance bands on the legs while stepping into a basketball stance", "how": "Loop a band around the legs above the knees. From standing, step out wide into an athletic stance (hips back, knees bent) against the band, hold briefly, and step back.", "equipment": "mini band"},
+        {"name": "Slide movement broken into parts", "heat": "side-shuffle", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Barr split defensive slides into pieces and rebuilt them", "how": null, "equipment": "none"},
+        {"name": "Walk, jog, run progression", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "milestones in order: walk on two feet, jog, run, then shoot jumpers going right; pool walking once made the tendon sore so he slowed down", "how": "Stage-based return: normal walking, then easy jogging, then running; move to the next stage only with no tendon soreness the next day.", "equipment": "none"},
+        {"name": "Anti-gravity treadmill moves", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "used to copy the mechanics of his favourite moves at reduced body weight (HSS citing WSJ)", "how": "Run or move on a treadmill that lifts part of the body weight with air pressure. Not reproducible at home; timer item.", "equipment": "anti-gravity treadmill"}
+      ]
+    }
+  ],
+  "week": "Durant summer 2019 rehab day (HSS citing WSJ): 90 min morning treatment, gym workout, 90 min afternoon treatment, evening pool work. Barr worked with him Monday to Friday most weeks for about four years. A Giannis 'Mon/Wed weights, Fri/Sat cardio' week appears only on Sportskeeda with no source (not confirmed).",
+  "facts": [
+    {"text": "Suki Hobson, Bucks strength coach, started with Giannis in 2013, says he arrived at about 197 lb, she oversaw perhaps 800 of his lifting sessions, and he never had a weak session.", "source": "https://www.truehoop.com/p/how-were-built"},
+    {"text": "On game days Giannis does about 30 min of stretching and soft-tissue work with PT Laura Tietjen, then shooting, then two 15-min compression and two 15-min ice rounds.", "source": "https://africa.espn.com/nba/story/_/id/26473393/giannis-antetokounmpo-carefully-scripted-pregame-routines"},
+    {"text": "In 2026 with the Miami Heat, Giannis said he does not stretch before gym work, has never run this much, and the strength staff lift and run with the players.", "source": "https://sports.yahoo.com/articles/gym-dont-even-stretch-giannis-050433201.html"},
+    {"text": "Durant's summer 2019 rehab: 90 min morning treatment, gym, 90 min afternoon treatment, evening pool, anti-gravity treadmill; aim was to stop the repaired tendon from stretching.", "source": "https://news.hss.edu/how-kevin-durant-beat-the-worst-injury-in-basketball/"},
+    {"text": "Physiotherapist Andy Barr (ex Manchester City, ex Knicks) led Durant's rehab from fall 2019; early work included jumping off a box and banded stance steps; Durant asked for sets and reps and did them.", "source": "https://africa.espn.com/nba/story/_/id/40016845/you-fake-fire-fueled-kevin-durant-incredible-return-game"},
+    {"text": "Trainer Chris Brickley: Durant warms up by light play until a sweat, a short stretch, then the first drill at 100 percent; sessions are 60 min at full intensity.", "source": "https://www.yardbarker.com/nba/articles/nba_trainer_reveals_kevin_durants_unique_warmup_routine/s1_17087_41595147"},
+    {"text": "Durant on X (July 2025): what helped was being 'more intentional in the weight room'.", "source": "https://www.yardbarker.com/nba/articles/years_after_debunking_andre_iguodalas_doesnt_lift_claims_kevin_durant_opens_up_about_training_following_his_achilles_rupture/s1_17667_42422345"},
+    {"text": "On Hard Knocks a coach asked Durant when he last did a calf raise; he answered 'Today' (headline only, no detail).", "source": "https://fadeawayworld.net/nba-media/kevin-durant-destroys-coach-in-hard-knocks-who-asked-him-when-was-the-last-time-he-did-a-calf-raise-today"}
+  ],
+  "not_confirmed": [
+    "Giannis weekly plan 'weights Monday and Wednesday, cardio (swimming, treadmill HIIT, sprints) Friday and Saturday' (Sportskeeda, no source).",
+    "Giannis 'squats and deadlifts, Romanian deadlifts' lists on fitness blogs (nbalegends.net, basketballzone.net, umb.edu blog) have no coach or interview behind them.",
+    "Any exercise list written by Suki Hobson: none found.",
+    "Durant ten-exercise gym plans and 'thoracic extension drill' on totalshape.com and muscleprodigy.com have no traceable origin.",
+    "The trainer who designed Durant's single-leg program: blog says only 'his trainers'; search snippets point to Thunder performance director Dwight Daub but the STACK original could not be opened.",
+    "Exact Achilles exercises (calf-raise loads, isometrics) from Andy Barr: the Prehab Guys podcast page could not be opened (rate limit)."
+  ],
+  "sources": [
+    {"url": "https://www.truehoop.com/p/how-were-built", "who": "Henry Abbott, quoting Suki Hobson", "opened": true},
+    {"url": "https://africa.espn.com/nba/story/_/id/26473393/giannis-antetokounmpo-carefully-scripted-pregame-routines", "who": "ESPN reporter on site, 2019", "opened": true},
+    {"url": "https://www.nba.com/article/2019/10/10/game-changers-ben-sullivan-giannis-trainer", "who": "NBA.com on assistant Ben Sullivan", "opened": true},
+    {"url": "https://thesportsrush.com/nba-news-giannis-antetokounmpos-weight-workouts-make-him-so-much-better-than-other-7-footers-claims-former-laker/", "who": "Michael Beasley on Club 520 podcast, via The SportsRush", "opened": true},
+    {"url": "https://sports.yahoo.com/articles/gym-dont-even-stretch-giannis-050433201.html", "who": "Giannis quotes via Basketball Network, Oct 2026", "opened": true},
+    {"url": "https://www.vice.com/en/article/the-greek-freak-is-back-for-round-two", "who": "Vice video page, no training detail", "opened": true},
+    {"url": "https://news.hss.edu/how-kevin-durant-beat-the-worst-injury-in-basketball/", "who": "HSS (surgeon's hospital) citing WSJ", "opened": true},
+    {"url": "https://africa.espn.com/nba/story/_/id/40016845/you-fake-fire-fueled-kevin-durant-incredible-return-game", "who": "ESPN feature with Andy Barr, 2024", "opened": true},
+    {"url": "https://www.yardbarker.com/nba/articles/nba_trainer_reveals_kevin_durants_unique_warmup_routine/s1_17087_41595147", "who": "Chris Brickley on Backyard Podcast, via Burn City Sports", "opened": true},
+    {"url": "https://www.yardbarker.com/nba/articles/years_after_debunking_andre_iguodalas_doesnt_lift_claims_kevin_durant_opens_up_about_training_following_his_achilles_rupture/s1_17667_42422345", "who": "Durant posts on X", "opened": true},
+    {"url": "https://basketballtrainingproducts.blogspot.com/2012/01/kevin-durants-training-program.html", "who": "blog copy of a STACK article (weak)", "opened": true},
+    {"url": "https://www.hotnewhiphop.com/229811-kevin-durant-reveals-his-one-legged-offseason-rehab-routine-news", "who": "HotNewHipHop on Durant Instagram, no exercise detail", "opened": true},
+    {"url": "https://fadeawayworld.net/nba-media/kevin-durant-destroys-coach-in-hard-knocks-who-asked-him-when-was-the-last-time-he-did-a-calf-raise-today", "who": "headline only", "opened": true},
+    {"url": "https://www.stack.com/a/kevin-durants-balance-training/", "who": "STACK original (site would not resolve)", "opened": false},
+    {"url": "https://theprehabguys.com/podcast/what-is-tendon-elasticity-how-dr-andy-barr-helped-nba-superstar-kevin-durant-restore-achilles-tendon-health/", "who": "Andy Barr podcast (rate-limited)", "opened": false}
+  ]
+}

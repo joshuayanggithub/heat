@@ -1,0 +1,2 @@
+// The team ID is in Local.xcconfig, which Git ignores.
+#include? "Local.xcconfig"

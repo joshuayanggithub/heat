@@ -1,0 +1,92 @@
+{"athlete": "Andy Murray",
+ "summary": "Murray's gym work is simple base strength (squats, deadlifts, lunges) kept all year, with explosive work (box jumps, medicine-ball throws, short sprints) on top, plus a long daily mobility block (Gyrotonic, Pilates, earlier Bikram yoga). Trainers were Jez Green (about 2007-2014) and then Matt Little (about 2007-2024, S&C), with physios Shane Annun and Mark Bender and Gyrotonic coach Teresina Goheen. No source opened gives a full session with sets and reps from the trainer; the best numbered sessions come from Men's Health pages that could not be opened (only search snippets).",
+ "sessions": [
+  {"name": "Daily structure and pre-practice preparation", "context": "tour training day (Matt Little, about 2019-2022; Murray, 2021)", "source": "https://christianbosse.com/matt-little/", "strength": "direct",
+   "exercises": [
+    {"name": "Physio treatment and activation on the couch", "heat": null, "near": "glute-bridge", "sets": null, "reps": null, "seconds": 3600, "note": "about 1 hour, about 2 hours before practice; no named exercises", "how": "Lying on a treatment table, the athlete does small activation movements (for example gentle glute and hip contractions) while the physio works on the muscles. Use as a 'prep' block, not one movement.", "equipment": "treatment table"},
+    {"name": "Warm-up and activation with S&C coach", "heat": null, "near": "worlds-greatest-stretch", "sets": null, "reps": null, "seconds": 1800, "note": "Murray 2021: about 30 min; Little: up to about 1 hour, never rushed; no named exercises", "how": "General dynamic warm-up before court: easy movement, mobility drills and short accelerations, building up in speed.", "equipment": "bands (photo caption, SI 2016)"},
+    {"name": "Gym strength or mobility session", "heat": null, "near": null, "sets": null, "reps": null, "seconds": 4500, "note": "afternoon, after court and lunch; 60-75 min (Little); then a second physio session", "how": "Container for the strength session below.", "equipment": "gym"}
+   ]},
+  {"name": "Foundation strength (all year)", "context": "year-round, with explosive work added on top (Matt Little)", "source": "https://christianbosse.com/matt-little/", "strength": "direct",
+   "exercises": [
+    {"name": "Deadlift", "heat": "deadlift", "near": null, "sets": null, "reps": null, "seconds": null, "note": "named as a 'meat and potatoes' lift; no sets or loads given", "how": null, "equipment": "barbell"},
+    {"name": "Squat", "heat": "back-squat", "near": "front-squat", "sets": null, "reps": null, "seconds": null, "note": "named base lift; type of squat not given", "how": null, "equipment": "barbell"},
+    {"name": "Lunge", "heat": "walking-lunge", "near": "bulgarian-split-squat", "sets": null, "reps": null, "seconds": null, "note": "named base lift; variation not given", "how": null, "equipment": "dumbbells or barbell"},
+    {"name": "Pull-up, overhand grip", "heat": "pull-up", "near": null, "sets": null, "reps": "26 in a row (test, 2013); Jez Green said 27", "seconds": null, "note": "full hang, palms away; reported best, not a set scheme", "how": null, "equipment": "bar"},
+    {"name": "Leg press", "heat": "leg-press", "near": null, "sets": null, "reps": null, "seconds": null, "note": "Jez Green: about 500 lb on leg press (reported peak)", "how": null, "equipment": "leg press machine"}
+   ]},
+  {"name": "Complex (strength + jump/throw pairs) before Wimbledon", "context": "pre-grass preparation (Jez Green, Men's Health UK 2018, via a retailer blog)", "source": "https://www.fitshop.co.uk/blog/?p=12409", "strength": "weak",
+   "exercises": [
+    {"name": "Back squat paired with box jump", "heat": "back-squat", "near": null, "sets": null, "reps": null, "seconds": null, "note": "pair A1 of complex; page not opened (404), facts from search snippet only", "how": null, "equipment": "barbell"},
+    {"name": "Box jump (1 m)", "heat": "box-jump", "near": null, "sets": null, "reps": null, "seconds": null, "note": "pair A2, right after the squat set", "how": null, "equipment": "1 m box"},
+    {"name": "Walking lunge paired with cycle split jump", "heat": "walking-lunge", "near": null, "sets": null, "reps": null, "seconds": null, "note": "pair B1", "how": null, "equipment": "dumbbells"},
+    {"name": "Cycle split jump", "heat": null, "near": "bulgarian-split-squat", "sets": null, "reps": null, "seconds": null, "note": "pair B2", "how": "Start in a lunge stance, one foot forward and one back, both knees bent. Jump straight up, switch legs in the air, and land softly in a lunge with the other foot forward; repeat without a pause.", "equipment": "none"},
+    {"name": "Weighted pull-up paired with medicine-ball throw-down", "heat": "pull-up", "near": null, "sets": null, "reps": null, "seconds": null, "note": "pair C1; added load", "how": null, "equipment": "bar, weight belt"},
+    {"name": "Medicine-ball throw-down (5 kg)", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "pair C2", "how": "Stand tall with the ball held overhead in both hands, arms straight. Slam it hard into the floor just in front of the feet by bending the hips and pulling the arms down, then catch it as it bounces and return overhead.", "equipment": "5 kg medicine ball"},
+    {"name": "Weighted dip paired with medicine-ball chest pass", "heat": "dip", "near": null, "sets": null, "reps": null, "seconds": null, "note": "pair D1; added load", "how": null, "equipment": "dip bars, weight belt"},
+    {"name": "Medicine-ball chest pass (5 kg)", "heat": null, "near": "medicine-ball-throw", "sets": null, "reps": null, "seconds": null, "note": "pair D2", "how": "Stand facing a wall or partner, feet hip-width, ball at the chest with elbows out. Push the ball forward explosively with both hands, arms fully straight, then catch the return.", "equipment": "5 kg medicine ball"}
+   ]},
+  {"name": "Dynamic strength workout (explosive speed and power)", "context": "devised by Matt Little for Men's Health UK (date unknown)", "source": "http://www.menshealth.co.uk/workout/the-andy-murray-dynamic-strength-workout", "strength": "weak",
+   "exercises": [
+    {"name": "Standing overhead cable triceps extension", "heat": "overhead-triceps-extension", "near": null, "sets": 3, "reps": "5", "seconds": null, "note": "superset, 30 s rest; page blocked, numbers from search snippet only", "how": null, "equipment": "cable"},
+    {"name": "Medicine-ball slam", "heat": null, "near": "medicine-ball-throw", "sets": 3, "reps": "5", "seconds": null, "note": "30 s rest; slam to floor in front, catch on the rebound", "how": "Ball overhead with straight arms, slam it down to the floor in front of the feet as hard as possible, catch it on the way up and go straight into the next rep.", "equipment": "medicine ball"},
+    {"name": "Medicine-ball full twist", "heat": null, "near": "pallof-press", "sets": 3, "reps": "5", "seconds": null, "note": "60 s rest; exact form not visible in snippet", "how": "Stand with feet wide holding a medicine ball at chest height with straight arms. Rotate the trunk and hips fully to one side, pivoting the back foot, then rotate fully to the other side under control; one rep = both sides.", "equipment": "medicine ball"},
+    {"name": "Treadmill sprints", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "fourth move; no numbers visible", "how": "Short, all-out sprints on a treadmill with full rest between; Heat can show a running figure.", "equipment": "treadmill"}
+   ]},
+  {"name": "Flexibility block: Gyrotonic, Pilates, yoga", "context": "about 1 hour before each on-court session (SI 2016); Bikram yoga off-season 2007-08", "source": "https://www.si.com/tennis/2016/05/09/andy-murray-training-fitness-gyrotonics-flexibilty-wimbledon", "strength": "reported",
+   "exercises": [
+    {"name": "Gyrotonic rotational spine work", "heat": null, "near": "open-book", "sets": null, "reps": null, "seconds": 3600, "note": "with Teresina Goheen; extra shoulder work; Murray: more twisting and turning than Pilates; no named movements", "how": "Seated tall on a bench, hands on handles or knees, the athlete flows in circles: arch the spine forward and up, curl it back and down, then add a slow twist to each side. Smooth, continuous, breathing with each wave.", "equipment": "Gyrotonic machine or bench"},
+    {"name": "Pilates", "heat": null, "near": "dead-bug", "sets": null, "reps": null, "seconds": null, "note": "Murray still does it; 'a lot of it is straight lines' (via Hello 2019); no named exercises", "how": "Mat core-control work; no exercises are named in sources.", "equipment": "mat"},
+    {"name": "Straight-leg raise progression", "heat": null, "near": "strap-hamstring-stretch", "sets": null, "reps": null, "seconds": null, "note": "Irish Times 2008: hold one straight leg at 90 degrees, then raise it higher step by step", "how": "Lying on the back, raise one straight leg to 90 degrees and hold, then lift it a little higher in small steps while the other leg stays flat.", "equipment": "none or strap"},
+    {"name": "Bikram (hot) yoga class", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "room above 40 C; 5-6 classes in Dec 2007 off-season; no poses named", "how": "Group yoga class in a heated room; not one movement.", "equipment": "hot room"}
+   ]},
+  {"name": "Conditioning", "context": "weeks without a tournament / on court", "source": "https://christianbosse.com/matt-little/", "strength": "direct",
+   "exercises": [
+    {"name": "On-court interval: 3 min work, 1 min rest", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": 180, "note": "coach-fed tennis movement for heart-rate conditioning; repeats not given", "how": "Move around the court in tennis patterns (shuffle, sprint, recover) for 3 minutes, rest 1 minute, repeat.", "equipment": "court"},
+    {"name": "VersaClimber", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "his cardio for years instead of running (Murray, 2021)", "how": "Standing on a vertical climbing machine, drive alternate hands and feet up and down like climbing a ladder.", "equipment": "VersaClimber"},
+    {"name": "400 m repeats", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "when younger; stopped because of soreness (SI 2016)", "how": "Run 400 m hard on a track, recover, repeat.", "equipment": "track"}
+   ]},
+  {"name": "Home 'stay tennis fit' tips", "context": "lockdown advice, 2020", "source": "https://www.tennis365.com/news/andy-murray-gives-advice-on-how-to-stay-tennis-fit-during-lockdown", "strength": "direct",
+   "exercises": [
+    {"name": "Press-up", "heat": "push-up", "near": null, "sets": null, "reps": null, "seconds": null, "note": "bodyweight if no weights", "how": null, "equipment": "none"},
+    {"name": "Triceps dip", "heat": "dip", "near": "assisted-dip", "sets": null, "reps": null, "seconds": null, "note": "bodyweight", "how": null, "equipment": "chair or bench"},
+    {"name": "Burpee", "heat": null, "near": "push-up", "sets": null, "reps": null, "seconds": null, "note": "'if you are feeling energetic'", "how": "From standing, squat and put hands on the floor, jump the feet back to a push-up position, jump the feet back in, and jump up with arms overhead.", "equipment": "none"},
+    {"name": "Lunges (as stretch)", "heat": "walking-lunge", "near": "half-kneeling-hip-flexor", "sets": null, "reps": null, "seconds": null, "note": "listed as a simple daily stretch", "how": null, "equipment": "none"},
+    {"name": "Toe touch", "heat": null, "near": "strap-hamstring-stretch", "sets": null, "reps": null, "seconds": null, "note": "simple daily stretch", "how": "Stand with straight legs, hinge forward and reach the hands toward the toes, hold.", "equipment": "none"},
+    {"name": "Chin tuck", "heat": null, "near": "upper-trap-stretch", "sets": null, "reps": null, "seconds": null, "note": "simple daily stretch", "how": "Sit or stand tall and slide the chin straight back to make a 'double chin' without tipping the head down; hold, release.", "equipment": "none"},
+    {"name": "Figure-of-eight footwork around two balls", "heat": null, "near": "crossover-steps", "sets": null, "reps": null, "seconds": null, "note": "tennis footwork drill", "how": "Put two tennis balls about 2 m apart. Move in a figure-of-eight around them with short, quick split steps, staying low.", "equipment": "2 tennis balls"}
+   ]}
+ ],
+ "week": "No weekly count in a source. Murray 2016 quote: 'a couple of hours on court and two gym sessions a day' (via Hello). Little: one gym session of 60-75 min per training day after court; a 4-6 week no-tournament block each year plus two 2-3 week physical blocks.",
+ "facts": [
+  {"text": "Little keeps key base lifts (deadlift, squat, lunge) all year and adds explosive work on top; gym sessions 60-75 min.", "source": "https://christianbosse.com/matt-little/"},
+  {"text": "About 2 hours before practice: 1 hour physio treatment and activation, then 1 hour warm-up with Little.", "source": "https://christianbosse.com/matt-little/"},
+  {"text": "Tennis needs up to about 800 accelerations/decelerations per match; max-speed running is rarely needed.", "source": "https://christianbosse.com/matt-little/"},
+  {"text": "About 1 hour of flexibility work (Gyrotonic with Teresina Goheen) before each court session, with extra shoulder work.", "source": "https://www.si.com/tennis/2016/05/09/andy-murray-training-fitness-gyrotonics-flexibilty-wimbledon"},
+  {"text": "Pre-French Open block: 2-3 hours on clay plus 60-90 min gym per day; tennis is shortened on heavy gym days.", "source": "https://www.si.com/tennis/2016/05/09/andy-murray-training-fitness-gyrotonics-flexibilty-wimbledon"},
+  {"text": "Typical day 2021: physio 9am, 30 min warm-up with S&C coach, court until lunch, gym for strength or mobility, second physio, done about 6pm. No running; VersaClimber for cardio.", "source": "https://www.hellomagazine.com/healthandbeauty/health-and-fitness/693196/inside-andy-murray-gruelling-fitness-regime-diet"},
+  {"text": "In 2013 he could do 26 consecutive overhand pull-ups from full hang; Green and Little ran gym work, sprint runs and Bikram yoga; after matches: ice bath and deep massage.", "source": "https://assets.tenniscanada.com/production/TPA/Resources/Andy-Murrays-Appliance-of-Science-by-Jim-White.pdf"},
+  {"text": "Bikram yoga in Dec 2007 (5-6 classes, room above 40 C); straight-leg raise held at 90 degrees then raised higher as a progression.", "source": "https://www.irishtimes.com/sport/murray-ready-to-stretch-himself-1.927009"},
+  {"text": "Post-hip-surgery training clips showed diving over soft-play hurdles, a Skiers Edge agility machine and slam-ball drills.", "source": "https://archive.news.stv.tv/sport/1432744-soft-play-and-skiing-andy-murray-s-unorthodox-training-methods.html"},
+  {"text": "Matt Little's book 'The Way of the Tortoise' (2021, foreword by Murray) is a mindset/development book; its exercises are mental, not gym exercises.", "source": "https://publishing.hardiegrant.com/books/the-way-of-the-tortoise-by-matt-little/9781789293326"}
+ ],
+ "not_confirmed": [
+  "The Jez Green 'Wimbledon complex' (squat/box jump, lunge/split jump, weighted pull-up/med-ball throw-down, weighted dip/chest pass) is only from a retailer blog quoting Men's Health 2018; the original was not found and the blog page returned 404.",
+  "The Men's Health 'Andy Murray dynamic strength workout' by Matt Little (3x5 with 30-60 s rest) could not be opened (site blocks fetch); numbers come from search snippets.",
+  "No source names specific Gyrotonic, Pilates, yoga poses, hip-rehab or core exercises for Murray, or a match-day warm-up sequence with bands; physio Mark Bender ('the back whisperer') and Shane Annun (warms him up before matches) are named only.",
+  "Hip-resurfacing rehab details (bike, hydrotherapy, pool marching) are general or from a surgeon commenting, not Murray's own programme."
+ ],
+ "sources": [
+  {"url": "https://christianbosse.com/matt-little/", "who": "Matt Little, Murray's S&C coach, podcast interview", "opened": true},
+  {"url": "https://www.si.com/tennis/2016/05/09/andy-murray-training-fitness-gyrotonics-flexibilty-wimbledon", "who": "Sports Illustrated, Murray quotes, 2016", "opened": true},
+  {"url": "https://www.hellomagazine.com/healthandbeauty/health-and-fitness/693196/inside-andy-murray-gruelling-fitness-regime-diet", "who": "Hello magazine summary of Murray quotes (220 Triathlon, Men's Health, Jez Green)", "opened": true},
+  {"url": "https://assets.tenniscanada.com/production/TPA/Resources/Andy-Murrays-Appliance-of-Science-by-Jim-White.pdf", "who": "Jim White, Daily Telegraph 2013 (copy)", "opened": true},
+  {"url": "https://www.irishtimes.com/sport/murray-ready-to-stretch-himself-1.927009", "who": "Irish Times 2008, Murray quotes", "opened": true},
+  {"url": "https://www.tennis365.com/news/andy-murray-gives-advice-on-how-to-stay-tennis-fit-during-lockdown", "who": "Murray via tennis365, 2020", "opened": true},
+  {"url": "https://archive.news.stv.tv/sport/1432744-soft-play-and-skiing-andy-murray-s-unorthodox-training-methods.html", "who": "STV News", "opened": true},
+  {"url": "https://www.tennis.com/news/articles/murray-s-fitness-coach-touts-scot-s-speed", "who": "Jez Green via tennis.com (speed only)", "opened": true},
+  {"url": "https://sports.yahoo.com/andy-murray-complete-slow-recovery-174219411.html", "who": "Prof Max Fehily, general hip-resurfacing rehab", "opened": true},
+  {"url": "https://publishing.hardiegrant.com/books/the-way-of-the-tortoise-by-matt-little/9781789293326", "who": "publisher listing of Matt Little's book", "opened": false},
+  {"url": "https://www.fitshop.co.uk/blog/?p=12409", "who": "retailer blog quoting Men's Health 2018 Jez Green interview", "opened": false},
+  {"url": "http://www.menshealth.co.uk/workout/the-andy-murray-dynamic-strength-workout", "who": "Men's Health UK, workout by Matt Little", "opened": false}
+ ]}

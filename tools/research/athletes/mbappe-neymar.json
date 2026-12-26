@@ -1,0 +1,72 @@
+{"athlete": "Kylian Mbappe and Neymar",
+ "summary": "No trainer or physiotherapist of either player has published an exercise list. The only real quotes are about goals and schedule: Rosa (Neymar, 2016) and Pintus (Real Madrid, 2024). The well-known Mbappe 'routine' comes from a GOAL.com article of December 2023, which says itself that some details are 'informed estimations'. All other sites copy it. For Neymar, the sources give only the setup (Ricardo Rosa and Rafael Martini, private staff for injury prevention, 2010 to December 2026) and one gym video (lat pulldown, July 2026).",
+ "sessions": [
+  {"name": "Mbappe - Leg strength A", "context": "off-season and in season, one of 2 leg days a week (as GOAL reports)", "source": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824", "strength": "weak",
+   "exercises": [
+    {"name": "Squat", "heat": "back-squat", "near": null, "sets": 3, "reps": "10-15", "seconds": null, "note": "GOAL gives 3-4 sets of 10-15 for every exercise", "how": null, "equipment": "barbell"},
+    {"name": "Deadlift", "heat": "deadlift", "near": null, "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "barbell"},
+    {"name": "Walking lunge", "heat": "walking-lunge", "near": null, "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "dumbbells or bodyweight"},
+    {"name": "Leg curl", "heat": "lying-leg-curl", "near": "seated-leg-curl", "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "machine"},
+    {"name": "Leg extension", "heat": "leg-extension", "near": null, "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "machine"}]},
+  {"name": "Mbappe - Leg strength B (glutes and power)", "context": "second leg day of the week (as GOAL reports)", "source": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824", "strength": "weak",
+   "exercises": [
+    {"name": "Barbell deep squat", "heat": "back-squat", "near": "deep-squat-hold", "sets": 3, "reps": "10-15", "seconds": null, "note": "full depth; 3-4 sets", "how": null, "equipment": "barbell"},
+    {"name": "Bulgarian split squat", "heat": "bulgarian-split-squat", "near": null, "sets": 3, "reps": "10-15", "seconds": null, "note": "each leg; 3-4 sets", "how": null, "equipment": "dumbbells, bench"},
+    {"name": "Hip thrust", "heat": "hip-thrust", "near": "hip-thrust-machine", "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "barbell, bench"},
+    {"name": "Glute cable kickback", "heat": null, "near": "cable-pull-through", "sets": 3, "reps": "10-15", "seconds": null, "note": "each leg; 3-4 sets", "how": "Stand facing a low cable with an ankle strap on one ankle and hold the frame, trunk tilted a little forward. Keep the knee almost straight and push the leg back and up by squeezing the glute, without arching the low back, then return slowly.", "equipment": "cable machine, ankle strap"},
+    {"name": "Hip abduction machine", "heat": "hip-abduction-machine", "near": "side-lying-hip-abduction", "sets": 3, "reps": "10-15", "seconds": null, "note": "3-4 sets", "how": null, "equipment": "machine"},
+    {"name": "Single-leg press ('single-leg pushdown')", "heat": null, "near": "leg-press", "sets": 3, "reps": "10-15", "seconds": null, "note": "GOAL's name is unclear; most likely a one-leg leg press", "how": "Sit in the leg press with one foot in the middle of the plate and the other foot on the floor. Lower the plate until the knee is near 90 degrees, then push it away without locking the knee. Change legs.", "equipment": "leg press"},
+    {"name": "Box jump", "heat": "box-jump", "near": null, "sets": 3, "reps": "10-15 or null", "seconds": null, "note": "GOAL gives no separate reps for jumps", "how": null, "equipment": "plyo box"}]},
+  {"name": "Mbappe - Core", "context": "at least 3 times a week, directly after weights (as GOAL reports)", "source": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824", "strength": "weak",
+   "exercises": [
+    {"name": "Hanging leg raise holding a ball", "heat": "hanging-leg-raise", "near": null, "sets": null, "reps": null, "seconds": null, "note": "ball held between the feet", "how": null, "equipment": "pull-up bar, ball"},
+    {"name": "Plank", "heat": "plank", "near": null, "sets": 3, "reps": null, "seconds": 60, "note": "45-60 s", "how": null, "equipment": "mat"},
+    {"name": "Side plank", "heat": "side-plank", "near": null, "sets": 3, "reps": null, "seconds": 60, "note": "45-60 s each side", "how": null, "equipment": "mat"},
+    {"name": "Bicycle crunch", "heat": null, "near": "dead-bug", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Lie on the back with hands at the head and the legs raised, knees bent. Bring one elbow toward the opposite knee while you extend the other leg, then change sides in a pedalling rhythm.", "equipment": "mat"},
+    {"name": "Scissor kicks", "heat": null, "near": "straight-leg-raise-supine", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Lie on the back with hands under the hips and both straight legs a little above the floor. Cross and uncross the legs, or move them up and down one at a time, quickly and with the low back kept on the floor.", "equipment": "mat"},
+    {"name": "Crunch / cross crunch", "heat": null, "near": "cable-crunch", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Lie on the back with knees bent and feet flat. Curl the shoulders off the floor toward the knees; for the cross version turn the trunk so one shoulder goes toward the opposite knee.", "equipment": "mat"}]},
+  {"name": "Mbappe - Sprint and agility", "context": "speed days; GOAL says agility and speed drills each day after a warm-up", "source": "https://www.mansworldindia.com/lifestyle/sports/kylian-mbappe-s-workout-secrets-that-make-him-the-fastest-player-in-the-world", "strength": "weak",
+   "exercises": [
+    {"name": "Acceleration sprint 20 m plus flying sprint", "heat": null, "near": "high-knees", "sets": null, "reps": "6-9", "seconds": null, "note": "20 m from a standing start, then a flying sprint; Man's World India, no primary source", "how": "Stand in a split stance with the weight on the front foot and lean forward. Drive hard for 20 m with powerful arm swing, with the body staying low for the first steps and becoming upright gradually.", "equipment": "cones"},
+    {"name": "Band-resisted sprint", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "60-80 m per the article", "how": "A band or harness goes around the waist, and a partner or anchor behind gives resistance. Lean forward and sprint with short, powerful steps against the pull.", "equipment": "resistance band or harness"},
+    {"name": "Shuttle run", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Sprint to a line, stop and touch it with one hand, turn and sprint back. Repeat for the given number of lengths.", "equipment": "cones"},
+    {"name": "T-drill", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "", "how": "Put four cones in a T. Sprint forward to the middle cone, shuffle sideways to the left cone, shuffle across to the right cone, shuffle back to the middle, then backpedal to the start.", "equipment": "4 cones"},
+    {"name": "Ladder drill", "heat": null, "near": "crossover-steps", "sets": null, "reps": null, "seconds": null, "note": "quick feet through each box", "how": "Lay an agility ladder on the floor. Run through it with one or two fast foot contacts in each box, staying on the balls of the feet with quick arm action.", "equipment": "agility ladder"}]},
+  {"name": "Mbappe - Warm-up and mobility", "context": "start of each training day (as GOAL reports)", "source": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824", "strength": "weak",
+   "exercises": [
+    {"name": "Easy cycling or running", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "stamina, after basic stretching; no time given (Man's World India says 20 min warm-up)", "how": "Jog or ride a bike at an easy pace that lets you talk, to raise the body temperature.", "equipment": "bike or none"},
+    {"name": "Pillar bridge front", "heat": "plank", "near": null, "sets": null, "reps": null, "seconds": null, "note": "", "how": null, "equipment": "mat"},
+    {"name": "Lunges", "heat": "walking-lunge", "near": "worlds-greatest-stretch", "sets": null, "reps": null, "seconds": null, "note": "", "how": null, "equipment": "none"},
+    {"name": "Hamstring stretch", "heat": "strap-hamstring-stretch", "near": "leg-swing-front", "sets": null, "reps": null, "seconds": null, "note": "", "how": null, "equipment": "strap"},
+    {"name": "Pillar skips", "heat": "skips", "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "skipping with a tall, stiff trunk", "how": null, "equipment": "none"}]},
+  {"name": "Neymar - Gym pull (seen in video)", "context": "off-season gym session during a break, July 2026", "source": "https://www.tnh1.com.br/noticia/nid/exercicio-de-neymar-na-academia-que-viralizou-foi-feito-errado-treinador-responde/", "strength": "reported",
+   "exercises": [
+    {"name": "Lat pulldown", "heat": "lat-pulldown", "near": null, "sets": null, "reps": null, "seconds": null, "note": "a coach who saw the video said the load was too heavy and he swung his trunk; do it with trunk still, bar under the chin, shoulders down", "how": null, "equipment": "cable machine"}]}
+ ],
+ "week": "Mbappe (GOAL, weak): 5 weight sessions a week (2 leg days) plus core at least 3 times a week. Neymar (Rosa, direct, 2016): during a two-week break, two sessions a day on nearly every day, each 1 to 1.5 hours.",
+ "facts": [
+  {"text": "Ricardo Rosa: in a 2-week break before Rio 2016, Neymar trained in two sessions on almost every day, about 1-1.5 h each. The aim was more strength and muscle without loss of agility, speed or endurance. They test him regularly and would reduce muscle if those qualities dropped.", "source": "https://www.lance.com.br/selecao-brasileira/july-2016.html"},
+  {"text": "Rosa and physiotherapist Rafael Martini came with Neymar from Santos to Barcelona. Their main work was injury prevention; the club did general fitness, speed and agility. Sport reported +5 kg of muscle. Rosa: physiotherapy and physical preparation complement each other.", "source": "https://bleacherreport.com/articles/2627715-breaking-down-the-changes-neymar-has-made-to-take-his-game-forward"},
+  {"text": "In July 2026, a video of Neymar doing a heavy lat pulldown with trunk swing spread online. A coach said: use less load, keep the trunk stable, keep the shoulder blades down.", "source": "https://www.tnh1.com.br/noticia/nid/exercicio-de-neymar-na-academia-que-viralizou-foi-feito-errado-treinador-responde/"},
+  {"text": "In January 2026, after a knee operation, Neymar posted his painful physiotherapy session with friends; the article does not name the exercises.", "source": "https://www.fakti.bg/en/sport/1028108-what-s-behind-neymar-s-painful-physiotherapy-video"},
+  {"text": "Neymar ended his 16-year work with Rosa in December 2026.", "source": "https://www.band.com.br/esportes/futebol/neymar-se-despede-dos-donos-e-se-emociona-com-ricardo-rosa-veja"},
+  {"text": "Real Madrid fitness coach Antonio Pintus said (via Defensa Central) that Mbappe's problem is not physical: 'fine and powerful'. No exercises given.", "source": "https://www.goal.com/fr/news/le-probleme-de-kylian-c-est-le-preparateur-physique-du-real-madrid-deballe-tout/blt8d7653db10298928"},
+  {"text": "GOAL's Mbappe routine article (Dec 2023) does not name the trainer and says some details are 'informed estimations'.", "source": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824"}
+ ],
+ "not_confirmed": [
+  "The 'Mbappe workout' with 5 gym days, 3-4 x 10-15 and planks 45-60 s comes only from GOAL (Dec 2023), which says it is partly estimated; other sites copy it.",
+  "Mbappe band-resisted sprints of 60-80 m and 20 m acceleration sprints x 6-9 (Man's World India, no primary source).",
+  "Claims that Pintus gave Mbappe a Cristiano Ronaldo-style gym program (Spanish press rumours, no list of exercises).",
+  "A detailed Neymar gym, core or knee prevention program by Rosa or Martini: no source lists exercises."
+ ],
+ "sources": [
+  {"url": "https://www.lance.com.br/selecao-brasileira/july-2016.html", "who": "Lance!, interview with Ricardo Rosa", "opened": true},
+  {"url": "https://bleacherreport.com/articles/2627715-breaking-down-the-changes-neymar-has-made-to-take-his-game-forward", "who": "Bleacher Report, citing Sport, with Rosa quote", "opened": true},
+  {"url": "https://www.tnh1.com.br/noticia/nid/exercicio-de-neymar-na-academia-que-viralizou-foi-feito-errado-treinador-responde/", "who": "TNH1, coach Danrley Alves Jacinto about viral video", "opened": true},
+  {"url": "https://www.fakti.bg/en/sport/1028108-what-s-behind-neymar-s-painful-physiotherapy-video", "who": "Fakti, about Neymar Instagram rehab video", "opened": true},
+  {"url": "https://www.fcbarcelona.com/en/football/first-team/news/775378/what-its-like-to-be-neymar", "who": "FC Barcelona (no exercise detail)", "opened": true},
+  {"url": "https://www.goal.com/en-us/news/what-are-kylian-mbappe-s-diet-workout-and-fitness-secrets/blt514bb6166e947824", "who": "GOAL.com, Abhinav Sharma, partly estimated", "opened": true},
+  {"url": "https://www.mansworldindia.com/lifestyle/sports/kylian-mbappe-s-workout-secrets-that-make-him-the-fastest-player-in-the-world", "who": "Man's World India staff, cites GOAL", "opened": true},
+  {"url": "https://www.goal.com/fr/news/le-probleme-de-kylian-c-est-le-preparateur-physique-du-real-madrid-deballe-tout/blt8d7653db10298928", "who": "GOAL France citing Defensa Central, Pintus quote", "opened": true},
+  {"url": "https://www.band.com.br/esportes/futebol/neymar-se-despede-dos-donos-e-se-emociona-com-ricardo-rosa-veja", "who": "Band (from search result only)", "opened": false}
+ ]}

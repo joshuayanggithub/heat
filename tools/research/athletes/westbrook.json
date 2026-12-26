@@ -1,0 +1,54 @@
+{"athlete": "Russell Westbrook",
+ "summary": "Westbrook keeps his gym work private: teammates say they almost never see him lift, Thunder trainer Joe Sharpe gave no interviews, and he said on NBA TV that he works out a lot, but not with cameras around. The best traceable detail is a 2014 STACK workout (core, balance and instability work, linked to Thunder performance director Dwight Daub), UCLA ladder sprints recalled by strength coach Wes Long (2007-08), and 2020 sand-court sprints and jumps filmed by trainer Ron 'Boss' Everline. A 2021 GQ interview (seen only through second-hand reports) says he trains movement, stretching and stability more than heavy weights, and starts the day with 25 to 50 push-ups.",
+ "sessions": [
+  {"name": "Instability / core and balance strength (STACK)", "context": "off-season / in season, not stated", "source": "https://sports.yahoo.com/russell-westbrooks-explosive-speed-workout-091040734.html", "strength": "reported",
+   "exercises": [
+    {"name": "Physioball TRX row (suspended inverted row, feet on ball)", "heat": null, "near": "seated-cable-row", "sets": "3-4", "reps": "6-10", "seconds": null, "note": "body straight, pull chest to handles, lower with control", "how": "Lie on the back under two suspension straps, hold one handle in each hand with straight arms, heels on a stability ball so the body is a straight line off the floor. Pull the chest up to the hands, keeping hips high and the ball still, then lower slowly to straight arms.", "equipment": "suspension trainer (TRX), stability ball"},
+    {"name": "Single-leg dumbbell curl-to-press", "heat": null, "near": "dumbbell-shoulder-press", "sets": 3, "reps": "8 each leg", "seconds": null, "note": "balance on one leg for the whole set", "how": "Stand on one leg with the other knee slightly bent off the floor, a dumbbell in each hand at the sides. Curl both dumbbells to the shoulders, then press them straight overhead, then reverse back down to the sides without touching the free foot down.", "equipment": "2 dumbbells"},
+    {"name": "Walking dumbbell push-up to row", "heat": null, "near": "one-arm-dumbbell-row", "sets": "2-4", "reps": "8 each side", "seconds": null, "note": "hands on dumbbells; walk hands and feet forward between reps", "how": "Start in a high plank with hands on two dumbbells and feet wide. Walk one hand and the opposite foot forward, then the other side, do one push-up, then row one dumbbell to the ribs and then the other while the hips stay square.", "equipment": "2 dumbbells"}
+   ]},
+  {"name": "Sand-court speed and jump session (Ron 'Boss' Everline, spring 2020 lockdown)", "context": "off-season (COVID-19 pause), at home in California", "source": "https://www.republicworld.com/sports/basketball/russell-westbrook-kevin-hart-undergo-grueling-training-sessions", "strength": "reported",
+   "exercises": [
+    {"name": "Straight-on sand sprint", "heat": null, "near": "high-knees", "sets": null, "reps": null, "seconds": null, "note": "on a beach volleyball court; distance not given", "how": "From a staggered athletic stance in deep sand, drive the arms and knees hard and sprint straight ahead for the length of the court, then walk back.", "equipment": "sand court"},
+    {"name": "Sand backpedal", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "on sand; distance not given", "how": "Stand in a low athletic stance, chest over the toes, and run backward with short quick steps, pushing off the balls of the feet, for the length of the court.", "equipment": "sand court"},
+    {"name": "Single-leg jumps", "heat": null, "near": "box-jump", "sets": null, "reps": null, "seconds": null, "note": "done on the court after the sand work; type of hop not stated", "how": "Stand on one leg, bend hip and knee, swing the arms and jump up and forward off that leg, land softly on the same leg with the knee over the toes, stick the landing, repeat; then change legs.", "equipment": "none"},
+    {"name": "Skaters (lateral bound)", "heat": null, "near": "side-shuffle", "sets": null, "reps": null, "seconds": null, "note": "count not given", "how": "Stand on the right leg, push off sideways and jump to land on the left leg, letting the right foot swing behind the left ankle, then push back to the right. Keep chest up and land soft.", "equipment": "none"}
+   ]},
+  {"name": "Morning push-ups", "context": "daily, on waking (2021, Lakers)", "source": "https://news.yahoo.com/nba-player-russell-westbrook-says-180614720.html", "strength": "reported",
+   "exercises": [
+    {"name": "Push-up", "heat": "push-up", "near": null, "sets": 1, "reps": "25-50", "seconds": null, "note": "to wake the body up; from GQ interview as retold by Insider (page not opened, rate-limited)", "how": null, "equipment": "none"}
+   ]},
+  {"name": "UCLA conditioning (Wes Long)", "context": "college 2007-08 and later off-season returns", "source": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique", "strength": "reported",
+   "exercises": [
+    {"name": "Progressive ladder sprints (line touches)", "heat": null, "near": null, "sets": null, "reps": null, "seconds": null, "note": "Long said it was the only time he saw Westbrook tired; distances not given", "how": "Start on the baseline, sprint to the nearest line, touch it and sprint back, then to the next line farther away and back, and so on to the far baseline, with no rest between legs.", "equipment": "court"}
+   ]},
+  {"name": "Pregame on-court warm-up", "context": "before each game (Thunder years)", "source": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique", "strength": "reported",
+   "exercises": [
+    {"name": "Hurdle jump added to pregame (2016)", "heat": null, "near": "box-jump", "sets": null, "reps": null, "seconds": null, "note": "seen only in a video clip; theScore text gives no detail", "how": "Stand in front of a low hurdle, dip into a quarter squat with an arm swing and jump both feet over it, landing softly on both feet.", "equipment": "mini hurdle"}
+   ]}
+ ],
+ "week": "No good source. Blog claims of a 5-day split have no traceable origin. McClanaghan (2008 draft prep) says he trained over an hour of full-speed court work then lifted alone in the evenings, and was told to take Sundays off.",
+ "facts": [
+  {"text": "He arrives about three hours before a game and does midrange jumpers, free throws and post-entry passes against a defender.", "source": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique"},
+  {"text": "Teammates Sabonis and Christon said they had seen him lift weights once or never; he said on NBA TV he works out a lot, just not with cameras around.", "source": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique"},
+  {"text": "Wes Long first feared heavy loading would cost him explosiveness and later said he was wrong; Westbrook returns to UCLA each off-season to train.", "source": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique"},
+  {"text": "Thunder performance director Dwight Daub described instability/core and balance work for a player who attacks the lane, to limit repeat injuries.", "source": "https://sports.yahoo.com/russell-westbrooks-explosive-speed-workout-091040734.html"},
+  {"text": "Spring 2020: trainer Ron 'Boss' Everline filmed sand-court sprints and backpedals, then single-leg jumps and skaters; Kevin Hart joined one session.", "source": "https://www.republicworld.com/sports/basketball/russell-westbrook-kevin-hart-undergo-grueling-training-sessions"},
+  {"text": "In October 2022 he linked a hamstring injury to coming off the bench: after 14 years of a starter's pregame routine he did not know how to stay warm and loose.", "source": "https://www.cbssports.com/nba/news/russell-westbrook-blames-hamstring-injury-on-preseason-benching-i-didnt-even-know-what-to-do-pregame"},
+  {"text": "He added a hurdle to his pregame routine before the 2016-17 opener.", "source": "https://www.thescore.com/nba/news/1138261"}
+ ],
+ "not_confirmed": [
+  "Sets-and-reps 'Westbrook workout' plans on fitness blogs (Man of Many, Total Shape, Fitness Volt, Jacked Gorilla: dumbbell squat jumps 4x8, weighted pull-ups, plate jumps, 5-day split) disagree with each other and cite no trainer.",
+  "Weekly sand-dune runs at Manhattan Beach Park, Brooklyn (said to be from an HBO video): no primary page found.",
+  "Yoga or foam rolling for recovery: only on unsourced blogs.",
+  "The 2021 GQ quotes (25-50 push-ups, movement/stretching/stability not heavy weights) are known only from Insider/Yahoo retellings; the GQ page was not found."
+ ],
+ "sources": [
+  {"url": "https://bleacherreport.com/articles/2704880-the-secrets-behind-russell-westbrooks-extreme-physique", "who": "David Gardner, Bleacher Report, 21 Apr 2017; quotes Wes Long, Rob McClanaghan, teammates", "opened": true},
+  {"url": "https://sports.yahoo.com/russell-westbrooks-explosive-speed-workout-091040734.html", "who": "STACK via Yahoo Sports; quotes Thunder's Dwight Daub", "opened": true},
+  {"url": "https://www.republicworld.com/sports/basketball/russell-westbrook-kevin-hart-undergo-grueling-training-sessions", "who": "Republic World, May 2020, describing Ron Everline's videos", "opened": true},
+  {"url": "https://www.thescore.com/nba/news/1138261", "who": "theScore, Oct 2016 (video)", "opened": true},
+  {"url": "https://www.cbssports.com/nba/news/russell-westbrook-blames-hamstring-injury-on-preseason-benching-i-didnt-even-know-what-to-do-pregame", "who": "CBS Sports, 19 Oct 2022, Westbrook quotes", "opened": true},
+  {"url": "https://news.yahoo.com/nba-player-russell-westbrook-says-180614720.html", "who": "Insider via Yahoo, retelling 2021 GQ interview", "opened": false},
+  {"url": "https://www.si.com/more-sports/2011/12/07/mclanaghan-rose", "who": "SI 2011: McClanaghan pull-up jumper drills (skill work)", "opened": false}
+ ]}
